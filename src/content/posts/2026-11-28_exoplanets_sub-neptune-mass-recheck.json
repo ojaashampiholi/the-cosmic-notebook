@@ -1,0 +1,32 @@
+{
+  "title": "A consistent weigh-in redraws four sub-Neptune interiors",
+  "topic": "Exoplanets",
+  "date": "2026-11-28",
+  "freshness": "Accepted for publication in Astronomy & Astrophysics and first released on arXiv on November 24, 2026; preferred 15-day search window.",
+  "excerpt": "Astronomers reanalysed 1,039 velocity measurements with one consistent framework and obtained robust masses for four transiting sub-Neptunes. One is compatible with Earth-like rock, while the other three need water or a thin hydrogen-helium envelope.",
+  "whyItMatters": "A planet's inferred composition can change when different instruments and analysis pipelines are treated inconsistently. This campaign shows how uniform reanalysis can remove misleading outliers and give planet-formation models a cleaner mass-radius map to explain.",
+  "exploreFurther": {
+    "label": "Lamontagne et al. on arXiv",
+    "url": "https://arxiv.org/abs/2611.32356"
+  },
+  "whatToExploreNext": "Why can the same mass and radius describe either a water-rich planet or a rocky core wrapped in a thin hydrogen-helium atmosphere?",
+  "sources": [
+    {
+      "label": "A homogeneous mass campaign of transiting sub-Neptunes around FGK stars",
+      "url": "https://arxiv.org/abs/2611.32356"
+    },
+    {
+      "label": "Astronomy & Astrophysics article DOI",
+      "url": "https://doi.org/10.1051/0004-6361/202662289"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-11-28-sub-neptune-mass-radius.jpg",
+    "thumbSrc": "images/notes/2026-11-28-sub-neptune-mass-radius-thumb.jpg",
+    "alt": "Mass-radius chart comparing measured sub-Neptunes with rocky, water-rich, and hydrogen-helium interior models",
+    "credit": "Pierrot Lamontagne et al.; Figure 5 cropped from the accepted paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/abs/2611.32356"
+  },
+  "body": "## Weighing small planets with a moving star\n\nFour sub-Neptunes have passed a new, consistent weigh-in, and their masses point to very different interiors. Kepler-21 b is dense enough to be made mostly of Earth-like rock. K2-66 b, Kepler-538 b, and K2-182 b are too large for their measured masses to be bare rocky worlds. They need lighter material, either substantial water or a small envelope of hydrogen and helium.\n\nSub-Neptunes are planets larger than Earth but smaller than Neptune. They are common around other stars, yet our Solar System has no example. Measuring their sizes is relatively straightforward when they cross in front of their stars. Measuring their masses is harder.\n\nA planet's gravity makes its star move slightly toward and away from Earth. Spectrographs detect that radial velocity as a repeating shift in the star's spectrum. The signal can be only a few metres per second, comparable to changes caused by starspots, stellar rotation, instruments, and the software used to extract velocities from spectra. If separate studies handle those effects differently, their planet masses may not form a fair comparison.\n\n## One framework for twelve systems\n\nThe research team assembled 1,039 quality-checked radial-velocity measurements from HIRES, HARPS-N, ESPRESSO, APF, and NEID. The sample covered 12 planetary systems containing 21 known signals. For HARPS-N and ESPRESSO, the same spectra were processed through four independent extraction pipelines. The researchers then combined the results according to how well each pipeline predicted measurements left out of its fit.\n\nOnly six signals exceeded the study's three-sigma detection threshold. Four belonged to transiting sub-Neptunes, whose inclinations let astronomers convert the stellar wobble into full planet masses. Kepler-21 b measured 5.66 Earth masses. K2-66 b measured 17.9 Earth masses, Kepler-538 b 10.8, and K2-182 b 20.1. The other two detections were previously known non-transiting giant planets. Fifteen signals produced upper limits rather than secure masses.\n\nThe uniform analysis also removed a striking outlier. An earlier estimate put Kepler-126 d at 55 ± 23 Earth masses, implying an unusually dense planet. The new work did not detect its signal and instead set a 95% upper limit below 17 Earth masses. This does not determine the planet's true mass, but it rejects the strongest version of the extreme-density claim.\n\n## Composition is still an inference\n\nThe measured quantities are the stars' velocity changes and the resulting planet-mass constraints. Interior composition comes from comparing those masses and published radii with models. Kepler-21 b falls near an Earth-like rock track. The other three secure transiting detections sit above the least-dense pure-rock model. They could contain roughly 10 to 50 percent water by mass, depending on the planet, or more than about 0.1 percent of their mass in hydrogen and helium.\n\nThose alternatives cannot be separated with mass and radius alone. Atmospheric spectra or other evidence would be needed to tell an ocean-rich interior from a rocky core beneath a light gas envelope. The sample is also too small to establish whether sub-Neptunes divide into distinct composition groups. K2-182 b's detection changes somewhat with the sampler run, and Kepler-538 b's inferred signal weakens under a more flexible model of stellar activity.\n\nThe useful result is therefore not a final recipe for sub-Neptunes. It is a cleaner comparison. The four extraction pipelines differed enough that relying on only one could shift some mass estimates, yet no single pipeline was best for every star. Treating the measurements consistently makes unusual planets earn their status through the data rather than through mismatched analysis choices."
+}

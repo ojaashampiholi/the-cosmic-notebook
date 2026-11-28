@@ -431,6 +431,17 @@
       "credit": "NAOJ",
       "license": "CC BY 4.0",
       "sourceUrl": "https://alma-telescope.jp/en/news/pcracceleration-202611.html"
+    },
+    {
+      "id": "arxiv-2611-32356-figure-5",
+      "note": "2026-11-28_exoplanets_sub-neptune-mass-recheck",
+      "files": [
+        "images/notes/2026-11-28-sub-neptune-mass-radius.jpg",
+        "images/notes/2026-11-28-sub-neptune-mass-radius-thumb.jpg"
+      ],
+      "credit": "Pierrot Lamontagne et al.; Figure 5 cropped from the accepted paper",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://arxiv.org/abs/2611.32356"
     }
   ]
 }
