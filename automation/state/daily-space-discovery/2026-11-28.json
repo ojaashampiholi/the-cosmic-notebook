@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "status": "selected",
-  "stage": "selection_frozen",
+  "stage": "verified",
   "workingTitle": "A uniform weigh-in redraws the interiors of four sub-Neptunes",
   "intendedFilename": "2026-11-28_exoplanets_sub-neptune-mass-recheck.json",
   "topic": "Exoplanets",
@@ -31,13 +31,21 @@
     }
   ],
   "image": {
-    "status": "not_checked"
+    "status": "included",
+    "id": "arxiv-2611-32356-figure-5",
+    "license": "CC BY 4.0",
+    "credit": "Pierrot Lamontagne et al.; Figure 5 cropped from the accepted paper",
+    "sourceUrl": "https://arxiv.org/abs/2611.32356",
+    "files": [
+      "images/notes/2026-11-28-sub-neptune-mass-radius.jpg",
+      "images/notes/2026-11-28-sub-neptune-mass-radius-thumb.jpg"
+    ]
   },
   "verification": {
     "measured": "Radial-velocity signals were measured across five spectrographs and four extraction pipelines for HARPS-N and ESPRESSO spectra.",
     "inferred": "Bulk compositions follow from comparing measured masses and published radii with interior models; mass and radius alone cannot distinguish water-rich interiors from thin hydrogen-helium envelopes.",
     "limitations": "Only four transiting planets achieved greater than three-sigma mass detections; K2-182 b is sampler-seed sensitive and Kepler-538 b depends on the adopted stellar-noise model.",
-    "sourceStatus": "Accepted paper HTML and arXiv record read; full figure and license verification pending.",
+    "sourceStatus": "Accepted paper read in full through arXiv HTML; arXiv submission history confirms first release on November 24, 2026; CC BY 4.0 license verified on the arXiv record.",
     "contentChecks": "pending",
     "imageChecks": "pending",
     "build": "pending",
@@ -54,5 +62,6 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-11-28T13:28:00Z"
+  "updatedAt": "2026-11-28T13:34:00Z",
+  "imageRights": "The arXiv record links the preprint to Creative Commons Attribution 4.0."
 }
