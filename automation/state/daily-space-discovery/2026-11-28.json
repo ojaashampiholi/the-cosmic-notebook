@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-28",
+  "status": "selected",
+  "stage": "selection_frozen",
+  "workingTitle": "A uniform weigh-in redraws the interiors of four sub-Neptunes",
+  "intendedFilename": "2026-11-28_exoplanets_sub-neptune-mass-recheck.json",
+  "topic": "Exoplanets",
+  "publicationDate": "2026-11-24",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Accepted for publication in Astronomy & Astrophysics; first released as arXiv:2611.32356 on November 24, 2026",
+  "primarySources": [
+    {
+      "label": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2611.32356"
+    },
+    {
+      "label": "Astronomy & Astrophysics DOI",
+      "url": "https://doi.org/10.1051/0004-6361/202662289"
+    }
+  ],
+  "coreFacts": [
+    "The authors applied one analysis framework to 1,039 vetted radial-velocity measurements for 12 systems containing 21 planetary signals.",
+    "Four transiting planets had mass detections above three sigma: Kepler-21 b, K2-66 b, Kepler-538 b, and K2-182 b.",
+    "Kepler-21 b is compatible with Earth-like rock, while the other three require volatile material such as water or a hydrogen-helium envelope.",
+    "Kepler-126 d received only a 95% upper limit below 17 Earth masses, replacing an earlier 55 ± 23 Earth-mass estimate that implied an extreme density."
+  ],
+  "sources": [
+    {
+      "label": "Lamontagne et al., A homogeneous mass campaign of transiting sub-Neptunes around FGK stars",
+      "url": "https://arxiv.org/abs/2611.32356"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "verification": {
+    "measured": "Radial-velocity signals were measured across five spectrographs and four extraction pipelines for HARPS-N and ESPRESSO spectra.",
+    "inferred": "Bulk compositions follow from comparing measured masses and published radii with interior models; mass and radius alone cannot distinguish water-rich interiors from thin hydrogen-helium envelopes.",
+    "limitations": "Only four transiting planets achieved greater than three-sigma mass detections; K2-182 b is sampler-seed sensitive and Kepler-538 b depends on the adopted stellar-noise model.",
+    "sourceStatus": "Accepted paper HTML and arXiv record read; full figure and license verification pending.",
+    "contentChecks": "pending",
+    "imageChecks": "pending",
+    "build": "pending",
+    "commitSha": null,
+    "readback": "pending",
+    "deployment": "pending",
+    "liveUrl": null,
+    "liveVerification": "pending"
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-11-28T13:28:00Z"
+}
