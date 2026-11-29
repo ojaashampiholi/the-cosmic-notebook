@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-29",
+  "status": "frozen",
+  "stage": "frozen",
+  "workingTitle": "How Mercury may have kept its giant-impact makeover",
+  "intendedFilename": "2026-11-29_solar-system_mercury-mantle-dust.json",
+  "topic": "Solar System & Planetary Science / Planet Formation",
+  "publicationDate": "2026-11-24",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Accepted by MNRAS on November 23, 2026; first released on arXiv on November 24, 2026",
+  "primarySources": [
+    {
+      "label": "Ghosh et al., The fate of Mercury's ejected mantle",
+      "url": "https://arxiv.org/abs/2611.33297"
+    }
+  ],
+  "coreFacts": [
+    "Mercury's metal core makes up about 70 percent of its mass, roughly twice Earth's core fraction.",
+    "The study evolved 40,000 test particles for 10 million years and coupled the orbital results to a statistical collisional-cascade model.",
+    "Without collisional depletion, 43.5 percent of the simulated particles returned to Mercury within 10 million years.",
+    "When collisions and dust-removal processes are included, debris is depleted faster than Mercury can reaccrete it in both modeled ejecta regimes.",
+    "The fastest proposed pathway, electromagnetic removal of charged nanodust from an optically thick disk, has an order-of-magnitude clearing time near 2,000 years."
+  ],
+  "sources": [
+    {
+      "label": "Accepted MNRAS paper on arXiv",
+      "url": "https://arxiv.org/abs/2611.33297"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "verification": {
+    "sourceStatus": "Full accepted paper read through arXiv HTML; arXiv submission history and paper acceptance date verified.",
+    "measured": "Mercury's present density and large inferred core fraction are observational constraints; the new debris history is a model result.",
+    "inferred": "The model shows that reaccretion need not erase a mantle-stripping impact, but does not prove that such an impact occurred.",
+    "limitations": "Idealized present-day planetary architecture, isotropic ejection, a single ejection speed, two limiting debris states, statistical collision treatment, and uncertain early-Sun nanograin charging."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-11-29T13:25:00Z"
+}
