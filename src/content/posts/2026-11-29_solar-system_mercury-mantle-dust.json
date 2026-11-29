@@ -1,0 +1,28 @@
+{
+  "title": "How Mercury may have kept its giant-impact makeover",
+  "topic": "Solar System & Planetary Science / Planet Formation",
+  "date": "2026-11-29",
+  "freshness": "Accepted by Monthly Notices of the Royal Astronomical Society on November 23, 2026, and first released on arXiv on November 24, 2026; preferred 15-day search window.",
+  "excerpt": "Mercury may have lost much of its rocky mantle in a giant impact, but the ejected material should have threatened to fall back. New simulations suggest collisions could grind that debris into dust and remove it faster than Mercury could reclaim it.",
+  "whyItMatters": "The work removes one long-standing objection to a giant-impact origin for Mercury's oversized metal core. It also shows that the aftermath of a collision, not just the impact itself, can decide the final composition of a rocky planet.",
+  "exploreFurther": {
+    "label": "Ghosh et al. on arXiv",
+    "url": "https://arxiv.org/abs/2611.33297"
+  },
+  "whatToExploreNext": "How could BepiColombo measurements of Mercury's surface composition distinguish a giant-impact history from formation out of unusually iron-rich material?",
+  "sources": [
+    {
+      "label": "The fate of Mercury's ejected mantle",
+      "url": "https://arxiv.org/abs/2611.33297"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-11-29-mercury-mantle-debris.jpg",
+    "thumbSrc": "images/notes/2026-11-29-mercury-mantle-debris-thumb.jpg",
+    "alt": "Scientific schematic comparing two modeled pathways for debris blasted from Mercury by a giant impact",
+    "credit": "Tuhin Ghosh et al.; Figure 1 from the accepted paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/abs/2611.33297"
+  },
+  "body": "## The problem with blasting away a mantle\n\nMercury is unusually rich in metal. Its iron core accounts for about 70 percent of the planet's mass, roughly twice Earth's core fraction. One possible explanation is a giant collision that stripped away much of a once thicker rocky mantle. Yet that idea has carried an awkward loose end: material blasted off Mercury should remain on crossing orbits, giving the planet repeated chances to sweep it back up.\n\nA new modeling study finds that this fallback need not undo the impact. The missing ingredient is what happens when the orbiting debris collides with itself. Those collisions can grind rocks into progressively finer dust, exposing the material to forces that gravity-only calculations omit.\n\nThe researchers began with 40,000 test particles launched from Mercury and followed them for 10 million years under the gravity of the planets from Mercury through Jupiter. The setup used one ejection speed and an isotropic spray, choices intended to favour reaccretion. In this purely dynamical calculation, 43.5 percent of the particles returned to Mercury. Venus collected 8.2 percent, while very little reached Earth, Mars, or the Sun.\n\n## Two routes from rock to removable dust\n\nThe team then coupled those orbital histories to a statistical model of collisions. They examined two limiting outcomes of a giant impact.\n\nIf the ejected mantle survives as fragments up to hundreds of kilometres wide, repeated high-speed collisions create a cascade of smaller pieces. The debris ring stays optically thin, meaning sunlight can reach its grains. Once the cascade reaches micrometre-sized dust, radiation pressure can blow particles away. In the modeled cases, that depletion occurs before much of the mantle can fall back.\n\nA hotter impact follows a different route. Vaporized rock can cool into millimetre- to centimetre-sized droplets, forming a dense, optically thick disk. Its interior is shielded from sunlight, so grains can keep colliding until they approach nanometre sizes. At that scale, collisions become less destructive and more like tiny inelastic bumps, flattening the dust into a thin ring.\n\nSolar ultraviolet light can then charge grains in the ring's exposed surface layers. The model estimates that electromagnetic forces could clear a canonical 0.1-Earth-mass disk in about 2,000 years. Over that interval, the gravity-only calculation would return only about 1.8 percent of the collisionally flattened debris to Mercury.\n\n## A plausible escape route, not an impact certificate\n\nThe observed fact is Mercury's high density and inferred large core. The new result is a model showing that debris removal can outrun reaccretion in both limiting cases. It does not demonstrate that a giant impact actually happened, nor does it rule out Mercury forming from iron-rich starting material.\n\nSeveral assumptions keep the conclusion provisional. The simulated young Solar System uses today's planetary architecture, one ejection speed, and idealized isotropic debris. Real ejecta would mix fragments, melt, vapor, and droplets. The fastest removal estimate also depends on uncertain nanograin charging, the young Sun's ultraviolet output, and how charged particles move through its magnetic field. The authors treat the 2,000-year figure as an order-of-magnitude estimate.\n\nEven with those limits, the study changes the accounting. A collision's outcome cannot be judged only at the instant of impact. The debris ring's later collisions, grain sizes, opacity, and interaction with starlight may decide whether a rocky world keeps its altered composition."
+}
