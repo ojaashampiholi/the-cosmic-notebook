@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "committed",
   "workingTitle": "How Mercury may have kept its giant-impact makeover",
   "intendedFilename": "2026-11-29_solar-system_mercury-mantle-dust.json",
   "topic": "Solar System & Planetary Science / Planet Formation",
@@ -43,14 +43,19 @@
     "measured": "Mercury's present density and large inferred core fraction are observational constraints; the new debris history is a model result.",
     "inferred": "The model shows that reaccretion need not erase a mantle-stripping impact, but does not prove that such an impact occurred.",
     "limitations": "Idealized present-day planetary architecture, isotropic ejection, a single ejection speed, two limiting debris states, statistical collision treatment, and uncertain early-Sun nanograin charging.",
-    "qa": "JSON schema, taxonomy, source links, 551-word body, humanizer gate, image ledger, image dimensions, image checks, Astro check, build, and discovery checks passed."
+    "qa": "JSON schema, taxonomy, source links, 551-word body, humanizer gate, image ledger, image dimensions, image checks, Astro check, build, discovery checks, and committed JSON readback passed."
+  },
+  "publication": {
+    "contentCommitSha": "eb8d184ecb4b59bbcc8584de0026f33ac091d58c",
+    "commitUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/commit/eb8d184ecb4b59bbcc8584de0026f33ac091d58c",
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-29_solar-system_mercury-mantle-dust/"
   },
   "recovery": {
     "selectionFrozen": true,
     "lastError": null,
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
-    "retryCount": 0,
-    "recoveredStage": null
+    "retryCount": 1,
+    "recoveredStage": "committed via authorized GitHub connection after direct Git transport lacked credentials"
   },
-  "updatedAt": "2026-11-29T13:26:00Z"
+  "updatedAt": "2026-11-29T13:27:00Z"
 }
