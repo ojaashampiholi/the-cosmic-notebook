@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "status": "committed",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "How Mercury may have kept its giant-impact makeover",
   "intendedFilename": "2026-11-29_solar-system_mercury-mantle-dust.json",
   "topic": "Solar System & Planetary Science / Planet Formation",
@@ -48,7 +48,12 @@
   "publication": {
     "contentCommitSha": "eb8d184ecb4b59bbcc8584de0026f33ac091d58c",
     "commitUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/commit/eb8d184ecb4b59bbcc8584de0026f33ac091d58c",
-    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-29_solar-system_mercury-mantle-dust/"
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-29_solar-system_mercury-mantle-dust/",
+    "deploymentRunId": 46267545792,
+    "deploymentUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/46267545792",
+    "deploymentConclusion": "success",
+    "liveHttpStatus": 200,
+    "liveVisualCheck": "Passed: title, date, topics, freshness, licensed schematic, source attribution, and article content rendered correctly."
   },
   "recovery": {
     "selectionFrozen": true,
@@ -57,5 +62,5 @@
     "retryCount": 1,
     "recoveredStage": "committed via authorized GitHub connection after direct Git transport lacked credentials"
   },
-  "updatedAt": "2026-11-29T13:27:00Z"
+  "updatedAt": "2026-11-29T13:29:00Z"
 }
