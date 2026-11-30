@@ -1,0 +1,28 @@
+{
+  "title": "The faintest supernova refused to fade quickly",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-11-30",
+  "freshness": "Peer-reviewed article published in Nature Astronomy on November 26, 2026; preferred 15-day search window.",
+  "excerpt": "SN 2024vjm was an exceptionally faint thermonuclear supernova, yet it dimmed more slowly than brighter explosions of its class. Its sluggish ejecta trapped radioactive energy, while an earlier Euclid image showed that the star system behind it was also unusually faint.",
+  "whyItMatters": "The result suggests that the weakest Type Iax supernovae can come from faint white-dwarf binaries and leave most of the exploding star behind. It also shows that the familiar rule linking supernova brightness and fading speed can reverse at the dimmest edge of the thermonuclear population.",
+  "exploreFurther": {
+    "label": "Zimmerman et al. on arXiv",
+    "url": "https://arxiv.org/abs/2602.09096"
+  },
+  "whatToExploreNext": "How could future Euclid and Roman pre-explosion images distinguish a white dwarf with a faint helium-star companion from a pair of white dwarfs?",
+  "sources": [
+    {
+      "label": "Nature Astronomy: A faint progenitor system for the faint Iax supernova 2024vjm",
+      "url": "https://www.nature.com/articles/s41550-026-03024-z"
+    },
+    {
+      "label": "Full accepted manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2602.09096"
+    },
+    {
+      "label": "University of Turku research release",
+      "url": "https://www.utu.fi/en/news/press-release/exceptionally-feeble-supernova-explosion-from-a-feeble-star"
+    }
+  ],
+  "body": "## A tiny thermonuclear explosion\n\nSN 2024vjm barely behaved like a supernova. At its brightest, it reached an absolute B-band magnitude of -12.68, hundreds of times fainter than a typical Type Ia supernova. Yet it faded surprisingly slowly. For ordinary Type Ia explosions, dimmer events usually lose their light faster. This object did the opposite.\n\nThe event belongs to the Type Iax class, a diverse family of weak thermonuclear explosions. A normal Type Ia supernova destroys a white dwarf, the dense remnant of a Sun-like star. Many Iax events are thought to begin when a white dwarf gains material from a companion and ignites without being completely disrupted. The faintest members have been harder to explain because models built for brighter Iax explosions do not reproduce them well.\n\nAn international team followed SN 2024vjm with telescopes across the world and in space. Its light curve was consistent with energy released by the decay of radioactive nickel-56, confirming a thermonuclear power source. The inferred nickel-56 mass was only 0.0036 times the Sun's mass, about two orders of magnitude below the yield of an ordinary Type Ia supernova.\n\n## Slow debris held on to the energy\n\nThe explosion's ejecta moved at about 3,000 kilometres per second in the earliest spectra and slowed below 1,000 kilometres per second by roughly 30 days after peak brightness. That is unusually sluggish for supernova debris.\n\nSlow expansion kept the material dense. Gamma rays from radioactive decay therefore remained trapped for about 70 to 80 days, compared with roughly 30 to 45 days in normal Type Ia explosions. Their energy kept heating the ejecta instead of escaping promptly, allowing this exceptionally faint event to linger. The team inferred an ejecta mass of about 0.1 solar masses. If the exploding object was a white dwarf, most of it must have survived as a gravitationally bound remnant.\n\nThis slow fading strengthens a tentative pattern among the faintest Type Iax supernovae. Below a certain brightness, the dimmer explosions may fade more slowly, reversing the trend seen in brighter thermonuclear supernovae. The present correlation is only about two-sigma, so more events are needed before treating it as a firm rule.\n\n## What Euclid did not see\n\nThe host galaxy NGC 6744 happened to be photographed by Euclid 11 months before the explosion. At the precisely measured supernova position, the researchers found no point source. Their conservative upper limit corresponds to an absolute Euclid VIS magnitude of -3.84, fainter than earlier candidate systems linked to Type Iax supernovae.\n\nA non-detection does not reveal the exact progenitor. It rules out many luminous massive-star and bright helium-star models, while leaving several faint systems possible. These include a white dwarf with a low-mass main-sequence or faint helium-star companion, or two white dwarfs. The local stellar population and thermonuclear light curve also make a massive-star core collapse unlikely.\n\nSN 2021fcg might have been even fainter, but uncertain dust extinction and missing colour measurements make that comparison unreliable. For SN 2024vjm, the evidence is unusually complete: a deep before-image, rapid follow-up, spectra, and a long light curve all point toward a weak white-dwarf explosion that ejected little mass, trapped its energy, and probably left a survivor."
+}
