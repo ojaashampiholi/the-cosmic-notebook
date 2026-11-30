@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "committed",
   "workingTitle": "The faintest supernova refused to fade quickly",
   "intendedFilename": "2026-11-30_stars_sn-2024vjm-faint-supernova.json",
   "topic": "Stars & Stellar Evolution",
@@ -48,7 +48,7 @@
     "measured": "The brightness, pre-explosion non-detection, light curve, spectra, nickel yield, expansion velocities, and ejecta mass estimate come from the paper's observations and modeling.",
     "inferred": "The observations favour a thermonuclear white-dwarf explosion in a faint binary system and imply a bound remnant, but do not uniquely identify the companion or explosion channel.",
     "limitations": "SN 2021fcg may have been fainter but lacks reliable colour and extinction constraints; the reversed brightness-decline correlation among faint Iax events is only about two-sigma with the present sample.",
-    "qa": "JSON schema, required fields, approved taxonomy, source links, 529-word body, humanizer gate, duplicate search, image checks, Astro check, build, and discovery checks passed."
+    "qa": "JSON schema, required fields, approved taxonomy, source links, 529-word body, humanizer gate, duplicate search, image checks, Astro check, build, and discovery checks passed. Committed JSON readback matched all intended required fields."
   },
   "recovery": {
     "selectionFrozen": true,
@@ -57,5 +57,10 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-11-30T13:14:00Z"
+  "updatedAt": "2026-11-30T13:15:00Z",
+  "publication": {
+    "contentCommitSha": "553463b1b7a80b05ec7c8674e61ef66fea2b7c10",
+    "commitUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/commit/553463b1b7a80b05ec7c8674e61ef66fea2b7c10",
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-30_stars_sn-2024vjm-faint-supernova/"
+  }
 }
