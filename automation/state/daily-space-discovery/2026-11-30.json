@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "status": "frozen",
+  "stage": "frozen",
+  "workingTitle": "The faintest supernova refused to fade quickly",
+  "intendedFilename": "2026-11-30_stars_sn-2024vjm-faint-supernova.json",
+  "topic": "Stars & Stellar Evolution",
+  "publicationDate": "2026-11-26",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed article published in Nature Astronomy on November 26, 2026",
+  "primarySources": [
+    {
+      "label": "Zimmerman et al., A faint progenitor system for the faint Iax supernova 2024vjm",
+      "url": "https://www.nature.com/articles/s41550-026-03024-z"
+    },
+    {
+      "label": "Full accepted manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2602.09096"
+    }
+  ],
+  "coreFacts": [
+    "SN 2024vjm reached an extinction-corrected B-band peak magnitude of -12.68 ± 0.1, making it arguably the faintest well-observed supernova to date.",
+    "A Euclid image taken 11 months before the explosion showed no point source at the supernova position; any progenitor system was fainter than an absolute VIS magnitude of -3.84 ± 0.19.",
+    "The light curve is consistent with energy from nickel-56 decay, with an inferred nickel-56 mass of 0.0036 solar masses.",
+    "The ejecta expanded at about 3,000 kilometres per second early on and below 1,000 kilometres per second by roughly 30 days, helping them trap gamma-ray energy for 70 to 80 days.",
+    "The inferred ejecta mass is about 0.1 solar masses, so a white-dwarf explosion would have left a gravitationally bound remnant."
+  ],
+  "sources": [
+    {
+      "label": "Nature Astronomy article",
+      "url": "https://www.nature.com/articles/s41550-026-03024-z"
+    },
+    {
+      "label": "Full manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2602.09096"
+    },
+    {
+      "label": "University of Turku research release",
+      "url": "https://www.utu.fi/en/news/press-release/exceptionally-feeble-supernova-explosion-from-a-feeble-star"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "verification": {
+    "sourceStatus": "Peer-reviewed version of record, full accepted manuscript, and university research release read.",
+    "measured": "The brightness, pre-explosion non-detection, light curve, spectra, nickel yield, expansion velocities, and ejecta mass estimate come from the paper's observations and modeling.",
+    "inferred": "The observations favour a thermonuclear white-dwarf explosion in a faint binary system and imply a bound remnant, but do not uniquely identify the companion or explosion channel.",
+    "limitations": "SN 2021fcg may have been fainter but lacks reliable colour and extinction constraints; the reversed brightness-decline correlation among faint Iax events is only about two-sigma with the present sample."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-11-30T13:13:00Z"
+}
