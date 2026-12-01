@@ -1,0 +1,24 @@
+{
+  "title": "A radio floor hints that quiet galaxies keep their black holes switched on",
+  "topic": "Galaxies & Galactic Evolution / Black Holes",
+  "date": "2026-12-01",
+  "freshness": "Peer-reviewed accepted manuscript published by Monthly Notices of the Royal Astronomical Society on November 24, 2026; preprint first posted November 19, 2026; found within the preferred 15-day window.",
+  "excerpt": "A study of 113,228 galaxies found a faint radio glow that stops declining with star formation and instead rises with stellar mass. The pattern may come from supermassive black holes accreting at extremely low rates, though the signal is statistical rather than a direct black-hole detection in every galaxy.",
+  "whyItMatters": "Radio light is widely used to estimate how quickly galaxies form stars. If weak black-hole activity adds a persistent radio floor, deep surveys must separate the two sources or they may overestimate star formation in quiet, massive galaxies.",
+  "exploreFurther": {
+    "label": "Shenoy et al. in Monthly Notices of the Royal Astronomical Society",
+    "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2261/9121470"
+  },
+  "whatToExploreNext": "How can sub-arcsecond radio images distinguish a weak black-hole jet from radio emission spread through a galaxy by star formation?",
+  "sources": [
+    {
+      "label": "MNRAS accepted manuscript",
+      "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2261/9121470"
+    },
+    {
+      "label": "Full manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2611.26618"
+    }
+  ],
+  "body": "## A glow beneath the usual radio signal\n\nGalaxies that form many stars are expected to shine at low radio frequencies. Massive stars end as supernovae, which accelerate charged particles. Those particles spiral through magnetic fields and release radio waves. For decades, astronomers have used this connection to turn a galaxy's radio luminosity into an estimate of its star-formation rate.\n\nA new analysis suggests that this conversion has a faint extra component. Shravya Shenoy and colleagues combined the deepest wide-field maps available at 150 megahertz from the LOFAR Two-metre Sky Survey with estimates of stellar mass and star formation for 113,228 galaxies. All lie at redshifts below 1, meaning their light comes from less than roughly the last eight billion years of cosmic history.\n\nThe team recovered the familiar pattern: more star formation generally means more radio emission. But among galaxies forming relatively few stars for their mass, the radio luminosity did not keep falling as expected. Instead, it reached a minimum level that rose steeply with the galaxy's stellar mass. This radio floor appeared between about 10^20 and 10^22 watts per hertz.\n\n## A black hole idling in the background\n\nThe researchers modeled the signal as the sum of two parts. One follows star formation. The other depends strongly on stellar mass and does not depend on the current star-formation rate. This two-component description fit the data substantially better than a star-formation-only model. The trend also survived tests using a mass-complete subsample of 86,117 galaxies, narrow redshift slices, and radio measurements at random sky positions.\n\nTheir preferred explanation is low-level activity from supermassive black holes. Gas falling toward a black hole can power jets that emit radio waves even when the galaxy lacks an obvious bright active nucleus. Scaling the faint radio signal to jet power gives effective accretion rates around one hundred-thousandth to one ten-thousandth of the Eddington rate, a reference level tied to the black hole's mass. These are estimates built from relations with substantial scatter, not measurements of the feeding rate in each object.\n\nThe authors tested other possibilities. Old radio lobes, compact stellar binaries, cosmic-ray confinement, dense environments, and errors in estimated star-formation rates could contribute. None naturally reproduced both the strength of the excess and its steep dependence on stellar mass. Even so, the survey reveals a population-level pattern. It does not prove that every galaxy in the sample contains a currently accreting black hole.\n\nThat distinction matters for the next generation of deep radio surveys. If black-hole activity places a floor beneath a galaxy's radio output, a single radio-to-star-formation conversion will make some quiet galaxies appear more productive than they are. Higher-resolution LOFAR observations and the Square Kilometre Array should help separate compact jets from radio emission spread across star-forming regions.\n\n**Measured:** a mass-dependent minimum in 150-megahertz luminosity across a sample of 113,228 galaxies.\n\n**Inferred:** widespread, very weak black-hole accretion is the most plausible source of the extra radio emission."
+}
