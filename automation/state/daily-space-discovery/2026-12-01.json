@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "status": "frozen_not_committed",
-  "stage": "draft_validated",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "A radio floor hints that quiet galaxies keep their black holes switched on",
   "intendedFilename": "2026-12-01_galaxies_quiet-black-holes-radio-floor.json",
   "topic": "Galaxies & Galactic Evolution / Black Holes",
@@ -44,7 +44,7 @@
     "measured": "The sample size, 150 MHz luminosities, stellar masses, star-formation rates, and mass-dependent radio floor are observational and model-fit results.",
     "inferred": "The black-hole accretion explanation is the authors' preferred interpretation, not a direct identification of an active nucleus in every individual galaxy.",
     "limitations": "The analysis covers one deep field and relies on modeled stellar masses and star-formation rates; effective accretion rates use scaling relations with substantial scatter.",
-    "qa": "Duplicate search found no matching discovery. Required JSON fields, approved taxonomy, 485-word body, source presence, humanizer gate, image checks, Astro check, full build, and discovery checks passed. The arXiv source returned HTTP 200; the MNRAS page was read successfully through web retrieval but returned HTTP 403 to a command-line bot request."
+    "qa": "Duplicate search found no matching discovery. Required JSON fields, approved taxonomy, 485-word body, source presence, humanizer gate, image checks, Astro check, full build, and discovery checks passed. The arXiv source returned HTTP 200; the MNRAS page was read successfully through web retrieval but returned HTTP 403 to a command-line bot request. Committed JSON readback matched every required field. The exact content commit's Pages deployment succeeded, the live URL returned HTTP 200, and browser rendering was checked."
   },
   "recovery": {
     "selectionFrozen": true,
@@ -53,5 +53,15 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-01T12:51:00Z"
+  "updatedAt": "2026-12-01T12:53:00Z",
+  "publication": {
+    "contentCommitSha": "e9c9b1e5e12be7e8f4aa2a2be1b3ce77f1863235",
+    "commitUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/commit/e9c9b1e5e12be7e8f4aa2a2be1b3ce77f1863235",
+    "deploymentRunId": 46650048234,
+    "deploymentUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/46650048234",
+    "deploymentConclusion": "success",
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-01_galaxies_quiet-black-holes-radio-floor/",
+    "liveHttpStatus": 200,
+    "liveVisualCheck": "passed"
+  }
 }
