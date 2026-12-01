@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "status": "frozen_not_committed",
-  "stage": "frozen",
+  "stage": "draft_validated",
   "workingTitle": "A radio floor hints that quiet galaxies keep their black holes switched on",
   "intendedFilename": "2026-12-01_galaxies_quiet-black-holes-radio-floor.json",
   "topic": "Galaxies & Galactic Evolution / Black Holes",
@@ -36,14 +36,15 @@
     }
   ],
   "image": {
-    "status": "not_checked",
-    "reason": null
+    "status": "skipped",
+    "reason": "The rolling newest ten already contain six illustrated notes, so the image target remains satisfied without adding a weak or unnecessary visual."
   },
   "verification": {
     "sourceStatus": "Peer-reviewed accepted manuscript and full open preprint read.",
     "measured": "The sample size, 150 MHz luminosities, stellar masses, star-formation rates, and mass-dependent radio floor are observational and model-fit results.",
     "inferred": "The black-hole accretion explanation is the authors' preferred interpretation, not a direct identification of an active nucleus in every individual galaxy.",
-    "limitations": "The analysis covers one deep field and relies on modeled stellar masses and star-formation rates; effective accretion rates use scaling relations with substantial scatter."
+    "limitations": "The analysis covers one deep field and relies on modeled stellar masses and star-formation rates; effective accretion rates use scaling relations with substantial scatter.",
+    "qa": "Duplicate search found no matching discovery. Required JSON fields, approved taxonomy, 485-word body, source presence, humanizer gate, image checks, Astro check, full build, and discovery checks passed. The arXiv source returned HTTP 200; the MNRAS page was read successfully through web retrieval but returned HTTP 403 to a command-line bot request."
   },
   "recovery": {
     "selectionFrozen": true,
@@ -52,5 +53,5 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-01T12:47:00Z"
+  "updatedAt": "2026-12-01T12:51:00Z"
 }
