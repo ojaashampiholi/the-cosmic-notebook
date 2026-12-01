@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "status": "frozen_not_committed",
+  "stage": "frozen",
+  "workingTitle": "A radio floor hints that quiet galaxies keep their black holes switched on",
+  "intendedFilename": "2026-12-01_galaxies_quiet-black-holes-radio-floor.json",
+  "topic": "Galaxies & Galactic Evolution / Black Holes",
+  "publicationDate": "2026-11-24",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed accepted manuscript published by Monthly Notices of the Royal Astronomical Society on November 24, 2026; preprint first posted November 19, 2026",
+  "primarySources": [
+    {
+      "label": "Shenoy et al., Every galaxy is a radio source",
+      "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2261/9121470"
+    },
+    {
+      "label": "Full manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2611.26618"
+    }
+  ],
+  "coreFacts": [
+    "The study combined the deepest wide-field 150 MHz LOFAR mosaics with stellar-mass and star-formation estimates for 113,228 galaxies at redshift below 1.",
+    "At radio luminosities around 10^20 to 10^22 watts per hertz, the team found a minimum radio luminosity that rises with stellar mass but is independent of star-formation rate.",
+    "A two-component model containing star-formation and mass-dependent accretion terms fit significantly better than a star-formation-only model, with a Bayesian Information Criterion difference greater than 10.",
+    "The preferred interpretation is widespread low-level activity from supermassive black holes at effective Eddington-scaled accretion rates around 10^-5 to 10^-4.",
+    "This interpretation is not a direct detection of accretion in each galaxy; cosmic-ray confinement, environment, stellar binaries, and star-formation-rate systematics were considered but did not naturally reproduce the full trend."
+  ],
+  "sources": [
+    {
+      "label": "MNRAS accepted manuscript",
+      "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2261/9121470"
+    },
+    {
+      "label": "Full manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2611.26618"
+    }
+  ],
+  "image": {
+    "status": "not_checked",
+    "reason": null
+  },
+  "verification": {
+    "sourceStatus": "Peer-reviewed accepted manuscript and full open preprint read.",
+    "measured": "The sample size, 150 MHz luminosities, stellar masses, star-formation rates, and mass-dependent radio floor are observational and model-fit results.",
+    "inferred": "The black-hole accretion explanation is the authors' preferred interpretation, not a direct identification of an active nucleus in every individual galaxy.",
+    "limitations": "The analysis covers one deep field and relies on modeled stellar masses and star-formation rates; effective accretion rates use scaling relations with substantial scatter."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-12-01T12:47:00Z"
+}
