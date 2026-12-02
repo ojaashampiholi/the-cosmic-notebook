@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "status": "in_progress",
-  "stage": "selection_frozen",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "Gaia turns stellar wobbles into a census of 26 dormant black holes",
   "intendedFilename": "2026-12-02_black-holes_gaia-dormant-black-hole-census.json",
   "topic": "Black Holes",
@@ -41,14 +41,15 @@
   ],
   "image": {
     "status": "skipped",
-    "reason": "The rolling newest ten will still contain six illustrated notes, so the image target remains satisfied without adding an unnecessary release graphic."
+    "reason": "The rolling newest ten contain six illustrated notes, so the image target remains satisfied without adding an unnecessary release graphic."
   },
   "verification": {
     "sourceStatus": "Official ESA Gaia DR4 catalogue documentation, the Gaia paper index, and the original UCL research release read.",
     "measured": "Gaia measured repeated positions and orbital motions of the visible companions across the sky.",
     "inferred": "The companion masses and black-hole classifications come from orbital modeling plus the absence of light expected from a normal star of that mass.",
     "limitations": "The catalogue is a first release-level census rather than a complete count of the Milky Way's dormant black holes; formation pathways remain uncertain.",
-    "exception": "Black Holes also appeared in the December 1 note, but Gaia's same-day first catalogue is unusually important and no comparably strong, distinct result was found in the preferred freshness window."
+    "exception": "Black Holes also appeared in the December 1 note, but Gaia's same-day first catalogue is unusually important and no comparably strong, distinct result was found in the preferred freshness window.",
+    "qa": "Duplicate search found no matching discovery. Required JSON fields, approved taxonomy, 480-word body, source presence, humanizer gate, image checks, Astro check, full build, and discovery checks passed. All three source URLs returned HTTP 200. Committed JSON readback matched every required field. The exact content commit's Pages deployment succeeded, the live URL returned HTTP 200, and browser rendering was checked."
   },
   "recovery": {
     "selectionFrozen": true,
@@ -57,5 +58,15 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-02T13:05:00Z"
+  "updatedAt": "2026-12-02T13:10:00Z",
+  "publication": {
+    "contentCommitSha": "80012fda0972bda68bef6fe3fb0a7a1d5cf969de",
+    "commitUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/commit/80012fda0972bda68bef6fe3fb0a7a1d5cf969de",
+    "deploymentRunId": 46888250539,
+    "deploymentUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/46888250539",
+    "deploymentConclusion": "success",
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-02_black-holes_gaia-dormant-black-hole-census/",
+    "liveHttpStatus": 200,
+    "liveVisualCheck": "passed"
+  }
 }
