@@ -1,0 +1,28 @@
+{
+  "title": "Gaia turns stellar wobbles into a census of 26 dormant black holes",
+  "topic": "Black Holes",
+  "date": "2026-12-02",
+  "freshness": "Gaia Data Release 4 and its dormant-black-hole catalogue were released on December 2, 2026; found within the preferred 15-day window.",
+  "excerpt": "Gaia has assembled a catalogue of 26 dormant black holes in wide binary systems, including 23 not previously reported. It found them through the tiny orbital wobbles of visible companion stars rather than light from the black holes themselves.",
+  "whyItMatters": "Most known stellar-mass black holes reveal themselves by feeding on nearby matter. Gaia's census exposes a quieter population and gives astronomers a new way to test how massive stars die and how black-hole binaries survive in unexpectedly wide orbits.",
+  "exploreFurther": {
+    "label": "Gaia DR4 dormant-black-hole catalogue and paper index",
+    "url": "https://www.cosmos.esa.int/web/gaia/dr4-papers"
+  },
+  "whatToExploreNext": "Which binary-evolution pathways can leave a newly formed black hole bound to a companion in an orbit wide enough to prevent bright X-ray accretion?",
+  "sources": [
+    {
+      "label": "Gaia DR4 dormant-black-hole catalogue and paper index",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-papers"
+    },
+    {
+      "label": "UCL Gaia DR4 research release",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+    },
+    {
+      "label": "ESA Gaia DR4 release overview",
+      "url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    }
+  ],
+  "body": "## Black holes found without a glow\n\nA black hole does not have to shine to give itself away. In Gaia Data Release 4, astronomers tracked the small loops that visible stars trace while orbiting unseen companions. The result is a catalogue of 26 dormant stellar-mass black holes in binary systems, including 23 that had not previously been reported.\n\nDormant means that a black hole is not pulling enough gas from its companion to produce bright X-rays. That makes it hard to find with the method that revealed many familiar black-hole binaries. Gaia instead measures astrometry: the changing positions of objects on the sky. Its fourth release covers 66 months and contains about 1.5 trillion observations. Repeated position measurements allow an orbital wobble to emerge from a star's ordinary motion through the Milky Way.\n\nThe wobble alone does not photograph a black hole. Astronomers fit an orbit, estimate the visible star's mass and calculate the mass required for the unseen companion. If the companion is several times as massive as the Sun yet contributes none of the light expected from a normal star, a black hole becomes the physical explanation. The release includes a dedicated `bh_two_body_orbit` table so researchers can examine the systems and their fitted properties.\n\n## A heavier record and a strange nearby pair\n\nEvery newly reported dark companion is estimated to exceed five solar masses. The standout, called BH15, is about 37 times the Sun's mass. It orbits a star with roughly 80 percent of the Sun's mass, and the system lies about 8,800 light-years away. That makes BH15 the most massive dormant black hole identified in the Milky Way so far, surpassing Gaia BH3, whose early release in 2024 had already challenged the local mass record.\n\nAt the other end of the distance scale, the catalogue's nearest system is about 650 light-years away. Its roughly ten-solar-mass black hole orbits a white dwarf, the compact remnant left after a Sun-like star sheds its outer layers. It is the first observed pairing of these two kinds of stellar remnant.\n\nThe wide orbits are part of the scientific puzzle. These black holes sit too far from their companions to draw much material and light up, which explains their silence. Yet the systems had to survive the violent death of the black hole's progenitor star. Their present orbits can therefore test models of mass loss, supernova kicks and interactions among multiple stars.\n\nThis is not a complete count of dormant black holes in the Galaxy. Gaia can detect only systems whose companion is visible and whose motion produces a measurable orbit over the observing span. The catalogue is a carefully selected sample of what the mission could recognize, not an estimate of the unseen total.\n\n**Measured:** repeated positions and orbital motion of the visible companions.\n\n**Inferred:** the dark companions' masses and lack of expected starlight identify them as black holes."
+}
