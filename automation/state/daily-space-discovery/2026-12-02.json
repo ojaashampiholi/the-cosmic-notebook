@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "status": "in_progress",
+  "stage": "selection_frozen",
+  "workingTitle": "Gaia turns stellar wobbles into a census of 26 dormant black holes",
+  "intendedFilename": "2026-12-02_black-holes_gaia-dormant-black-hole-census.json",
+  "topic": "Black Holes",
+  "publicationDate": "2026-12-02",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Gaia Data Release 4 and its performance-verification catalogue were released on December 2, 2026",
+  "primarySources": [
+    {
+      "label": "Gaia DR4 dormant-black-hole catalogue and paper index",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-papers"
+    },
+    {
+      "label": "UCL Gaia DR4 research release",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+    }
+  ],
+  "coreFacts": [
+    "Gaia DR4 contains a dedicated bh_two_body_orbit table and a performance-verification study titled Gaia Data Release 4: Dormant black holes discovered in binaries.",
+    "The release adds 23 dormant black holes to the three Gaia systems already reported, producing a catalogue of 26 systems.",
+    "Gaia identifies the unseen companions through the orbital wobble of visible stars, then uses the orbit and stellar properties to infer companion masses too large and too dark to be ordinary stars.",
+    "The catalogue includes BH15, a roughly 37-solar-mass dormant black hole about 8,800 light-years away, and the nearest listed system, about 650 light-years away, in which a black hole orbits with a white dwarf.",
+    "The systems are wide enough that their black holes do not pull enough material from their companions to glow strongly in X-rays; how such wide binaries formed remains an open problem."
+  ],
+  "sources": [
+    {
+      "label": "Gaia DR4 dormant-black-hole catalogue and paper index",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-papers"
+    },
+    {
+      "label": "UCL Gaia DR4 research release",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+    },
+    {
+      "label": "ESA Gaia DR4 release overview",
+      "url": "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet"
+    }
+  ],
+  "image": {
+    "status": "skipped",
+    "reason": "The rolling newest ten will still contain six illustrated notes, so the image target remains satisfied without adding an unnecessary release graphic."
+  },
+  "verification": {
+    "sourceStatus": "Official ESA Gaia DR4 catalogue documentation, the Gaia paper index, and the original UCL research release read.",
+    "measured": "Gaia measured repeated positions and orbital motions of the visible companions across the sky.",
+    "inferred": "The companion masses and black-hole classifications come from orbital modeling plus the absence of light expected from a normal star of that mass.",
+    "limitations": "The catalogue is a first release-level census rather than a complete count of the Milky Way's dormant black holes; formation pathways remain uncertain.",
+    "exception": "Black Holes also appeared in the December 1 note, but Gaia's same-day first catalogue is unusually important and no comparably strong, distinct result was found in the preferred freshness window."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-12-02T13:05:00Z"
+}
