@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "status": "in_progress",
-  "stage": "selection_frozen",
+  "stage": "draft_validated",
   "workingTitle": "A bare super-Earth may have stored light elements in its core",
   "intendedFilename": "2026-12-03_exoplanets_toi-1685b-bare-core.json",
   "topic": "Exoplanets",
@@ -28,14 +28,24 @@
     }
   ],
   "image": {
-    "status": "not_checked",
-    "reason": null
+    "status": "skipped",
+    "reason": "A directly relevant Subaru artist concept was found, but its source page provides no open reuse license and requires permission. Published without an image."
   },
   "verification": {
     "sourceStatus": "Full primary preprint and methods/results sections read.",
     "measured": "Two NIRISS transit spectra, the combined transmission spectrum, mass, radius, and flat-spectrum statistical tests.",
     "inferred": "A barren surface and light-element sequestration in the core are favored interpretations, not direct observations.",
-    "limitations": "The work is an unreviewed preprint; high-altitude aerosols and compact secondary atmospheres remain viable, and interior inferences depend on mass-radius uncertainties."
+    "limitations": "The work is an unreviewed preprint; high-altitude aerosols and compact secondary atmospheres remain viable, and interior inferences depend on mass-radius uncertainties.",
+    "qa": {
+      "jsonParsed": true,
+      "requiredFields": true,
+      "bodyWordCount": 508,
+      "topicValid": true,
+      "sourceLinksPresent": true,
+      "humanizerGatePassed": true,
+      "imageCheck": "41 tracked images, no repeats",
+      "build": "Astro build and discovery checks passed for 98 notes and 115 pages"
+    }
   },
   "recovery": {
     "selectionFrozen": true,
@@ -44,5 +54,5 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-03T13:00:00Z"
+  "updatedAt": "2026-12-03T13:01:17.216Z"
 }
