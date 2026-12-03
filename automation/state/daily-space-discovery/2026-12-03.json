@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "status": "in_progress",
+  "stage": "selection_frozen",
+  "workingTitle": "A bare super-Earth may have stored light elements in its core",
+  "intendedFilename": "2026-12-03_exoplanets_toi-1685b-bare-core.json",
+  "topic": "Exoplanets",
+  "publicationDate": "2026-11-25",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Unreviewed preprint first posted November 25, 2026",
+  "primarySources": [
+    {
+      "label": "Adamski et al. preprint on TOI-1685b",
+      "url": "https://arxiv.org/abs/2611.35331"
+    }
+  ],
+  "coreFacts": [
+    "The study presents the first JWST NIRISS/SOSS transmission spectrum of TOI-1685b, based on two transits spanning 0.6 to 2.8 micrometers and analyzed with two independent reduction pipelines.",
+    "The planet is about 3.03 Earth masses, 1.43 Earth radii, and roughly 1,060 kelvin in equilibrium temperature.",
+    "The combined NIRISS and earlier NIRSpec transmission spectrum is largely featureless; cloud-free hydrogen-rich atmospheres above 1 millibar are excluded at greater than 3-sigma confidence.",
+    "A barren surface, high-altitude aerosols, or a compact high-molecular-weight secondary atmosphere remain compatible with the data, so the spectrum does not prove that the planet has no atmosphere.",
+    "Interior models can match the measured mass and radius with a smaller iron core or with hydrogen and oxygen incorporated into an Earth-like metal core; the latter is the authors' favored interpretation but is not uniquely measured."
+  ],
+  "sources": [
+    {
+      "label": "Full preprint on arXiv",
+      "url": "https://arxiv.org/abs/2611.35331"
+    }
+  ],
+  "image": {
+    "status": "not_checked",
+    "reason": null
+  },
+  "verification": {
+    "sourceStatus": "Full primary preprint and methods/results sections read.",
+    "measured": "Two NIRISS transit spectra, the combined transmission spectrum, mass, radius, and flat-spectrum statistical tests.",
+    "inferred": "A barren surface and light-element sequestration in the core are favored interpretations, not direct observations.",
+    "limitations": "The work is an unreviewed preprint; high-altitude aerosols and compact secondary atmospheres remain viable, and interior inferences depend on mass-radius uncertainties."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-12-03T13:00:00Z"
+}
