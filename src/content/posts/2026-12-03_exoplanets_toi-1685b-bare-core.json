@@ -1,0 +1,24 @@
+{
+  "title": "A bare super-Earth may have stored light elements in its core",
+  "topic": "Exoplanets",
+  "date": "2026-12-03",
+  "freshness": "Unreviewed preprint first posted November 25, 2026; preliminary result found within the preferred 15-day window.",
+  "excerpt": "JWST found no clear atmospheric features while TOI-1685b crossed its star, ruling out a substantial cloud-free hydrogen envelope. The hot super-Earth may instead carry some of its light elements inside its metal core, though that interior remains a model-based interpretation rather than a direct measurement.",
+  "whyItMatters": "A rocky planet can lose its visible atmosphere without erasing every trace of its volatile-rich past. If hydrogen and oxygen can move into a planet's deep interior, a bare surface may reveal less about where and how that world formed than astronomers once expected.",
+  "exploreFurther": {
+    "label": "Adamski et al. preprint on TOI-1685b",
+    "url": "https://arxiv.org/abs/2611.35331"
+  },
+  "whatToExploreNext": "How can future measurements separate a truly bare rocky surface from a compact secondary atmosphere or high-altitude haze?",
+  "sources": [
+    {
+      "label": "Full TOI-1685b preprint on arXiv",
+      "url": "https://arxiv.org/abs/2611.35331"
+    },
+    {
+      "label": "Earlier JWST NIRSpec study in Monthly Notices of the Royal Astronomical Society",
+      "url": "https://academic.oup.com/mnras/article/545/4/staf2187/8378092"
+    }
+  ],
+  "body": "## A planet that leaves almost no spectral fingerprints\n\nTOI-1685b is a hot super-Earth that may have lost nearly all of its original atmosphere. When the planet passed in front of its star, the James Webb Space Telescope found no convincing pattern from gases around it. Instead, a new analysis suggests that some of the light elements once associated with an atmosphere could now be locked deep inside the planet.\n\nThe planet has about 3.03 times Earth's mass and 1.43 times its radius. Its estimated equilibrium temperature is roughly 1,060 kelvin. Researchers observed two transits with Webb's NIRISS instrument, measuring wavelengths from 0.6 to 2.8 micrometres. They reduced the data through two independent pipelines and combined the result with an earlier NIRSpec observation at longer infrared wavelengths.\n\nTransmission spectroscopy looks for small changes in a star's light as that light filters through a planet's atmosphere. Molecules absorb particular wavelengths, producing a pattern of peaks and dips. TOI-1685b's spectrum stayed largely flat. Statistical tests found no significant structure beyond the measurement noise, while a gentle slope at short wavelengths could be explained by brighter patches on the star rather than by the planet.\n\n## What the flat line excludes\n\nThe analysis rules out cloud-free atmospheres dominated by hydrogen and helium at pressures above one millibar with greater than three-sigma confidence. Such an extended primordial envelope would create features too large for Webb to miss. This agrees with earlier NIRSpec observations and with models in which intense radiation strips gas from close-in rocky planets.\n\nBut a flat spectrum is not the same as proof of no atmosphere. A thin hydrogen layer, a compact atmosphere made of heavier molecules, or high-altitude aerosols could all mute the expected signals. Cloud-free secondary atmospheres dominated by water, carbon dioxide, carbon monoxide or methane remain compatible with the data. The planet's low measured reflectivity and very hot dayside make a bare surface more likely, but they do not settle the question.\n\nWith little room for a thick gaseous envelope, the researchers examined the planet's interior. Its measured bulk density is 5.74 plus or minus 0.79 grams per cubic centimetre, slightly lower than predicted for an Earth-like mixture at this higher mass. One explanation is a smaller iron core. Another is an Earth-sized core made less dense by hydrogen and oxygen mixed into its metal. Models matching the observations allow about 1.3 to 3 percent hydrogen and 6 to 14 percent oxygen by core mass.\n\nThe authors favor the light-element explanation because the host star is rich in metals, which makes an unusually iron-poor planet less expected. Still, the present mass and radius do not uniquely reveal the interior, and the conclusion depends on the adopted radius. The study is also an unreviewed preprint. Its most durable lesson is therefore narrower: losing a visible atmosphere need not mean losing every volatile from a planet.\n\n**Measured:** a largely featureless combined Webb transmission spectrum, plus the planet's mass and radius.\n\n**Inferred:** TOI-1685b is probably a bare rock, and hydrogen and oxygen may help lower the density of its metal core."
+}
