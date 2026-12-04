@@ -1,6 +1,17 @@
 {
   "images": [
     {
+      "id": "arxiv-2611-24533-figure-2-crop",
+      "note": "2026-12-04_stars_welopoai-wide-survivor",
+      "files": [
+        "images/notes/2026-12-04-welopoai-alopeke.png",
+        "images/notes/2026-12-04-welopoai-alopeke-thumb.png"
+      ],
+      "credit": "Étienne Artigau et al.; Figure 2 cropped from the paper",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://arxiv.org/html/2611.24533#S3.F2"
+    },
+    {
       "id": "rubin-noirlab2626a-2026-ed138-orbital-arc",
       "note": "2026-10-30_solar-system_rubin-2026-ed138-dwarf-planet-candidate",
       "files": [

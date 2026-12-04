@@ -1,0 +1,32 @@
+{
+  "title": "A nearby triple star survived a stellar death without tightening",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-04",
+  "freshness": "Peer-reviewed Astronomy & Astrophysics article published online November 19, 2026; selected within the preferred 15-day window.",
+  "excerpt": "Astronomers found a white dwarf hidden beside a nearby red dwarf, turning an ordinary-looking star into the closest known triple system with two white dwarfs. The inner pair remains on a surprisingly wide orbit even though the white dwarf's giant ancestor should have pulled its companion much closer.",
+  "whyItMatters": "Welopō‘ai preserves an outcome that standard binary evolution does not readily explain. Its precisely measured stars can test how mass loss, tides and the gravity of a third star reshape stellar families as Sun-like stars die.",
+  "exploreFurther": {
+    "label": "Artigau et al. in Astronomy & Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/202661214"
+  },
+  "whatToExploreNext": "How could the distant white dwarf have changed the inner pair's orbit while one star expanded into a giant?",
+  "sources": [
+    {
+      "label": "Full open-access paper by Artigau et al.",
+      "url": "https://arxiv.org/html/2611.24533"
+    },
+    {
+      "label": "Canada-France-Hawaiʻi Telescope discovery release",
+      "url": "https://www.cfht.hawaii.edu/en/news/welopoai/CFHT_Welopoai_Web_Release.html"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-04-welopoai-alopeke.png",
+    "thumbSrc": "images/notes/2026-12-04-welopoai-alopeke-thumb.png",
+    "alt": "Two Gemini speckle images showing the faint white dwarf Welopō‘ai Ab at its measured 2023 and 2024 positions beside the brighter red dwarf",
+    "credit": "Étienne Artigau et al.; Figure 2 cropped from the paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2611.24533#S3.F2"
+  },
+  "body": "## A planet search finds a dead star\n\nWelopō‘ai looked like a nearby red dwarf with one distant white dwarf companion. A search for planets revealed something stranger: another white dwarf was hiding much closer to the red star. The discovery makes Welopō‘ai the nearest known hierarchical triple system containing two white dwarfs, at 8.46 parsecs, or about 28 light-years, from Earth.\n\nThe first clue came from SPIRou, an instrument that tracks motion through shifts in a star's spectrum. Across 103 observing epochs over 4.8 years, the red dwarf's speed changed by roughly 16 kilometres per second from one extreme to the other. That was far too large for a planet. The unseen object had to contain more than half the Sun's mass while contributing little light.\n\nGemini North then resolved the faint companion in high-resolution images. Combining those positions with the velocity measurements gave the researchers a precise orbit and two dynamical masses. The red dwarf, Welopō‘ai Aa, has 0.419 times the Sun's mass. The newly identified white dwarf, Ab, has 0.618 solar masses. They orbit every 9.83 years at an average scale of 4.644 astronomical units, a little wider than Jupiter's distance from the Sun.\n\nThe previously known white dwarf, Welopō‘ai B, sits at least 123.9 astronomical units from the inner pair and needs more than 1,000 years to complete an orbit. Both white dwarfs indicate that the system is roughly 9 to 11 billion years old.\n\n## Why the wide orbit is puzzling\n\nA white dwarf is the compact core left when a Sun-like star exhausts its fuel and sheds its outer layers. Before Ab became one, its ancestor probably had about 1.4 solar masses. It expanded into an enormous giant and lost roughly 0.8 solar masses.\n\nIf mass loss alone expanded the orbit to its present size, the red dwarf and the giant would previously have been separated by about 2.6 astronomical units. The giant could have reached a radius near 1.2 astronomical units. At that distance, tides and at least a grazing encounter with the giant's envelope appear difficult to avoid. Such interactions usually drain orbital energy and leave the surviving stars circling each other in hours or days. Welopō‘ai's inner pair still takes almost ten years.\n\nThe outer white dwarf may have complicated the story. Its gravity can trade inclination for eccentricity in the inner orbit through Kozai-Lidov oscillations, periodically bringing the two inner stars closer together. Yet the outer orbit's full three-dimensional shape has not been measured, so its past influence is uncertain. The authors say detailed simulations of tides, mass transfer, mass loss and three-body dynamics are needed before any survival route can be claimed.\n\nThe result also supplies an unusually precise stellar benchmark. Ab's mass uncertainty is about 0.7 percent, the best precision reported for a dynamically weighed white dwarf within 20 parsecs. That helps test models connecting a white dwarf's mass, radius and cooling age.\n\n**Measured:** a large velocity signal, direct images of the inner white dwarf, the inner orbit and the masses of both inner stars.\n\n**Inferred:** strong interaction probably occurred while Ab's ancestor was a giant, but the mechanism that preserved the wide orbit remains unresolved."
+}
