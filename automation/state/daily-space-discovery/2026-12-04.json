@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "status": "in_progress",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "A nearby triple star survived a stellar death without tightening",
   "intendedFilename": "2026-12-04_stars_welopoai-wide-survivor.json",
   "topic": "Stars & Stellar Evolution",
@@ -71,7 +71,24 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-04T13:21:11.132Z",
+  "updatedAt": "2026-12-04T13:24:22.207Z",
   "contentCommit": "5953ea3e523858156b072637663bb912c57a4399",
-  "publishedFile": "src/content/posts/2026-12-04_stars_welopoai-wide-survivor.json"
+  "publishedFile": "src/content/posts/2026-12-04_stars_welopoai-wide-survivor.json",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-04_stars_welopoai-wide-survivor/",
+  "deployment": {
+    "workflow": "Deploy Astro site to GitHub Pages",
+    "runId": 47342860929,
+    "runUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/47342860929",
+    "headSha": "5953ea3e523858156b072637663bb912c57a4399",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveVerification": {
+    "httpStatus": 200,
+    "titlePresent": true,
+    "imagePresent": true,
+    "sourcePresent": true,
+    "visualCheck": "passed",
+    "checkedUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-04_stars_welopoai-wide-survivor/"
+  }
 }
