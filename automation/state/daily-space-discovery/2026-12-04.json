@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-04",
+  "status": "in_progress",
+  "stage": "selection_frozen",
+  "workingTitle": "A nearby triple star survived a stellar death without tightening",
+  "intendedFilename": "2026-12-04_stars_welopoai-wide-survivor.json",
+  "topic": "Stars & Stellar Evolution",
+  "publicationDate": "2026-11-19",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed Astronomy & Astrophysics article published online November 19, 2026",
+  "primarySources": [
+    {
+      "label": "Artigau et al. paper in Astronomy & Astrophysics",
+      "url": "https://doi.org/10.1051/0004-6361/202661214"
+    },
+    {
+      "label": "Full open-access paper on arXiv",
+      "url": "https://arxiv.org/html/2611.24533"
+    }
+  ],
+  "coreFacts": [
+    "Welopō‘ai is 8.46 parsecs away and is the nearest known hierarchical triple containing two white dwarfs.",
+    "The inner pair consists of a 0.4189-solar-mass red dwarf and a 0.6180-solar-mass white dwarf in a 9.83-year orbit with a 4.644-au semi-major axis.",
+    "SPIRou recorded 103 observing epochs across 4.8 years and a roughly 16 km/s peak-to-peak radial-velocity signal; Gemini imaging directly detected the white dwarf.",
+    "The outer white dwarf lies at a projected 123.9 au and takes more than 1,000 years to orbit.",
+    "Simple mass-loss reconstruction places the inner pair near 2.6 au before the white-dwarf progenitor lost its envelope, close enough for strong tides or partial envelope interaction, yet the pair did not shrink into the tight orbit typical of post-common-envelope binaries.",
+    "The exact survival path remains unresolved; Kozai-Lidov effects, partial envelope grazing, and coupled tidal and mass-transfer evolution are interpretations requiring future modeling."
+  ],
+  "sources": [
+    {
+      "label": "Peer-reviewed Astronomy & Astrophysics paper",
+      "url": "https://doi.org/10.1051/0004-6361/202661214"
+    },
+    {
+      "label": "Canada-France-Hawaiʻi Telescope release",
+      "url": "https://www.cfht.hawaii.edu/en/news/welopoai/CFHT_Welopoai_Web_Release.html"
+    }
+  ],
+  "image": {
+    "status": "not_checked",
+    "reason": "A directly relevant CC BY 4.0 figure from the open-access paper has been identified and is being processed."
+  },
+  "verification": {
+    "sourceStatus": "Full open-access peer-reviewed paper, abstract, methods, results, discussion, and conclusion read.",
+    "measured": "Radial velocities, direct speckle and near-infrared imaging, relative astrometry, orbital parameters, and dynamical masses.",
+    "inferred": "The inner pair probably underwent strong tidal interaction or partial common-envelope grazing; the mechanism that preserved its wide orbit is not established.",
+    "limitations": "The outer orbit's full three-dimensional geometry is not yet known, and evolutionary explanations require coupled numerical simulations."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-12-04T13:18:36.217Z"
+}
