@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "status": "in_progress",
-  "stage": "selection_frozen",
+  "stage": "draft_validated",
   "workingTitle": "A nearby triple star survived a stellar death without tightening",
   "intendedFilename": "2026-12-04_stars_welopoai-wide-survivor.json",
   "topic": "Stars & Stellar Evolution",
@@ -37,14 +37,32 @@
     }
   ],
   "image": {
-    "status": "not_checked",
-    "reason": "A directly relevant CC BY 4.0 figure from the open-access paper has been identified and is being processed."
+    "status": "included",
+    "id": "arxiv-2611-24533-figure-2-crop",
+    "files": [
+      "images/notes/2026-12-04-welopoai-alopeke.png",
+      "images/notes/2026-12-04-welopoai-alopeke-thumb.png"
+    ],
+    "credit": "Étienne Artigau et al.; Figure 2 cropped from the paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2611.24533#S3.F2"
   },
   "verification": {
     "sourceStatus": "Full open-access peer-reviewed paper, abstract, methods, results, discussion, and conclusion read.",
     "measured": "Radial velocities, direct speckle and near-infrared imaging, relative astrometry, orbital parameters, and dynamical masses.",
     "inferred": "The inner pair probably underwent strong tidal interaction or partial common-envelope grazing; the mechanism that preserved its wide orbit is not established.",
-    "limitations": "The outer orbit's full three-dimensional geometry is not yet known, and evolutionary explanations require coupled numerical simulations."
+    "limitations": "The outer orbit's full three-dimensional geometry is not yet known, and evolutionary explanations require coupled numerical simulations.",
+    "qa": {
+      "jsonParsed": true,
+      "requiredFields": true,
+      "bodyWordCount": 526,
+      "topicValid": true,
+      "sourceLinksRead": true,
+      "humanizerGatePassed": true,
+      "imageCheck": "42 tracked images, no repeats",
+      "build": "Astro build and discovery checks passed for 99 notes and 116 pages",
+      "visualImageCheck": "passed"
+    }
   },
   "recovery": {
     "selectionFrozen": true,
@@ -53,5 +71,5 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-04T13:18:36.217Z"
+  "updatedAt": "2026-12-04T13:20:15.798Z"
 }
