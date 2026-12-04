@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "status": "in_progress",
-  "stage": "draft_validated",
+  "stage": "committed",
   "workingTitle": "A nearby triple star survived a stellar death without tightening",
   "intendedFilename": "2026-12-04_stars_welopoai-wide-survivor.json",
   "topic": "Stars & Stellar Evolution",
@@ -71,5 +71,7 @@
     "retryCount": 0,
     "recoveredStage": null
   },
-  "updatedAt": "2026-12-04T13:20:15.798Z"
+  "updatedAt": "2026-12-04T13:21:11.132Z",
+  "contentCommit": "5953ea3e523858156b072637663bb912c57a4399",
+  "publishedFile": "src/content/posts/2026-12-04_stars_welopoai-wide-survivor.json"
 }
