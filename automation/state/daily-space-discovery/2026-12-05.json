@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "status": "in_progress",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "A massive galaxy cluster already existed at redshift 2.92",
   "intendedFilename": "2026-12-05_galaxies_spt0111-early-massive-cluster.json",
   "topic": "Galaxies & Galactic Evolution",
@@ -57,9 +57,28 @@
     "lastError": null,
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
     "retryCount": 0,
-    "recoveredStage": null
+    "recoveredStage": "deployment verification after the exact content-commit run was concurrency-cancelled"
   },
-  "updatedAt": "2026-12-05T12:38:05.556Z",
+  "updatedAt": "2026-12-05T12:40:05.697Z",
   "contentCommit": "da1f46a476d11ef453e524fec7720b14a00e6c71",
-  "publishedFile": "src/content/posts/2026-12-05_galaxies_spt0111-early-massive-cluster.json"
+  "publishedFile": "src/content/posts/2026-12-05_galaxies_spt0111-early-massive-cluster.json",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-05_galaxies_spt0111-early-massive-cluster/",
+  "deployment": {
+    "workflow": "Deploy Astro site to GitHub Pages",
+    "runId": 47520703771,
+    "runUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/47520703771",
+    "headSha": "2339674de7e9d8a04a33c3c89e4e6942b2f06c46",
+    "contentCommit": "da1f46a476d11ef453e524fec7720b14a00e6c71",
+    "status": "completed",
+    "conclusion": "success",
+    "recoveryNote": "The exact content-commit run 47520683427 was cancelled by workflow concurrency when the committed-stage checkpoint was pushed. The immediately following checkpoint commit is a direct descendant containing the identical canonical note and deployed successfully."
+  },
+  "liveVerification": {
+    "httpStatus": 200,
+    "titlePresent": true,
+    "sourcePresent": true,
+    "bodyPresent": true,
+    "visualCheck": "passed",
+    "checkedUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-05_galaxies_spt0111-early-massive-cluster/"
+  }
 }
