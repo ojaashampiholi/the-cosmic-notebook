@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "status": "in_progress",
+  "stage": "frozen",
+  "workingTitle": "A mature galaxy cluster appeared while the universe was still young",
+  "intendedFilename": "2026-12-05_galaxies_spt0111-early-massive-cluster.json",
+  "topic": "Galaxies & Galactic Evolution",
+  "publicationDate": "2026-11-27",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Preprint submitted November 27, 2026; manuscript dated December 1, 2026; not yet peer reviewed",
+  "primarySources": [
+    {
+      "label": "Bleem et al. full preprint on arXiv",
+      "url": "https://arxiv.org/html/2611.38344"
+    },
+    {
+      "label": "arXiv abstract and submission record",
+      "url": "https://arxiv.org/abs/2611.38344"
+    }
+  ],
+  "coreFacts": [
+    "SPT-CL J0111.8-5637.6 was first detected through its thermal Sunyaev-Zeldovich signal in SPT-3G data at significance xi=10.6.",
+    "Euclid imaging independently found a strong overdensity of red galaxies at the same sky position and a photometric redshift near 2.9.",
+    "Magellan/LLAMAS spectroscopy detected Lyman-alpha emission from seven galaxies at redshift 2.917 plus or minus 0.006, confirming a shared cluster distance.",
+    "The mass inferred from the SZ signal and redshift is 2.1 plus or minus 0.25 times 10^14 solar masses, making it the highest-redshift massive cluster yet detected under the paper's threshold.",
+    "Extended 220 GHz dust emission is aligned with a secondary galaxy clump, but its association with the cluster is not yet proven and needs higher-resolution follow-up."
+  ],
+  "sources": [
+    {
+      "label": "Bleem et al. arXiv preprint",
+      "url": "https://arxiv.org/abs/2611.38344"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "verification": {
+    "sourceStatus": "Full primary preprint opened and methods, results, dust analysis, discussion, and limitations reviewed.",
+    "measured": "SPT-3G millimetre-wave signal, Euclid galaxy overdensity and photometric redshifts, and seven Magellan/LLAMAS emission-line detections.",
+    "inferred": "Cluster mass from the SZ-redshift relation and a possible transition between a dusty protocluster and a mature cluster.",
+    "limitations": "The mass is inferred rather than dynamically measured; the dust feature could include chance line-of-sight sources; the manuscript is a preprint."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0,
+    "recoveredStage": null
+  },
+  "updatedAt": "2026-12-05T12:35:47.734Z"
+}
