@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "status": "in_progress",
+  "stage": "frozen",
+  "workingTitle": "Two neutron stars nearly escaped each other, but stayed bound",
+  "intendedFilename": "2026-12-06_stars_psr-j0653-extreme-orbit.json",
+  "topic": "Stars & Stellar Evolution / Gravity & Fundamental Physics",
+  "publicationDate": "2026-12-04",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed Nature Physics observational paper and Nature Astronomy formation study published December 4, 2026",
+  "primarySources": [
+    {
+      "label": "Nature Physics observational paper",
+      "url": "https://doi.org/10.1038/s41567-026-03535-6"
+    },
+    {
+      "label": "Nature Astronomy formation study",
+      "url": "https://doi.org/10.1038/s41550-026-02978-4"
+    },
+    {
+      "label": "Max Planck Institute for Radio Astronomy release",
+      "url": "https://www.mpifr-bonn.mpg.de/announcements/2026/extremely-eccentric-double-neutron-stars?c=247870"
+    }
+  ],
+  "coreFacts": [
+    "PSR J0653+0443 is a double neutron-star system about 4,000 light-years away in Monoceros.",
+    "The two neutron stars each have about 1.4 solar masses and complete one orbit every 79.084062 days.",
+    "Its measured orbital eccentricity is 0.9923869, the highest known for a double neutron-star system.",
+    "The closest and farthest separations differ by about a factor of 260, and an 85-second eclipse shows the orbit is nearly edge-on.",
+    "Pulsar timing indicates gravitational-wave emission shortens the orbit by about 11 metres per revolution; the system is expected to merge in roughly 2.5 billion years.",
+    "Binary-supernova modelling finds that ordinary mass loss and a natal kick from the second supernova can produce the observed orbit without requiring a former triple system or an exotic environment."
+  ],
+  "image": {
+    "status": "skipped",
+    "reason": "The directly relevant institutional illustration is identified as AI-assisted, but no reusable licence was verified on its source page. Published without an image rather than using unclear rights."
+  },
+  "verification": {
+    "sourceStatus": "Nature abstracts, publication records, detailed paper summary, and the Max Planck primary institutional release were reviewed.",
+    "measured": "Pulsar timing, orbital period, eccentricity, eclipse duration, masses, and orbital decay.",
+    "inferred": "The progenitor configuration and natal kick that produced the orbit.",
+    "limitations": "The formation history is model-dependent; a future proper-motion measurement can further constrain the kick."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0
+  },
+  "updatedAt": "2026-12-06T13:13:27.869Z"
+}
