@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "status": "in_progress",
-  "stage": "draft_validated",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "Two neutron stars nearly escaped each other, but stayed bound",
   "intendedFilename": "2026-12-06_stars_psr-j0653-extreme-orbit.json",
   "topic": "Stars & Stellar Evolution / Gravity & Fundamental Physics",
@@ -57,5 +57,24 @@
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
     "retryCount": 0
   },
-  "updatedAt": "2026-12-06T13:14:59.724Z"
+  "updatedAt": "2026-12-06T13:17:52.349Z",
+  "contentCommit": "664bc9473596107e95d987871ff779424490e162",
+  "publishedFile": "src/content/posts/2026-12-06_stars_psr-j0653-extreme-orbit.json",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-06_stars_psr-j0653-extreme-orbit/",
+  "deployment": {
+    "workflow": "Deploy Astro site to GitHub Pages",
+    "runId": 47653891440,
+    "runUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/47653891440",
+    "headSha": "664bc9473596107e95d987871ff779424490e162",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveVerification": {
+    "httpStatus": 200,
+    "titlePresent": true,
+    "sourcePresent": true,
+    "bodyPresent": true,
+    "visualCheck": "passed",
+    "checkedUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-06_stars_psr-j0653-extreme-orbit/"
+  }
 }
