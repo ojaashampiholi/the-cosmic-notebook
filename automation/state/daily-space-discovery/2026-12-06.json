@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "status": "in_progress",
-  "stage": "frozen",
+  "stage": "draft_validated",
   "workingTitle": "Two neutron stars nearly escaped each other, but stayed bound",
   "intendedFilename": "2026-12-06_stars_psr-j0653-extreme-orbit.json",
   "topic": "Stars & Stellar Evolution / Gravity & Fundamental Physics",
@@ -38,7 +38,18 @@
     "sourceStatus": "Nature abstracts, publication records, detailed paper summary, and the Max Planck primary institutional release were reviewed.",
     "measured": "Pulsar timing, orbital period, eccentricity, eclipse duration, masses, and orbital decay.",
     "inferred": "The progenitor configuration and natal kick that produced the orbit.",
-    "limitations": "The formation history is model-dependent; a future proper-motion measurement can further constrain the kick."
+    "limitations": "The formation history is model-dependent; a future proper-motion measurement can further constrain the kick.",
+    "qa": {
+      "jsonParsed": true,
+      "requiredFields": true,
+      "bodyWordCount": 513,
+      "topicValid": true,
+      "sourceLinksRead": true,
+      "humanizerGatePassed": true,
+      "imageCheck": "42 tracked images, no repeats",
+      "build": "Astro build and discovery checks passed for 101 notes and 119 pages",
+      "visualImageCheck": "not applicable"
+    }
   },
   "recovery": {
     "selectionFrozen": true,
@@ -46,5 +57,5 @@
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
     "retryCount": 0
   },
-  "updatedAt": "2026-12-06T13:13:27.869Z"
+  "updatedAt": "2026-12-06T13:14:59.724Z"
 }
