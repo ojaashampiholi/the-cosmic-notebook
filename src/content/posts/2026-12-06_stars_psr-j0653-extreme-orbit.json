@@ -1,0 +1,28 @@
+{
+  "title": "Two neutron stars nearly escaped each other, but stayed bound",
+  "topic": "Stars & Stellar Evolution / Gravity & Fundamental Physics",
+  "date": "2026-12-06",
+  "freshness": "Peer-reviewed Nature Physics and Nature Astronomy papers published December 4, 2026, within the preferred 15-day search window.",
+  "excerpt": "Two neutron stars about 4,000 light-years away follow the most elongated orbit known for such a pair. Their 79-day path is so stretched that the stars' farthest separation is about 260 times their closest, preserving evidence of the supernova that formed the second neutron star.",
+  "whyItMatters": "This system links a violent stellar death to a precisely measured orbit. It gives astronomers a rare test of how supernova kicks shape double neutron stars, while its slow orbital shrinkage offers another clean prediction of gravitational-wave physics.",
+  "exploreFurther": {
+    "label": "Nature Physics observational paper",
+    "url": "https://doi.org/10.1038/s41567-026-03535-6"
+  },
+  "whatToExploreNext": "How a neutron star's natal kick can change a binary orbit without breaking the pair apart.",
+  "sources": [
+    {
+      "label": "Nature Physics observational paper",
+      "url": "https://doi.org/10.1038/s41567-026-03535-6"
+    },
+    {
+      "label": "Nature Astronomy formation study",
+      "url": "https://doi.org/10.1038/s41550-026-02978-4"
+    },
+    {
+      "label": "Max Planck Institute for Radio Astronomy release",
+      "url": "https://www.mpifr-bonn.mpg.de/announcements/2026/extremely-eccentric-double-neutron-stars?c=247870"
+    }
+  ],
+  "body": "## An orbit stretched almost to the limit\n\nTwo neutron stars about 4,000 light-years away have remained bound in an orbit that looks close to an escape route. The system, PSR J0653+0443, takes 79.084062 days to complete one revolution. Its orbital eccentricity is 0.9923869, the highest measured for any known double neutron-star system.\n\nEccentricity describes how far an orbit departs from a circle. A value of zero is circular, while a value approaching one becomes increasingly elongated. In this system, the distance between the stars at their farthest and closest points differs by about a factor of 260. The pair spends most of each orbit widely separated, then rushes through a brief, close encounter.\n\nAstronomers found the radio pulsar with China's Five-hundred-meter Aperture Spherical radio Telescope, or FAST. A pulsar is a rotating neutron star whose radio beam sweeps across Earth like a lighthouse. By recording the arrival times of its pulses, researchers can reconstruct its motion with remarkable precision. The timing data show that both objects have masses near 1.4 times the Sun's mass. An 85-second eclipse near conjunction, when one object passes in front of the other from our viewpoint, indicates that the orbit is almost edge-on.\n\n## A supernova written into the path\n\nThe extreme orbit is a record of how the second neutron star was born. Before that event, the system contained one neutron star and the stripped core of a massive companion. When the core collapsed in a supernova, it abruptly lost mass and the newborn neutron star received a kick. Such kicks arise because stellar explosions are not perfectly symmetric.\n\nA companion paper tested whether ordinary binary evolution could produce the observed orbit. Its simulations show that supernova mass loss plus a natal kick can readily push a double neutron star above an eccentricity of 0.99 while leaving the pair bound. The result does not require a former third star or an encounter in a dense stellar environment. This is an inference from models, not a replay of the explosion. Several possible histories still fit the present motion, and a future measurement of the system's movement across the sky could narrow them.\n\nThat distinction matters. Pulsar timing directly measures the current orbit. The claim about how the system formed comes from finding earlier configurations and explosion kicks that evolve into the measured one.\n\n## Gravity is still tightening the loop\n\nThe orbit is not fixed. The timing analysis finds that it shortens by about 11 metres per revolution as the system loses energy through gravitational waves, ripples in spacetime predicted by general relativity. Even so, the stars are usually so far apart that the process is slow. They are expected to merge in roughly 2.5 billion years.\n\nThe orbit therefore carries two kinds of information at once. Its unusual shape preserves evidence of a supernova kick, while its gradual shrinkage tests how gravity removes energy from a compact binary.\n\n**Measured:** the pulse arrival times, 79-day orbital period, eccentricity, masses, eclipse, and orbital decay.\n\n**Inferred:** the pre-supernova binary and the natal kick that left both neutron stars bound."
+}
