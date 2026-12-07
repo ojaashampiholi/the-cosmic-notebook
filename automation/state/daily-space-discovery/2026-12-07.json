@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "status": "in_progress",
-  "stage": "frozen",
+  "stage": "draft_validated",
   "workingTitle": "Methanol survives the fall toward planet-forming disks",
   "intendedFilename": "2026-12-07_planet-formation_methanol-survives-collapse.json",
   "topic": "Planet Formation / Astrobiology & Habitability",
@@ -40,7 +40,18 @@
     "sourceStatus": "The full primary preprint, methods, corrected ratios, discussion, limitations, and submission record were reviewed.",
     "measured": "JWST ice absorption and ALMA gas emission used to derive methanol-to-water column-density ratios in five protostars.",
     "inferred": "Methanol is largely inherited through the embedded collapse phase and later disk processing may produce much of the diversity seen in disks and comets.",
-    "limitations": "The sample contains five sources; abundance changes up to about a factor of two remain compatible with uncertainties; B1-c is affected by dust-opacity bias."
+    "limitations": "The sample contains five sources; abundance changes up to about a factor of two remain compatible with uncertainties; B1-c is affected by dust-opacity bias.",
+    "qa": {
+      "jsonParsed": true,
+      "requiredFields": true,
+      "bodyWordCount": 577,
+      "topicValid": true,
+      "sourceLinksRead": true,
+      "humanizerGatePassed": true,
+      "imageCheck": "42 tracked images, no repeats",
+      "build": "Astro build and discovery checks passed for 102 notes and 120 pages",
+      "visualImageCheck": "not applicable"
+    }
   },
   "recovery": {
     "selectionFrozen": true,
@@ -48,5 +59,5 @@
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
     "retryCount": 0
   },
-  "updatedAt": "2026-12-07T13:26:01.057Z"
+  "updatedAt": "2026-12-07T13:28:07.284Z"
 }
