@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "status": "in_progress",
+  "stage": "frozen",
+  "workingTitle": "Methanol survives the fall toward planet-forming disks",
+  "intendedFilename": "2026-12-07_planet-formation_methanol-survives-collapse.json",
+  "topic": "Planet Formation / Astrobiology & Habitability",
+  "publicationDate": "2026-12-02",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Preprint submitted December 2, 2026 and accepted for publication in The Astrophysical Journal Letters",
+  "primarySources": [
+    {
+      "label": "Santos et al. preprint and submission record",
+      "url": "https://arxiv.org/abs/2612.04534"
+    },
+    {
+      "label": "Santos et al. full preprint",
+      "url": "https://arxiv.org/pdf/2612.04534"
+    }
+  ],
+  "coreFacts": [
+    "The study compares methanol-to-water abundance ratios in cold envelope ices and warm inner-envelope gas toward the same five low-mass protostars.",
+    "JWST measured ice absorption while ALMA measured warm gas released after the ices sublimated.",
+    "After corrections for the different spatial scales, ice and gas ratios agree within uncertainties in four of five systems: HOPS108, IRAS2A, BHR71-IRS1, and L483.",
+    "The fifth source, B1-c, has an apparently higher gas ratio, but preferential dust obscuration of compact water emission can explain most of the offset.",
+    "The results allow changes up to roughly a factor of two within the uncertainties and do not establish that methanol reaches finished planets unchanged.",
+    "The comparison supports substantial volatile-organic reservoirs as a common starting condition for low-mass planet-forming systems."
+  ],
+  "sources": [
+    {
+      "label": "Santos et al. arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.04534"
+    }
+  ],
+  "image": {
+    "status": "skipped",
+    "reason": "The directly relevant paper figures have no verified open reuse licence on the primary source. Published without an image rather than using unclear rights."
+  },
+  "verification": {
+    "sourceStatus": "The full primary preprint, methods, corrected ratios, discussion, limitations, and submission record were reviewed.",
+    "measured": "JWST ice absorption and ALMA gas emission used to derive methanol-to-water column-density ratios in five protostars.",
+    "inferred": "Methanol is largely inherited through the embedded collapse phase and later disk processing may produce much of the diversity seen in disks and comets.",
+    "limitations": "The sample contains five sources; abundance changes up to about a factor of two remain compatible with uncertainties; B1-c is affected by dust-opacity bias."
+  },
+  "recovery": {
+    "selectionFrozen": true,
+    "lastError": null,
+    "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
+    "retryCount": 0
+  },
+  "updatedAt": "2026-12-07T13:26:01.057Z"
+}
