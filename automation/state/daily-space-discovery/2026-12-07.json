@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "status": "in_progress",
-  "stage": "draft_validated",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "Methanol survives the fall toward planet-forming disks",
   "intendedFilename": "2026-12-07_planet-formation_methanol-survives-collapse.json",
   "topic": "Planet Formation / Astrobiology & Habitability",
@@ -59,5 +59,24 @@
     "canonicalPromptSha": "69557cc3ed9d18314e343df198973f9eeac203be",
     "retryCount": 0
   },
-  "updatedAt": "2026-12-07T13:28:07.284Z"
+  "updatedAt": "2026-12-07T13:31:59.533Z",
+  "contentCommit": "9ea3478e9dbbb4ecd4469b8b9975aff65f0d28ba",
+  "publishedFile": "src/content/posts/2026-12-07_planet-formation_methanol-survives-collapse.json",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-07_planet-formation_methanol-survives-collapse/",
+  "deployment": {
+    "workflow": "Deploy Astro site to GitHub Pages",
+    "runId": 47830941958,
+    "runUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/47830941958",
+    "headSha": "9ea3478e9dbbb4ecd4469b8b9975aff65f0d28ba",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "liveVerification": {
+    "httpStatus": 200,
+    "titlePresent": true,
+    "sourcePresent": true,
+    "bodyPresent": true,
+    "visualCheck": "passed",
+    "checkedUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-07_planet-formation_methanol-survives-collapse/"
+  }
 }
