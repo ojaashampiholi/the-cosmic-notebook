@@ -1,6 +1,17 @@
 {
   "images": [
     {
+      "id": "arxiv-2612-07923-figure-7-id-52-crop",
+      "note": "2026-12-08_galaxies_abell-3408-hydrogen-tail",
+      "files": [
+        "images/notes/2026-12-08-abell-3408-hi-tail.png",
+        "images/notes/2026-12-08-abell-3408-hi-tail-thumb.png"
+      ],
+      "credit": "Xola E. Ndaliso et al.; Figure 7 cropped from the paper",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://arxiv.org/abs/2612.07923"
+    },
+    {
       "id": "arxiv-2611-24533-figure-2-crop",
       "note": "2026-12-04_stars_welopoai-wide-survivor",
       "files": [

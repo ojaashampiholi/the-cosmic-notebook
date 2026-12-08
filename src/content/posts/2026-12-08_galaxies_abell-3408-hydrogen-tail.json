@@ -1,0 +1,28 @@
+{
+  "title": "A galaxy trails 620,000 light-years of stripped hydrogen",
+  "topic": "Galaxies & Galactic Evolution",
+  "date": "2026-12-08",
+  "freshness": "Accepted by Monthly Notices of the Royal Astronomical Society on 2026-12-04 and posted to arXiv on 2026-12-04; selected within the 15-day search window.",
+  "excerpt": "A MeerKAT survey of the galaxy cluster Abell 3408 has found a one-sided neutral-hydrogen tail about 190 kiloparsecs long. X-ray data show that the galaxy sits near a clump of hot cluster gas, supporting the idea that ram pressure is sweeping away its fuel for future stars.",
+  "whyItMatters": "The observation links a galaxy's missing cold gas to the hot, uneven atmosphere around it. It offers a direct view of how a galaxy cluster can shut down star formation by removing the raw material before the galaxy has used it.",
+  "exploreFurther": {
+    "label": "Ndaliso et al. paper on arXiv",
+    "url": "https://arxiv.org/abs/2612.07923"
+  },
+  "whatToExploreNext": "How do astronomers distinguish gas removed by ram pressure from gas pulled out by a gravitational encounter?",
+  "sources": [
+    {
+      "label": "Ndaliso et al., accepted MNRAS paper",
+      "url": "https://arxiv.org/abs/2612.07923"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-08-abell-3408-hi-tail.png",
+    "thumbSrc": "images/notes/2026-12-08-abell-3408-hi-tail-thumb.png",
+    "alt": "MeerKAT map of neutral hydrogen in galaxy LEDA 4683527, showing a bright galaxy at upper right and a long one-sided gas tail extending toward lower left",
+    "credit": "Xola E. Ndaliso et al.; Figure 7 cropped from the paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/abs/2612.07923"
+  },
+  "body": "## A galaxy losing its fuel in flight\n\nA galaxy in the cluster Abell 3408 is leaving behind a stream of neutral hydrogen that stretches about 190 kiloparsecs, or roughly 620,000 light-years. The gas trail is several times wider than the Milky Way's stellar disc and points to a physical process that can slowly turn a star-forming galaxy quiet.\n\nNeutral hydrogen, written H I by astronomers, is cold atomic gas that galaxies can turn into new stars. Xola Ndaliso and colleagues mapped this gas with the MeerKAT radio telescope in 64 galaxies around Abell 3408. One object, LEDA 4683527, stood out. Its H I is strongly lopsided, with a long tail on one side, and its radio spectrum lacks the balanced two-peaked shape expected from a regularly rotating gas disc.\n\nThe team then compared the radio map with X-ray observations from eROSITA. Galaxy clusters are filled with very hot, thin plasma that glows in X-rays. Abell 3408's plasma is not smooth: the X-ray image contains two clumps southeast of the cluster centre. LEDA 4683527 is projected near one of them and also has an X-ray counterpart.\n\nThat pairing matters because a galaxy moving through hot cluster gas feels **ram pressure**, much like a cyclist feels a headwind. The galaxy's stars and dark matter are scarcely affected, but its diffuse gas can be pushed backward and eventually removed. The researchers compared their estimate of this pressure with the galaxy's gravitational ability to hold its gas. Under their adopted model, the pressure is strong enough for stripping. The one-sided tail points in the same direction as that interpretation.\n\nThere is an important limit. To estimate the surrounding gas density, the team used an approximate spherical profile for the cluster atmosphere. Yet the X-ray emission is visibly clumpy and changes with direction. The galaxy's true three-dimensional distance and speed are also not known from the projected sky view alone. A tidal encounter or earlier processing inside a smaller galaxy group therefore cannot be completely ruled out. The observed tail is secure; ram pressure is the best-supported explanation, not a directly filmed event.\n\nThis study is useful because it connects both sides of the interaction. MeerKAT traces the cold fuel being displaced, while eROSITA traces the hot medium capable of doing the pushing. Together they show how a cluster can change a galaxy before its existing stars fade: first by taking away the reservoir from which the next generation would have formed.\n\n**Measured:** a one-sided H I structure about 190 kiloparsecs long, an asymmetric H I spectrum, and nearby clumpy X-ray emission.\n\n**Inferred:** the galaxy is probably undergoing ram-pressure stripping, subject to uncertainties in the cluster gas geometry and the galaxy's three-dimensional motion."
+}
