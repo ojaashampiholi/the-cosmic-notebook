@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "state": "publishing",
+  "state": "published",
   "selectedAt": "2026-12-08T18:00:00+05:30",
   "title": "A galaxy trails 620,000 light-years of stripped hydrogen",
   "filename": "2026-12-08_galaxies_abell-3408-hydrogen-tail.json",
@@ -23,5 +23,15 @@
     "discoveryCheck": true
   },
   "noteCommit": "3c980c26c722cdda2b5f06cb744dcbbab498dfb7",
-  "deploymentStatus": "triggered after Git Data ref update produced no workflow run"
+  "deploymentStatus": "live page verified",
+  "publishedAt": "2026-12-08T18:33:00+05:30",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-08_galaxies_abell-3408-hydrogen-tail/",
+  "liveVerification": {
+    "title": true,
+    "date": true,
+    "topic": true,
+    "image": true,
+    "sources": true,
+    "body": true
+  }
 }
