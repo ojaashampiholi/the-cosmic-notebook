@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "state": "selected",
+  "state": "draft_validated",
   "selectedAt": "2026-12-08T18:00:00+05:30",
   "title": "A galaxy trails 620,000 light-years of stripped hydrogen",
   "filename": "2026-12-08_galaxies_abell-3408-hydrogen-tail.json",
@@ -12,11 +12,14 @@
     "https://arxiv.org/abs/2612.07923",
     "https://arxiv.org/pdf/2612.07923"
   ],
-  "frozenFacts": [
-    "MeerKAT H I observations covered 64 galaxies in Abell 3408.",
-    "The neutral-hydrogen tail associated with LEDA 4683527 extends the H I structure to about 190 kpc.",
-    "eROSITA detected two X-ray emission clumps southeast of the cluster center.",
-    "The authors find the galaxy consistent with ram-pressure stripping, while noting the cluster gas is asymmetric and clumpy."
-  ],
-  "imageStatus": "pending-license-and-crop-check"
+  "imageStatus": "validated: CC BY 4.0 crop of Figure 7",
+  "validation": {
+    "bodyWords": 449,
+    "json": true,
+    "humanizerGate": true,
+    "imagesCheck": true,
+    "astroCheck": true,
+    "build": true,
+    "discoveryCheck": true
+  }
 }
