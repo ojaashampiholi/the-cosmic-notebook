@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "status": "frozen",
+  "stage": "selected",
+  "workingTitle": "Two candidate planets may share the same orbit",
+  "intendedFilename": "2026-12-09_exoplanets_coorbital-sub-neptunes.json",
+  "topic": "Exoplanets",
+  "publicationDate": "2026-12-08",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Accepted for publication in Monthly Notices of the Royal Astronomical Society; arXiv v1 submitted 2026-12-08",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.13025",
+    "https://arxiv.org/pdf/2612.13025"
+  ],
+  "coreFacts": [
+    "K2 data contain two independent transit-like signals with periods of 9.4883 and 9.4835 days.",
+    "The candidate radii are about 2.89 and 3.25 Earth radii.",
+    "Their phase separation is 174.96 degrees, close to opposition.",
+    "An ordinary adjacent non-resonant interpretation is dynamically implausible; numerical tests support a possible horseshoe-like 1:1 resonance.",
+    "The planets and co-orbital arrangement are not confirmed; long-baseline transit timing and phase-aware radial-velocity follow-up are required."
+  ],
+  "sources": [
+    {
+      "label": "del Ser et al., accepted MNRAS paper",
+      "url": "https://arxiv.org/abs/2612.13025"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
