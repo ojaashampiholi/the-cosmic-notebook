@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "status": "frozen",
-  "stage": "selected",
+  "stage": "verified",
   "workingTitle": "Two candidate planets may share the same orbit",
   "intendedFilename": "2026-12-09_exoplanets_coorbital-sub-neptunes.json",
   "topic": "Exoplanets",
@@ -26,10 +26,20 @@
     }
   ],
   "image": {
-    "status": "not_checked"
+    "status": "included",
+    "id": "mnras-stag2346-figure-10-crop",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2346/9202228"
   },
   "recovery": {
     "status": "clean",
     "lastError": null
-  }
+  },
+  "caveats": [
+    "The two signals are planet candidates, not confirmed planets.",
+    "No high-resolution radial-velocity time series is currently available.",
+    "Masses used in the dynamical tests are estimated from the candidate radii.",
+    "The simulations demonstrate plausibility and testable predictions, not proof of co-orbital motion."
+  ],
+  "sourceStatus": "Primary paper and accepted-manuscript journal record read; independent secondary corroboration unnecessary."
 }
