@@ -1,0 +1,32 @@
+{
+  "title": "Two candidate planets may share the same orbit",
+  "topic": "Exoplanets",
+  "date": "2026-12-09",
+  "freshness": "Published online as an accepted Monthly Notices of the Royal Astronomical Society manuscript and submitted to arXiv on 2026-12-08; selected within the 15-day search window.",
+  "excerpt": "K2 data contain two transit signals that repeat every 9.49 days and appear almost opposite each other around the same star. The candidates could be sub-Neptunes sharing one horseshoe-like orbit, but further timing and radial-velocity observations are needed to confirm that interpretation.",
+  "whyItMatters": "No co-orbital exoplanet pair has yet been securely confirmed. If these candidates pass follow-up tests, they would reveal an orbital arrangement familiar among small Solar System bodies at the scale of two Neptune-sized worlds.",
+  "exploreFurther": {
+    "label": "del Ser et al. paper on arXiv",
+    "url": "https://arxiv.org/abs/2612.13025"
+  },
+  "whatToExploreNext": "How do horseshoe orbits prevent two worlds with nearly the same orbital period from colliding?",
+  "sources": [
+    {
+      "label": "del Ser et al., accepted MNRAS paper",
+      "url": "https://arxiv.org/abs/2612.13025"
+    },
+    {
+      "label": "Monthly Notices of the Royal Astronomical Society record",
+      "url": "https://doi.org/10.1093/mnras/stag2346"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-09-coorbital-candidates.png",
+    "thumbSrc": "images/notes/2026-12-09-coorbital-candidates-thumb.png",
+    "alt": "Orbital geometry diagram with a host star at the center and two planet candidates shown on opposite sides of the same circular path",
+    "credit": "D. del Ser et al.; Figure 10 cropped from the paper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2346/9202228"
+  },
+  "body": "## Almost opposite, yet on the same path\n\nTwo possible planets around the star EPIC 212700926 may travel around it in nearly the same 9.49-day orbit. Their transits appear about 175 degrees apart, so when one candidate crosses one side of the star, the other is close to the opposite side. If follow-up observations confirm the system, it could be the first robust example of two exoplanets in a near-opposition, horseshoe-like co-orbital arrangement.\n\nA transit occurs when an orbiting body passes in front of its star and blocks a small fraction of the light. Daniel del Ser and colleagues reprocessed observations from NASA's K2 mission and found two independent repeating signals. The fitted periods are 9.4883 and 9.4835 days, only about seven minutes apart. The inferred radii are roughly 2.89 and 3.25 times Earth's radius, placing both candidates in the sub-Neptune range.\n\nTwo ordinary planets cannot safely occupy separate circular orbits that close together. The authors calculated that such an adjacent pair would fall far below the usual spacing needed for stability. Repeated encounters should lead to a collision, ejection, or a rearranged system.\n\nA **co-orbital resonance** offers another possibility. Two bodies in a 1:1 resonance take about the same time to circle their star, but gravity organizes their relative motion so they avoid dangerous approaches. Jupiter's Trojan asteroids gather around stable regions 60 degrees ahead of and behind the planet. Saturn's moons Janus and Epimetheus provide a different example: they follow horseshoe paths in a rotating view and periodically exchange which one is slightly closer to Saturn.\n\nThe EPIC 212700926 candidates sit much closer to 180 degrees apart than to the classical Trojan positions. Numerical tests made by the team found that systems near the measured geometry can remain coherent in horseshoe-like motion. The inferred total mass also lies comfortably below a basic co-orbital stability limit. These results make the interpretation physically possible, but they do not prove that both signals are planets or that their motion follows a horseshoe.\n\nThe researchers tested common impostors, including eclipsing stars blended into the same image, and found those explanations less consistent with the data. Even so, there is no high-resolution radial-velocity time series measuring the candidates' masses. The simulations instead use masses estimated from their radii. K2 also observed only a limited stretch of the system's much longer dynamical cycle.\n\nThe clearest future test is transit timing. Horseshoe partners should exchange orbital energy, producing large timing shifts in opposite directions over a longer baseline. Measuring that paired pattern would be much stronger evidence than two nearly matching periods alone.\n\n**Measured:** two transit-like signals, periods separated by about seven minutes, candidate radii near three Earth radii, and a phase separation of 174.96 degrees.\n\n**Inferred:** the signals are consistent with two sub-Neptunes sharing a horseshoe-like orbit, but the planetary and co-orbital interpretation remains unconfirmed."
+}

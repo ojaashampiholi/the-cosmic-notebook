@@ -1,6 +1,17 @@
 {
   "images": [
     {
+      "id": "mnras-stag2346-figure-10-crop",
+      "note": "2026-12-09_exoplanets_coorbital-sub-neptunes",
+      "files": [
+        "images/notes/2026-12-09-coorbital-candidates.png",
+        "images/notes/2026-12-09-coorbital-candidates-thumb.png"
+      ],
+      "credit": "D. del Ser et al.; Figure 10 cropped from the paper",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2346/9202228"
+    },
+    {
       "id": "arxiv-2612-07923-figure-7-id-52-crop",
       "note": "2026-12-08_galaxies_abell-3408-hydrogen-tail",
       "files": [
