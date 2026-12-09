@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "workingTitle": "Two candidate planets may share the same orbit",
   "intendedFilename": "2026-12-09_exoplanets_coorbital-sub-neptunes.json",
   "topic": "Exoplanets",
@@ -41,5 +41,14 @@
     "Masses used in the dynamical tests are estimated from the candidate radii.",
     "The simulations demonstrate plausibility and testable predictions, not proof of co-orbital motion."
   ],
-  "sourceStatus": "Primary paper and accepted-manuscript journal record read; independent secondary corroboration unnecessary."
+  "sourceStatus": "Primary paper and accepted-manuscript journal record read; independent secondary corroboration unnecessary.",
+  "validation": {
+    "bodyWords": 471,
+    "json": true,
+    "humanizerGate": true,
+    "imagesCheck": true,
+    "astroCheck": true,
+    "build": true,
+    "discoveryCheck": true
+  }
 }
