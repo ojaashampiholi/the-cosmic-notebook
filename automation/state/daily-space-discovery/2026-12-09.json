@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "status": "committed",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "Two candidate planets may share the same orbit",
   "intendedFilename": "2026-12-09_exoplanets_coorbital-sub-neptunes.json",
   "topic": "Exoplanets",
@@ -23,6 +23,10 @@
     {
       "label": "del Ser et al., accepted MNRAS paper",
       "url": "https://arxiv.org/abs/2612.13025"
+    },
+    {
+      "label": "Monthly Notices of the Royal Astronomical Society record",
+      "url": "https://doi.org/10.1093/mnras/stag2346"
     }
   ],
   "image": {
@@ -51,5 +55,13 @@
     "build": true,
     "discoveryCheck": true
   },
-  "commitSha": "12b8e4fe7afdc283cc75065d25064e62084ea321"
+  "commitSha": "12b8e4fe7afdc283cc75065d25064e62084ea321",
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-09_exoplanets_coorbital-sub-neptunes/",
+  "deployment": {
+    "workflowRun": null,
+    "workflowLookup": "No workflow run was returned for the content commit or checkpoint-trigger commit.",
+    "livePageVerified": true,
+    "liveTitle": "Two candidate planets may share the same orbit | The Cosmic Notebook"
+  },
+  "publishedAt": "2026-12-09T18:10:00+05:30"
 }
