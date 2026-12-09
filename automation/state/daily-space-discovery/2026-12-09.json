@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "status": "frozen",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "committed",
   "workingTitle": "Two candidate planets may share the same orbit",
   "intendedFilename": "2026-12-09_exoplanets_coorbital-sub-neptunes.json",
   "topic": "Exoplanets",
@@ -50,5 +50,6 @@
     "astroCheck": true,
     "build": true,
     "discoveryCheck": true
-  }
+  },
+  "commitSha": "12b8e4fe7afdc283cc75065d25064e62084ea321"
 }
