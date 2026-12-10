@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "status": "frozen",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "committed",
   "workingTitle": "A cosmic lens reveals a tight black hole pair",
   "intendedFilename": "2026-12-10_black-holes_tight-dual-agn.json",
   "topic": "Black Holes",
@@ -58,6 +58,12 @@
     "topicTaxonomy": true,
     "duplicateCheck": true,
     "humanizerGate": true,
-    "imageRightsVerified": true
-  }
+    "imageRightsVerified": true,
+    "imagesCheck": true,
+    "astroCheck": true,
+    "build": true,
+    "discoveryCheck": true,
+    "readBack": true
+  },
+  "commitSha": "43907c3381c2212ff485ca6df6f44cbd466d2d88"
 }
