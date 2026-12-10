@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "status": "frozen",
-  "stage": "frozen",
+  "stage": "verified",
   "workingTitle": "A cosmic lens reveals a tight black hole pair",
   "intendedFilename": "2026-12-10_black-holes_tight-dual-agn.json",
   "topic": "Black Holes",
@@ -35,10 +35,20 @@
     }
   ],
   "image": {
-    "status": "not_checked"
+    "status": "included",
+    "id": "chandra-2026-mg-b2016-doubleagn",
+    "license": "NASA/SAO no copyright asserted; NASA media usage guidelines",
+    "sourceUrl": "https://www.chandra.harvard.edu/photo/2026/doubleagn/"
   },
   "recovery": {
     "status": "clean",
     "lastError": null
-  }
+  },
+  "sourceStatus": "Both accepted papers, full arXiv manuscripts, and the NASA/Chandra release were read.",
+  "caveats": [
+    "The 570-light-year value is a projected separation inferred through the lens model.",
+    "The black holes are confirmed active nuclei but are not yet gravitationally bound to each other.",
+    "A future gravitational-wave inspiral and merger are possible outcomes, not observed events.",
+    "MUSE mass estimates are lower limits and depend on lens magnification corrections."
+  ]
 }
