@@ -1,0 +1,36 @@
+{
+  "title": "A cosmic lens reveals a tight black hole pair",
+  "topic": "Black Holes",
+  "date": "2026-12-10",
+  "freshness": "Two related peer-reviewed Astrophysical Journal papers were released with the NASA/Chandra announcement on 2026-12-09; selected within the 15-day search window.",
+  "excerpt": "A natural gravitational lens let astronomers distinguish two active supermassive black holes only about 570 light-years apart in the young universe. Deep X-ray spectra closed off an earlier alternative in which one source was merely a bright knot in a jet.",
+  "whyItMatters": "The system captures two supermassive black holes at a compact stage after their host galaxies merged, giving astronomers a rare test of how black hole pairs move toward the bound binaries that can later emit gravitational waves.",
+  "exploreFurther": {
+    "label": "Schwartz et al., The Astrophysical Journal paper",
+    "url": "https://arxiv.org/abs/2609.38590"
+  },
+  "whatToExploreNext": "How gravitational lens models turn multiple distorted images into a projected distance between two remote objects",
+  "sources": [
+    {
+      "label": "Schwartz et al., The Astrophysical Journal paper",
+      "url": "https://arxiv.org/abs/2609.38590"
+    },
+    {
+      "label": "Huyan et al., The Astrophysical Journal Letters paper",
+      "url": "https://arxiv.org/abs/2609.31826"
+    },
+    {
+      "label": "NASA Chandra release",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-10-mg-b2016-black-hole-pair.jpg",
+    "thumbSrc": "images/notes/2026-12-10-mg-b2016-black-hole-pair-thumb.jpg",
+    "alt": "Artist's concept of two active supermassive black holes with red gas disks and white jets, beside an inset of the lensed X-ray and infrared observations",
+    "credit": "X-ray: NASA/CXC/SAO/D. Schwartz et al.; infrared: NASA/ESA/STScI/University of Arizona; illustration: NASA/CXC/SAO/M. Weiss; processing: NASA/CXC/SAO/N. Wolk",
+    "license": "NASA/SAO no copyright asserted; NASA media usage guidelines",
+    "sourceUrl": "https://www.chandra.harvard.edu/photo/2026/doubleagn/"
+  },
+  "body": "## A natural telescope separates two hidden engines\n\nAstronomers have confirmed two active supermassive black holes only about 570 light-years apart in a galaxy seen when the universe was roughly two billion years old. The pair, in a system called MG B2016+112, is the most compact confirmed dual active galactic nucleus at redshift above 1.\n\nAn active galactic nucleus, or AGN, is the bright region produced when gas falls toward a supermassive black hole. The black hole itself remains dark. What telescopes detect is radiation from the hot matter around it. In this case, even that light would normally blur into one unresolved source across a distance of about 11.8 billion light-years.\n\nA foreground galaxy provided the extra resolving power. Its gravity bends and magnifies light from MG B2016+112, splitting the distant system into several images. This effect, called gravitational lensing, acts like a natural telescope. It stretched the apparent separation enough for NASA's Chandra X-ray Observatory and the MUSE spectrograph on the Very Large Telescope to examine the components separately.\n\nEarlier observations had found two X-ray emitters, but one explanation remained open: a single black hole could have launched a jet with a bright X-ray knot that the lens magnified into a second source. Daniel Schwartz and colleagues tested that possibility with a new 175,000-second Chandra observation. The spectrum of the disputed component showed strong absorption by gas at the system's redshift. That buried X-ray source behaves like a second AGN, not a simple exposed knot in a jet.\n\nA companion study led by Jianghao Huyan and Júlia Sisk-Reynés analysed MUSE spectra of the lensed images. Differences in their emission lines independently support two active nuclei. The spectra also place the black holes in the range of millions to tens of millions of solar masses, although those values are lower limits and depend on corrections for the lens magnification.\n\nThe quoted 570 light-years, or 175 parsecs, is a projected separation reconstructed with the lens model. It is not the full three-dimensional distance. The pair is also not yet a gravitationally bound binary. According to the Chandra team, the black holes would need to approach to well under 100 light-years before they became locked together.\n\nThe likely history is a merger between two galaxies, each carrying its own central black hole. Stars and gas may then have drained orbital energy from the pair and drawn the two objects inward. Whether that process will continue is an inference. If it does, the black holes could eventually bind, radiate gravitational waves, and merge, but the team estimates that path could take about two billion years.\n\n**Measured:** two separately analysed active X-ray sources, strong absorption around the disputed source, distinct MUSE spectral signatures, and a projected separation of about 570 light-years.\n\n**Inferred:** a past galaxy merger probably brought the black holes together; their future evolution into a bound binary and a final merger remains a prediction."
+}

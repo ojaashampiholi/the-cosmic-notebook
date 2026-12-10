@@ -486,6 +486,17 @@
       "credit": "Tuhin Ghosh et al.; Figure 1 from the accepted paper",
       "license": "CC BY 4.0",
       "sourceUrl": "https://arxiv.org/abs/2611.33297"
+    },
+    {
+      "id": "chandra-2026-mg-b2016-doubleagn",
+      "note": "2026-12-10_black-holes_tight-dual-agn",
+      "files": [
+        "images/notes/2026-12-10-mg-b2016-black-hole-pair.jpg",
+        "images/notes/2026-12-10-mg-b2016-black-hole-pair-thumb.jpg"
+      ],
+      "credit": "X-ray: NASA/CXC/SAO/D. Schwartz et al.; infrared: NASA/ESA/STScI/University of Arizona; illustration: NASA/CXC/SAO/M. Weiss; processing: NASA/CXC/SAO/N. Wolk",
+      "license": "NASA/SAO no copyright asserted; NASA media usage guidelines",
+      "sourceUrl": "https://www.chandra.harvard.edu/photo/2026/doubleagn/"
     }
   ]
 }
