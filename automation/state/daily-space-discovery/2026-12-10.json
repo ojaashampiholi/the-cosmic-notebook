@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "status": "frozen",
+  "stage": "frozen",
+  "workingTitle": "A cosmic lens reveals a tight black hole pair",
+  "intendedFilename": "2026-12-10_black-holes_tight-dual-agn.json",
+  "topic": "Black Holes",
+  "publicationDate": "2026-12-09",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Two related peer-reviewed Astrophysical Journal papers released with the NASA/Chandra announcement on 2026-12-09",
+  "primaryUrls": [
+    "https://doi.org/10.3847/1538-4357/aeaed4",
+    "https://doi.org/10.3847/2041-8213/aec41d",
+    "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+  ],
+  "coreFacts": [
+    "MG B2016+112 contains two confirmed active supermassive black holes at redshift 3.273, seen when the universe was about two billion years old.",
+    "Their projected separation is 175 parsecs, about 570 light-years, the tightest confirmed pair at this distance and epoch.",
+    "A 175 ks Chandra observation separated the X-ray spectra and showed that the second source is strongly absorbed, ruling out a simple jet-knot interpretation.",
+    "MUSE spectroscopy supports the dual-AGN interpretation and places each black hole above roughly ten million solar masses.",
+    "The pair is not yet gravitationally bound; a future inspiral and merger are projections, not observations."
+  ],
+  "sources": [
+    {
+      "label": "Schwartz et al., The Astrophysical Journal",
+      "url": "https://doi.org/10.3847/1538-4357/aeaed4"
+    },
+    {
+      "label": "Huyan et al., The Astrophysical Journal Letters",
+      "url": "https://doi.org/10.3847/2041-8213/aec41d"
+    },
+    {
+      "label": "NASA Chandra release",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
