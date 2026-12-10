@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "workingTitle": "A cosmic lens reveals a tight black hole pair",
   "intendedFilename": "2026-12-10_black-holes_tight-dual-agn.json",
   "topic": "Black Holes",
@@ -50,5 +50,14 @@
     "The black holes are confirmed active nuclei but are not yet gravitationally bound to each other.",
     "A future gravitational-wave inspiral and merger are possible outcomes, not observed events.",
     "MUSE mass estimates are lower limits and depend on lens magnification corrections."
-  ]
+  ],
+  "validation": {
+    "bodyWords": 483,
+    "json": true,
+    "requiredFields": true,
+    "topicTaxonomy": true,
+    "duplicateCheck": true,
+    "humanizerGate": true,
+    "imageRightsVerified": true
+  }
 }
