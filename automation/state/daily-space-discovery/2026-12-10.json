@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "status": "committed",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
   "workingTitle": "A cosmic lens reveals a tight black hole pair",
   "intendedFilename": "2026-12-10_black-holes_tight-dual-agn.json",
   "topic": "Black Holes",
@@ -65,5 +65,16 @@
     "discoveryCheck": true,
     "readBack": true
   },
-  "commitSha": "43907c3381c2212ff485ca6df6f44cbd466d2d88"
+  "commitSha": "43907c3381c2212ff485ca6df6f44cbd466d2d88",
+  "finalFilename": "2026-12-10_black-holes_tight-dual-agn.json",
+  "deploy": {
+    "workflow": "Deploy Astro site to GitHub Pages",
+    "runId": 48550285616,
+    "runUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/48550285616",
+    "conclusion": "success"
+  },
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-10_black-holes_tight-dual-agn/",
+  "publishedAt": "2026-12-10T18:23:00+05:30",
+  "livePageVerified": true,
+  "liveTitle": "A cosmic lens reveals a tight black hole pair | The Cosmic Notebook"
 }
