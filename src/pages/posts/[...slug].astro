@@ -4,7 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import RelatedNotes from "../../components/RelatedNotes.astro";
 import TrailEvidence from "../../components/TrailEvidence.astro";
 import TrailNavigation from "../../components/TrailNavigation.astro";
-import { trailStops } from "../../lib/reading-trail.ts";
+import { findTrailStop } from "../../lib/reading-trail.ts";
 import {
   markdownToPlain,
   renderMarkdown,
@@ -39,8 +39,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const trailStopIndex = trailStops.findIndex((stop) => stop.slug === post.id);
-const trailStop = trailStops[trailStopIndex];
+const trailMatch = findTrailStop(post.id);
 const hasBody = Boolean(post.data.body?.trim());
 const articleMarkdown = stripMarkdownSections(post.data.body, [
   "Explore further",
@@ -177,6 +176,10 @@ const breadcrumbJsonLd = {
 
   <article
     class="note-page paper-plain"
+    data-pagefind-body
+    data-pagefind-meta="topic[data-search-topic], date[data-search-date]"
+    data-search-topic={post.data.topic}
+    data-search-date={publishedTime.slice(0, 10)}
     itemscope
     itemtype="https://schema.org/BlogPosting"
   >
@@ -194,7 +197,7 @@ const breadcrumbJsonLd = {
 
       <h1 itemprop="headline">{post.data.title}</h1>
 
-      <p class="note-details">
+      <p class="note-details" data-pagefind-ignore>
         <a href={`${SITE_CANONICAL_ORIGIN}/about/`} rel="author">
           <span itemprop="author">{SITE_AUTHOR}</span>
         </a>
@@ -209,7 +212,7 @@ const breadcrumbJsonLd = {
 
     <p class="note-lede">{post.data.excerpt}</p>
 
-    {trailStop && <TrailEvidence evidence={trailStop.evidence} />}
+    {trailMatch?.stop.evidence && <TrailEvidence evidence={trailMatch.stop.evidence} />}
 
     {
       noteImage && noteImageFull && (
@@ -261,7 +264,7 @@ const breadcrumbJsonLd = {
       {post.data.freshness && <p class="note-source-context">{post.data.freshness}</p>}
     </section>
 
-    {trailStop && <TrailNavigation stopIndex={trailStopIndex} />}
+    {trailMatch && <TrailNavigation trail={trailMatch.trail} stopIndex={trailMatch.index} />}
 
   </article>
 

@@ -1,6 +1,6 @@
 ---
-import type { trailStops } from "../lib/reading-trail.ts";
-const { evidence } = Astro.props as { evidence: (typeof trailStops)[number]["evidence"] };
+import type { TrailEvidence } from "../lib/reading-trail.ts";
+const { evidence } = Astro.props as { evidence: TrailEvidence };
 ---
 
 <aside class="trail-evidence" aria-labelledby="trail-evidence-title">

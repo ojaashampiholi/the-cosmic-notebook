@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import NotebookCard from "../components/NotebookCard.astro";
 import { scatterSpans } from "../lib/paper.ts";
 import { parseTopics } from "../lib/posts.ts";
-import { SITE_AUTHOR, SITE_NAME } from "../lib/site.ts";
+import { SITE_AUTHOR, SITE_NAME, withBase } from "../lib/site.ts";
 
 const allPosts = (await getCollection("posts")).sort(
   (first, second) => second.data.date.getTime() - first.data.date.getTime()
@@ -49,6 +49,7 @@ const topicCounts = new Map(
     Notes that have moved beyond the latest ten discoveries, kept here for
     readers who want to keep exploring.
   </p>
+  <a class="archive-search-link" href={withBase("search/")}>Search all notes</a>
 
   <section class="topic-filter-section" data-archive-browser>
     <div class="filter-heading">
@@ -442,6 +443,15 @@ const topicCounts = new Map(
 </script>
 
 <style>
+  .archive-search-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: .15rem;
+    font: 700 .88rem/1.4 Arial, sans-serif;
+  }
+  .archive-search-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
   .archive-month {
     display: flex;
     grid-column: 1 / -1;
