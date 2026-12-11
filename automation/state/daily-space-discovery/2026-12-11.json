@@ -1,7 +1,8 @@
 {
   "date": "2026-12-11",
-  "status": "committed",
-  "stage": "committed",
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "JWST catches three possible newborn moons",
   "intendedFilename": "2026-12-11_exoplanets_storm-58-candidate-exomoons.json",
   "topic": "Exoplanets / Planet Formation",
@@ -38,8 +39,12 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": "passed"
+    "readBack": "passed",
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "278cee7a3ae700412c74b5c45ad6a953eaf0c0b8",
+  "deploymentRunId": 48790375166,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-11_exoplanets_storm-58-candidate-exomoons/",
   "recovery": {"status": "clean", "lastError": null}
 }
