@@ -2,6 +2,9 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import RelatedNotes from "../../components/RelatedNotes.astro";
+import TrailEvidence from "../../components/TrailEvidence.astro";
+import TrailNavigation from "../../components/TrailNavigation.astro";
+import { trailStops } from "../../lib/reading-trail.ts";
 import {
   markdownToPlain,
   renderMarkdown,
@@ -36,6 +39,8 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+const trailStopIndex = trailStops.findIndex((stop) => stop.slug === post.id);
+const trailStop = trailStops[trailStopIndex];
 const hasBody = Boolean(post.data.body?.trim());
 const articleMarkdown = stripMarkdownSections(post.data.body, [
   "Explore further",
@@ -237,6 +242,8 @@ const breadcrumbJsonLd = {
         <>
           <p class="note-lede">{post.data.excerpt}</p>
 
+          {trailStop && <TrailEvidence evidence={trailStop.evidence} />}
+
           <div class="note-body" set:html={bodyHtml} />
         </>
       ) : (
@@ -266,6 +273,8 @@ const breadcrumbJsonLd = {
         }
       </ul>
     </section>
+
+    {trailStop && <TrailNavigation stopIndex={trailStopIndex} />}
 
   </article>
 

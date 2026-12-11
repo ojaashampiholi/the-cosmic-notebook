@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NotebookCard from "../components/NotebookCard.astro";
+import ReadingTrailFeature from "../components/ReadingTrailFeature.astro";
 import { scatterSpans } from "../lib/paper.ts";
 import { SITE_LINKS, SITE_NAME } from "../lib/site.ts";
 
@@ -45,6 +46,8 @@ const topicCounts = new Map(
     Clear, curious notes on the forces, worlds, and ideas that shape our
     universe.
   </p>
+
+  <ReadingTrailFeature />
 
   <section class="topic-filter-section" data-post-browser>
     <div class="filter-heading">
