@@ -1,31 +1,39 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { trailDescription, trailStops, trailTitle } from "../../lib/reading-trail.ts";
-import { SITE_NAME, postHref, withBase } from "../../lib/site.ts";
+import { readingTrails, trailIndexHref, type ReadingTrail } from "../../lib/reading-trail.ts";
+import { SITE_NAME, postHref } from "../../lib/site.ts";
 
-const posts = await getCollection("posts");
-for (const stop of trailStops) {
-  if (!posts.some((post) => post.id === stop.slug)) {
-    throw new Error(`Reading trail references an unpublished note: ${stop.slug}`);
-  }
+export async function getStaticPaths() {
+  const posts = new Set((await getCollection("posts")).map((post) => post.id));
+  const seen = new Set<string>();
+  return readingTrails.map((trail, index) => {
+    for (const stop of trail.stops) {
+      if (!posts.has(stop.slug)) throw new Error(`Reading trail references an unpublished note: ${stop.slug}`);
+      if (seen.has(stop.slug)) throw new Error(`A note must have one unambiguous reading trail: ${stop.slug}`);
+      seen.add(stop.slug);
+    }
+    return { params: { trail: trail.slug }, props: { trail, number: index + 1 } };
+  });
 }
+
+const { trail, number } = Astro.props as { trail: ReadingTrail; number: number };
 ---
 
-<BaseLayout title={`${trailTitle} | ${SITE_NAME}`} description={trailDescription}>
+<BaseLayout title={`${trail.title} | ${SITE_NAME}`} description={trail.description}>
   <div class="trail-page">
-    <nav aria-label="Breadcrumb"><a href={withBase()}>← Latest notes</a></nav>
+    <nav aria-label="Breadcrumb"><a href={trailIndexHref}>← All reading trails</a></nav>
     <header>
-      <p class="eyebrow">Reading trail 01 · 3 notes</p>
-      <h1>{trailTitle}</h1>
-      <p class="trail-intro">{trailDescription}</p>
-      <p class="trail-prompt">As you read, ask: what did the instrument record, and what did the researchers have to infer?</p>
-      <a class="start-trail" href={postHref(trailStops[0].slug)}>Start with note 1 <span aria-hidden="true">→</span></a>
+      <p class="eyebrow">Reading trail {String(number).padStart(2, "0")} · {trail.stops.length} notes</p>
+      <h1>{trail.title}</h1>
+      <p class="trail-intro">{trail.description}</p>
+      <p class="trail-prompt">{trail.prompt}</p>
+      <a class="start-trail" href={postHref(trail.stops[0].slug)}>Start with note 1 <span aria-hidden="true">→</span></a>
     </header>
-    <ol class="trail-stops" aria-label="Three stops in this trail">
-      {trailStops.map((stop, index) => (
+    <ol class="trail-stops" aria-label="Stops in this trail">
+      {trail.stops.map((stop, index) => (
         <li class="trail-stop">
-          <div class="stop-index" aria-hidden="true">0{index + 1}</div>
+          <div class="stop-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</div>
           <div>
             <p class="eyebrow">{stop.method}</p>
             <h2><a href={postHref(stop.slug)}>{stop.title}<span aria-hidden="true"> →</span></a></h2>

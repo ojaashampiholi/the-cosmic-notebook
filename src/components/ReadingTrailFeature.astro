@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import { parseTopics } from "../lib/posts.ts";
 import { readingQuestions } from "../lib/reading-questions.ts";
-import { trailDescription, trailHref, trailStops, trailTitle } from "../lib/reading-trail.ts";
+import { trailDescription, trailIndexHref, trailStops, trailTitle } from "../lib/reading-trail.ts";
 import { postHref } from "../lib/site.ts";
 import { topicHref } from "../lib/topics.ts";
 
@@ -44,8 +44,8 @@ const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
     <h2 id="featured-trail-title" data-reading-question>{trailTitle}</h2>
     <p class="feature-description" data-reading-description>{trailDescription}</p>
     <div class="trail-actions">
-      <a class="trail-button" href={trailHref} hidden data-reading-topic>Explore this topic <span aria-hidden="true">→</span></a>
-      <a class="trail-button" href={trailHref} data-curated-link>Follow the reading trail <span aria-hidden="true">→</span></a>
+      <a class="trail-button" href={trailIndexHref} hidden data-reading-topic>Explore this topic <span aria-hidden="true">→</span></a>
+      <a class="trail-button" href={trailIndexHref} data-curated-link>Browse reading trails <span aria-hidden="true">→</span></a>
     </div>
   </div>
   <ol class="trail-methods" aria-label="Suggested notes">
