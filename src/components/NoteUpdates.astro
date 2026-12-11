@@ -1,0 +1,45 @@
+---
+interface Props {
+  updates: { date: string; summary: string }[];
+}
+
+const { updates } = Astro.props;
+const formatDate = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+});
+---
+
+<section class="note-updates" id="note-updates" aria-labelledby="note-updates-heading">
+  <h2 id="note-updates-heading">Note updates</h2>
+  <ol>
+    {updates.map((update, index) => (
+      <li>
+        <time datetime={update.date} itemprop={index === 0 ? "dateModified" : undefined}>
+          {formatDate.format(new Date(`${update.date}T00:00:00Z`))}
+        </time>
+        <p>{update.summary}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .note-updates {
+    margin: .95rem 0 1.15rem;
+    padding: .7rem .95rem;
+    border: 1px solid var(--border);
+    border-inline-start: 3px solid var(--observatory-gold);
+    border-radius: .5rem;
+    background: var(--observatory-slate);
+  }
+  .note-updates h2 {
+    margin: 0 0 .45rem;
+    color: var(--observatory-gold);
+    font: 700 .77rem/1.35 Arial, sans-serif;
+    letter-spacing: .05em;
+  }
+  .note-updates ol { list-style: none; margin: 0; padding: 0; }
+  .note-updates li + li { margin-top: .5rem; border-top: 1px solid var(--border); padding-top: .5rem; }
+  .note-updates time { color: var(--heading); font: 700 .82rem/1.35 Arial, sans-serif; }
+  .note-updates p { margin: .15rem 0 0; color: var(--text-muted); font-size: .96rem; line-height: 1.45; }
+</style>

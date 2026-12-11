@@ -148,12 +148,15 @@ function testLastmod() {
   assert.equal(lastmodForUrl(absoluteUrl("/topics/"), notes), newest);
   assert.equal(lastmodForUrl(absoluteUrl("/rss.xml"), notes), newest);
   assert.equal(lastmodForUrl(absoluteUrl("/about/"), notes), undefined);
+  const updatedNote = { id: "updated-note", date: "2025-04-12", updated: "2025-06-04" };
+  assert.equal(lastmodForUrl(absoluteUrl("/posts/updated-note/"), [updatedNote]), "2025-06-04");
+  assert.equal(lastmodForUrl(absoluteUrl("/"), [updatedNote]), "2025-04-12");
 
   for (const note of notes) {
     assert.ok(note.date, `${note.id} is missing a YYYY-MM-DD date`);
     assert.equal(
       lastmodForUrl(absoluteUrl(`/posts/${note.id}/`), notes),
-      note.date
+      note.updated ?? note.date
     );
   }
 

@@ -1,9 +1,8 @@
 /**
  * Shared discovery helpers for the sitemap, the build check, and IndexNow.
  *
- * lastmod comes from each note's `date` field (YYYY-MM-DD). That is the
- * publication date stored in the note, and the only date the content model
- * has. Listing pages use the newest note that actually changes them.
+ * An article's lastmod is its latest editorial update, or its original date.
+ * Listing pages still follow publication order and use publication dates.
  * Pages with no date source, such as About, are left without lastmod.
  *
  * topicSlug must stay identical to src/lib/topics.ts.
@@ -61,6 +60,9 @@ export function loadNotes(root = process.cwd()) {
       return {
         id: name.slice(0, -".json".length),
         date: noteDate(data.date),
+        updated: Array.isArray(data.updates)
+          ? data.updates.map((update) => noteDate(update?.date)).filter(Boolean).sort().at(-1)
+          : undefined,
         topics: splitTopics(data.topic),
         title: typeof data.title === "string" ? data.title : "",
         image: data.image ?? null,
@@ -148,7 +150,8 @@ export function lastmodForUrl(url, notes = loadNotes()) {
   const noteMatch = /^\/posts\/([^/]+)\/$/.exec(relativePath);
 
   if (noteMatch) {
-    return notes.find((note) => note.id === noteMatch[1])?.date;
+    const note = notes.find((entry) => entry.id === noteMatch[1]);
+    return note?.updated ?? note?.date;
   }
 
   if (
