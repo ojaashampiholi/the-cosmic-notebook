@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "status": "verified",
-  "stage": "verified",
+  "status": "draft_validated",
+  "stage": "draft_validated",
   "workingTitle": "JWST catches three possible newborn moons",
   "intendedFilename": "2026-12-11_exoplanets_storm-58-candidate-exomoons.json",
   "topic": "Exoplanets / Planet Formation",
@@ -31,6 +31,13 @@
     "id": "vanderburg-2026-storm58-lightcurve-figure1",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:STORM_58_JWST_transit_lightcurve.jpg"
+  },
+  "validation": {
+    "bodyWords": 548,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed"
   },
   "recovery": {"status": "clean", "lastError": null}
 }
