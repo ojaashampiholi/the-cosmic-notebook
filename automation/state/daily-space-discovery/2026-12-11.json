@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "committed",
   "workingTitle": "JWST catches three possible newborn moons",
   "intendedFilename": "2026-12-11_exoplanets_storm-58-candidate-exomoons.json",
   "topic": "Exoplanets / Planet Formation",
@@ -27,7 +27,7 @@
     {"label": "Center for Astrophysics release", "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"}
   ],
   "image": {
-    "status": "verified",
+    "status": "included",
     "id": "vanderburg-2026-storm58-lightcurve-figure1",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:STORM_58_JWST_transit_lightcurve.jpg"
@@ -37,7 +37,9 @@
     "json": "passed",
     "imagesCheck": "passed",
     "build": "passed",
-    "humanizerGate": "passed"
+    "humanizerGate": "passed",
+    "readBack": "passed"
   },
+  "commitSha": "278cee7a3ae700412c74b5c45ad6a953eaf0c0b8",
   "recovery": {"status": "clean", "lastError": null}
 }
