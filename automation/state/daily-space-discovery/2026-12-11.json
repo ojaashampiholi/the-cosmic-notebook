@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "status": "frozen",
+  "stage": "frozen",
+  "workingTitle": "JWST catches three possible newborn moons",
+  "intendedFilename": "2026-12-11_exoplanets_storm-58-candidate-exomoons.json",
+  "topic": "Exoplanets / Planet Formation",
+  "publicationDate": "2026-12-09",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed Astrophysical Journal Letters article published 2026-12-09; exomoon interpretation remains preliminary",
+  "primaryUrls": [
+    "https://doi.org/10.3847/2041-8213/aec1da",
+    "https://arxiv.org/abs/2612.13875",
+    "https://arxiv.org/abs/2612.13874",
+    "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+  ],
+  "coreFacts": [
+    "JWST monitored STORM 58 for 36 hours and recorded four dimming events that are astrophysical and localized to the target.",
+    "Two events have matching shapes, so the favored exomoon model contains three candidate companions with probable periods near 0.82, 1.5, and 3 days.",
+    "STORM 58 is about 8.5 Jupiter masses and is a greater-than-99.9-percent-probability member of the roughly one-million-year-old Orion Nebula Cluster.",
+    "Instrumental effects and foreground or background contaminants were strongly disfavored, but transiting dust clumps remain a viable alternative.",
+    "If the signals are moons, their large apparent radii likely reflect young hydrogen-helium envelopes; their sizes and masses are model-dependent."
+  ],
+  "sources": [
+    {
+      "label": "Vanderburg et al., The Astrophysical Journal Letters",
+      "url": "https://doi.org/10.3847/2041-8213/aec1da"
+    },
+    {
+      "label": "Franson et al., STORM 58 membership preprint",
+      "url": "https://arxiv.org/abs/2612.13874"
+    },
+    {
+      "label": "Center for Astrophysics release",
+      "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+    }
+  ],
+  "image": {
+    "status": "not_checked"
+  },
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
