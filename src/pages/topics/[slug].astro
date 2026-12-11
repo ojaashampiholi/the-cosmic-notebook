@@ -1,11 +1,13 @@
 ---
 import { getCollection } from "astro:content";
-import NotebookCard from "../../components/NotebookCard.astro";
+import NotebookListRow from "../../components/NotebookListRow.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { scatterSpans } from "../../lib/paper.ts";
+import { readingQuestions } from "../../lib/reading-questions.ts";
+import { topicStarter } from "../../lib/topic-starts.ts";
 import { parseTopics } from "../../lib/posts.ts";
 import {
   SITE_CANONICAL_ORIGIN,
+  postHref,
   SITE_NAME,
   WEBSITE_ID,
 } from "../../lib/site.ts";
@@ -45,7 +47,8 @@ const otherTopics = [
   .filter((item) => item !== topic)
   .sort((first, second) => first.localeCompare(second));
 
-const spans = scatterSpans(topicPosts.length, false);
+const starter = topicStarter(topic, topicPosts);
+const monthKey = (date: Date) => date.toISOString().slice(0, 7);
 const description = topicDescription(topic);
 const canonicalUrl = topicUrl(topic);
 
@@ -129,6 +132,14 @@ const breadcrumbJsonLd = {
     </p>
   </header>
 
+  {starter && (
+    <section class="topic-starter" aria-labelledby="topic-starter-heading">
+      <p class="eyebrow">Start here</p>
+      <h2 id="topic-starter-heading">{readingQuestions[topic] ?? `A starting point for ${topic}`}</h2>
+      <a href={postHref(starter.id)}>{starter.data.title} <span aria-hidden="true">→</span></a>
+    </section>
+  )}
+
   <section aria-labelledby="topic-notes-heading">
     <div class="filter-heading">
       <div>
@@ -137,14 +148,12 @@ const breadcrumbJsonLd = {
       </div>
     </div>
 
-    <ul class="notebook-scatter topic-notes">
+    <ul class="notebook-list topic-notes">
       {
         topicPosts.map((post, index) => (
-          <NotebookCard
+          <NotebookListRow
             post={post}
-            rank={index + 1}
-            context="archive"
-            span={spans[index]}
+            showMonth={index === 0 || monthKey(post.data.date) !== monthKey(topicPosts[index - 1]!.data.date)}
           />
         ))
       }
@@ -210,9 +219,19 @@ const breadcrumbJsonLd = {
     text-transform: uppercase;
   }
 
-  .topic-notes {
-    margin-top: 22px;
+  .topic-starter {
+    max-width: 46rem;
+    margin: 0 0 2rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--observatory-gold);
+    border-radius: .65rem;
+    background: var(--observatory-slate);
   }
+  .topic-starter p { margin: 0; color: var(--observatory-gold); }
+  .topic-starter h2 { margin: .25rem 0 .5rem; font: 700 1.35rem/1.25 Georgia, serif; text-transform: none; letter-spacing: normal; }
+  .topic-starter a { display: inline-block; padding-block: .25rem; }
+  .topic-notes { margin-top: .8rem; }
 
   .other-topics {
     margin-top: 72px;

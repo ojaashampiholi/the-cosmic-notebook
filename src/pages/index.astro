@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import NotebookCard from "../components/NotebookCard.astro";
 import ReadingTrailFeature from "../components/ReadingTrailFeature.astro";
 import { scatterSpans } from "../lib/paper.ts";
-import { SITE_LINKS, SITE_NAME, postHref } from "../lib/site.ts";
+import { SITE_LINKS, SITE_NAME, postHref, withBase } from "../lib/site.ts";
 
 const posts = (await getCollection("posts")).sort(
   (first, second) => second.data.date.getTime() - first.data.date.getTime()
@@ -137,6 +137,8 @@ const topicCounts = new Map(
       </a>
     </div>
   </section>
+
+  <p class="home-rss"><a href={withBase("rss.xml")}>Follow new notes via RSS</a></p>
 
   <section class="reflection" aria-labelledby="reflection-heading">
     <p class="eyebrow">A personal note</p>
@@ -345,6 +347,8 @@ const topicCounts = new Map(
 </script>
 
 <style>
+  .home-rss { margin: .75rem 0 1.2rem; font: 700 .88rem/1.4 Arial, sans-serif; }
+  .home-rss a { display: inline-flex; align-items: center; min-height: 44px; }
   .home-intro { max-width: 66rem; }
   .home-intro .eyebrow { margin: 0; }
   .home-deck { max-width: 42rem; }

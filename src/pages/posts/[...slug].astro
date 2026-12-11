@@ -72,6 +72,8 @@ const articleBody = hasBody
   ? markdownToPlain(post.data.body ?? "")
   : `${post.data.excerpt}\n\n${post.data.whyItMatters}`;
 
+const wordCount = articleBody.trim().split(/\s+/).filter(Boolean).length;
+const readingMinutes = Math.max(1, Math.ceil(wordCount / 220));
 const author = authorJsonLd();
 const publisher = organizationJsonLd();
 
@@ -93,7 +95,7 @@ const articleJsonLd = {
   isAccessibleForFree: true,
   articleSection: post.data.topic,
   keywords: post.data.topic,
-  wordCount: articleBody.split(/\s+/).filter(Boolean).length,
+  wordCount,
   author: {
     "@type": "Person",
     "@id": PERSON_ID,
@@ -186,32 +188,22 @@ const breadcrumbJsonLd = {
 
       <h1 itemprop="headline">{post.data.title}</h1>
 
-      <div class="meta">
-        <p>
-          <strong>Published:</strong>
-          <time datetime={publishedTime} itemprop="datePublished">
-            {formattedDate}
-          </time>
-        </p>
-
-        <p>
-          <strong>Written by:</strong>
-          <a href={`${SITE_CANONICAL_ORIGIN}/about/`} rel="author">
-            <span itemprop="author">{SITE_AUTHOR}</span>
-          </a>
-        </p>
-
-        <p>
-          <strong>Topic:</strong>
-          {post.data.topic}
-        </p>
-
-        <p>
-          <strong>Freshness:</strong>
-          {post.data.freshness}
-        </p>
-      </div>
+      <p class="note-details">
+        <a href={`${SITE_CANONICAL_ORIGIN}/about/`} rel="author">
+          <span itemprop="author">{SITE_AUTHOR}</span>
+        </a>
+        <span aria-hidden="true">·</span>
+        <time datetime={publishedTime} itemprop="datePublished">{formattedDate}</time>
+        <span aria-hidden="true">·</span>
+        <span>{readingMinutes} min read</span>
+        <span aria-hidden="true">·</span>
+        <a href="#sources">Sources</a>
+      </p>
     </header>
+
+    <p class="note-lede">{post.data.excerpt}</p>
+
+    {trailStop && <TrailEvidence evidence={trailStop.evidence} />}
 
     {
       noteImage && noteImageFull && (
@@ -237,25 +229,13 @@ const breadcrumbJsonLd = {
       )
     }
 
-    {
-      hasBody ? (
-        <>
-          <p class="note-lede">{post.data.excerpt}</p>
-
-          {trailStop && <TrailEvidence evidence={trailStop.evidence} />}
-
-          <div class="note-body" set:html={bodyHtml} />
-        </>
-      ) : (
-        <p class="note-lede">{post.data.excerpt}</p>
-      )
-    }
+    {hasBody && <div class="note-body" set:html={bodyHtml} />}
 
     <section class="note-aside" aria-label="Why this note matters">
       <h2>Why it matters</h2>
       <p>{post.data.whyItMatters}</p>
 
-      <h2>Sources</h2>
+      <h2 id="sources">Sources</h2>
       <p class="sources-lede">
         Primary papers, institutions, and reports behind this note. Treat these
         as the authority for technical claims.
@@ -272,6 +252,7 @@ const breadcrumbJsonLd = {
           ))
         }
       </ul>
+      {post.data.freshness && <p class="note-source-context">{post.data.freshness}</p>}
     </section>
 
     {trailStop && <TrailNavigation stopIndex={trailStopIndex} />}
@@ -313,14 +294,13 @@ const breadcrumbJsonLd = {
 
   .note-page {
     max-width: 48rem;
+    margin-inline: auto;
     padding: 28px 32px 36px;
     background-color: var(--reading-bg);
     background-image: none;
     border: 1px solid var(--border);
-    border-radius: 10px 16px 12px 8px;
-    box-shadow:
-      0 0 0 22px var(--reading-halo),
-      var(--shadow);
+    border-radius: .8rem;
+    box-shadow: var(--shadow);
   }
 
   .note-topics a {
@@ -334,20 +314,39 @@ const breadcrumbJsonLd = {
   }
 
   .note-header h1 {
-    margin: 16px 0 24px;
+    color: var(--reading-heading);
+    margin: 12px 0 .75rem;
     font-size: clamp(2.05rem, 5.4vw, 3.35rem);
     line-height: 1.08;
   }
 
+  .note-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .22rem .48rem;
+    margin: 0;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-muted);
+    font: 600 .77rem/1.45 Arial, sans-serif;
+  }
+
+  .note-details a, .note-sources a { color: var(--accent-strong); }
+  .note-details a:focus-visible, .note-sources a:focus-visible {
+    outline: 2px solid var(--observatory-gold);
+    outline-offset: .18rem;
+  }
+
   .note-lede {
-    margin: 28px 0 0;
+    margin: 1rem 0 1.3rem;
     color: var(--reading-heading);
     font-size: 1.22rem;
     line-height: 1.7;
   }
 
   .note-figure {
-    margin: 6px 0 0;
+    margin: 1.15rem 0 1.4rem;
   }
 
   .note-figure img {
@@ -385,7 +384,7 @@ const breadcrumbJsonLd = {
   }
 
   .note-body {
-    margin-top: 8px;
+    margin-top: 1rem;
   }
 
   .note-body :global(h2),
@@ -462,6 +461,14 @@ const breadcrumbJsonLd = {
     font-size: 1.02rem;
     line-height: 1.55;
   }
+
+  .note-aside .note-source-context {
+    margin: .8rem 0 0;
+    color: var(--text-muted);
+    font: .77rem/1.5 Arial, sans-serif;
+  }
+
+  #sources { scroll-margin-top: 1rem; }
 
   .note-sources a {
     color: var(--accent-strong);

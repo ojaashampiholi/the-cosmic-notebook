@@ -20,6 +20,7 @@ for (const stop of trailStops) {
       <h1>{trailTitle}</h1>
       <p class="trail-intro">{trailDescription}</p>
       <p class="trail-prompt">As you read, ask: what did the instrument record, and what did the researchers have to infer?</p>
+      <a class="start-trail" href={postHref(trailStops[0].slug)}>Start with note 1 <span aria-hidden="true">→</span></a>
     </header>
     <ol class="trail-stops" aria-label="Three stops in this trail">
       {trailStops.map((stop, index) => (
@@ -43,14 +44,20 @@ for (const stop of trailStops) {
   header h1 { max-width: 49rem; margin: .55rem 0 1rem; text-wrap: balance; }
   .trail-intro { max-width: 43rem; font-size: clamp(1.06rem, 2vw, 1.32rem); }
   .trail-prompt { margin: .85rem 0 0; color: var(--text-muted); font-style: italic; }
+  .start-trail {
+    display: inline-flex; align-items: center; gap: .4rem;
+    min-height: 44px; margin-top: .8rem; padding: .35rem .75rem;
+    border: 1px solid var(--observatory-gold); border-radius: .55rem;
+    color: var(--observatory-gold); font: 700 .79rem/1.3 Arial, sans-serif;
+  }
   .trail-stops { display: grid; gap: .68rem; list-style: none; margin: 0; padding: 0; }
   .trail-stop {
     display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(.7rem, 3vw, 1.5rem);
     padding: clamp(.83rem, 2.7vw, 1.35rem);
     border: 1px solid var(--border); border-radius: .85rem;
-    background: linear-gradient(135deg, #172139, #10182c);
+    background: var(--observatory-slate);
   }
-  .stop-index { color: var(--accent); font: 700 clamp(.9rem, 2vw, 1.3rem)/1 Arial, sans-serif; margin-top: .12rem; }
+  .stop-index { color: var(--observatory-gold); font: 700 clamp(.9rem, 2vw, 1.3rem)/1 Arial, sans-serif; margin-top: .12rem; }
   .trail-stop .eyebrow { margin: 0; font-size: .7rem; }
   .trail-stop h2 {
     margin: .25rem 0 .25rem; font: 500 clamp(1.13rem, 2.4vw, 1.55rem)/1.15 Georgia, serif;

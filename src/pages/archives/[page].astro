@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { withBase } from "../../lib/site.ts";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
@@ -18,7 +19,7 @@ export async function getStaticPaths() {
 }
 
 return Astro.redirect(
-  `${import.meta.env.BASE_URL}archives/?page=${Astro.params.page}`,
+  `${withBase("archives/")}?page=${Astro.params.page}`,
   301
 );
 ---

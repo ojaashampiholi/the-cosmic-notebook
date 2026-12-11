@@ -1,6 +1,6 @@
 ---
 import { trailHref, trailStops } from "../lib/reading-trail.ts";
-import { postHref } from "../lib/site.ts";
+import { postHref, withBase } from "../lib/site.ts";
 const { stopIndex } = Astro.props as { stopIndex: number };
 const next = trailStops[stopIndex + 1];
 ---
@@ -13,14 +13,14 @@ const next = trailStops[stopIndex + 1];
       <p>{next.reason}</p>
     </>
   ) : (
-    <p>You’ve reached the last note. The trail is here if you want to retrace the evidence.</p>
+    <p>You’ve reached the last note. <a href={withBase("topics/")}>Pick another topic</a> or retrace the evidence.</p>
   )}
   <a class="trail-overview" href={trailHref}>← Back to the reading trail</a>
 </nav>
 
 <style>
   .trail-navigation { margin-top: 1.55rem; padding-top: .95rem; border-top: 1px solid var(--border-strong); }
-  .trail-navigation .eyebrow { margin: 0 0 .38rem; }
+  .trail-navigation .eyebrow { margin: 0 0 .38rem; color: var(--observatory-gold); }
   .trail-navigation p:not(.eyebrow) { margin: .34rem 0 .65rem; color: var(--text-muted); }
   .trail-next { color: var(--heading); font-size: 1.04rem; font-weight: bold; }
   .trail-overview { display: inline-block; padding: .28rem 0; font: 600 .8rem/1.4 Arial, sans-serif; }
