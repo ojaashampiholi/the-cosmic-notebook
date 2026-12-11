@@ -1,0 +1,187 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { parseTopics } from "../lib/posts.ts";
+import { readingQuestions } from "../lib/reading-questions.ts";
+import { trailDescription, trailHref, trailStops, trailTitle } from "../lib/reading-trail.ts";
+import { postHref } from "../lib/site.ts";
+import { topicHref } from "../lib/topics.ts";
+
+interface Props {
+  posts: CollectionEntry<"posts">[];
+}
+
+type Suggestion = { slug: string; title: string; href: string };
+const { posts } = Astro.props;
+const byTopic = new Map<string, Suggestion[]>();
+
+// The homepage supplies all published posts, newest first. The existing daily
+// build therefore makes new notes eligible without editing this component.
+for (const post of posts) {
+  const suggestion = { slug: post.id, title: post.data.title, href: postHref(post.id) };
+  for (const topic of new Set(parseTopics(post.data.topic))) {
+    if (!byTopic.has(topic)) byTopic.set(topic, []);
+    byTopic.get(topic)!.push(suggestion);
+  }
+}
+
+const choices = [...byTopic.entries()]
+  .filter(([, notes]) => notes.length >= 3)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([topic, notes]) => ({
+    topic,
+    question: Object.hasOwn(readingQuestions, topic) ? readingQuestions[topic] : `What can we learn about ${topic.toLowerCase()}?`,
+    href: topicHref(topic),
+    notes,
+  }));
+
+// Escape markup delimiters before embedding content in an inert script element.
+const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
+---
+
+<section class="trail-feature" data-reading-start aria-labelledby="featured-trail-title">
+  <div class="feature-copy">
+    <p class="eyebrow">Start here · 3 notes</p>
+    <h2 id="featured-trail-title" data-reading-question>{trailTitle}</h2>
+    <p class="feature-description" data-reading-description>{trailDescription}</p>
+    <div class="trail-actions">
+      <a class="trail-button" href={trailHref} hidden data-reading-topic>Explore this topic <span aria-hidden="true">→</span></a>
+      <a class="trail-button" href={trailHref} data-curated-link>Follow the reading trail <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <ol class="trail-methods" aria-label="Suggested notes">
+    {trailStops.map((stop, index) => (
+      <li><span aria-hidden="true">0{index + 1}</span><a href={postHref(stop.slug)} data-reading-note>{stop.title}</a></li>
+    ))}
+  </ol>
+  <script type="application/json" data-reading-options set:html={optionsJson}></script>
+</section>
+<script>
+  type Suggestion = { slug: string; title: string; href: string };
+  type Topic = { topic: string; question: string; href: string; notes: Suggestion[] };
+  type Previous = { topic: string; ids: string[] };
+
+  const feature = document.querySelector<HTMLElement>("[data-reading-start]");
+  const data = feature?.querySelector("[data-reading-options]");
+  const title = feature?.querySelector("[data-reading-question]");
+  const description = feature?.querySelector("[data-reading-description]");
+  const topicLink = feature?.querySelector<HTMLAnchorElement>("[data-reading-topic]");
+  const curatedLink = feature?.querySelector<HTMLAnchorElement>("[data-curated-link]");
+  const links = feature?.querySelectorAll<HTMLAnchorElement>("[data-reading-note]");
+
+  function pick<T>(items: T[]): T {
+    return items[Math.floor(Math.random() * items.length)]!;
+  }
+
+  function rotate() {
+    if (!data || !title || !description || !topicLink || !curatedLink || links?.length !== 3) return;
+
+    const topics: Topic[] = JSON.parse(data.textContent ?? "[]");
+    if (!topics.length) return;
+
+    const storageKey = "cosmic-notebook:reading-start:v1";
+    let previous: Previous | undefined;
+    try {
+      const saved = sessionStorage.getItem(storageKey);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (typeof parsed?.topic === "string" && Array.isArray(parsed.ids)) previous = parsed;
+      }
+    } catch {
+      // A blocked or unavailable storage API should never stop readers browsing.
+    }
+
+    const different = topics.filter(({ topic }) => topic !== previous?.topic);
+    const choices = different.length ? different : topics;
+    const oldIds = new Set(previous?.ids ?? []);
+    const noOverlap = choices.filter(({ notes }) => notes.filter(({ slug }) => !oldIds.has(slug)).length >= 3);
+    const chosen = pick(noOverlap.length ? noOverlap : choices);
+    const unseen = chosen.notes.filter(({ slug }) => !oldIds.has(slug));
+    const pool = unseen.length >= 3 ? unseen : chosen.notes;
+
+    // The candidate list is already newest-first. Reserve one place for a recent
+    // note; draw two older ones without replacement.
+    const recent = pool[0]!;
+    const older = pool.slice(1);
+    const second = pick(older);
+    const third = pick(older.filter(({ slug }) => slug !== second.slug));
+    const notes = [recent, second, third];
+
+    title.textContent = chosen.question;
+    description.textContent = "Three notes from " + chosen.topic + ": start with a recent note, then follow the question into the archive.";
+    topicLink.setAttribute("href", chosen.href);
+    topicLink.hidden = false;
+    curatedLink.classList.remove("trail-button");
+    curatedLink.classList.add("curated-link");
+    notes.forEach((note, index) => {
+      const link = links[index]!;
+      link.textContent = note.title;
+      link.setAttribute("href", note.href);
+    });
+
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify({ topic: chosen.topic, ids: notes.map(({ slug }) => slug) }));
+    } catch {
+      // The page still chooses a random topic when storage is unavailable.
+    }
+  }
+  rotate();
+</script>
+
+
+<style>
+  .trail-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, .52fr);
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 3.5rem);
+    max-width: 66rem;
+    margin: 2rem 0 2.75rem;
+    padding: clamp(1.15rem, 3vw, 2.25rem);
+    border: 1px solid var(--border-strong);
+    border-radius: 1.1rem;
+    background:
+      radial-gradient(ellipse at 100% 0%, rgba(94, 115, 205, .22), transparent 68%),
+      linear-gradient(133deg, #141d34, #0d1426 70%);
+    box-shadow: var(--shadow);
+  }
+  .eyebrow { margin: 0 0 .6rem; }
+  h2 {
+    margin: 0;
+    font: 500 clamp(1.65rem, 3.3vw, 3rem)/1.06 Georgia, serif;
+    letter-spacing: -.045em;
+    text-transform: none;
+    text-wrap: balance;
+  }
+  .feature-description { max-width: 34rem; margin: .7rem 0 1.05rem; color: var(--text-muted); line-height: 1.45; }
+  .trail-button {
+    display: inline-flex; align-items: center; gap: .55rem;
+    min-height: 44px; padding: .45rem .8rem;
+    border: 1px solid var(--border-strong); border-radius: .55rem;
+    background: var(--bg-chip); color: var(--heading);
+    font: 700 .84rem/1.3 Arial, sans-serif; text-decoration: none;
+  }
+  .trail-button:hover { border-color: var(--accent); background: rgba(174, 189, 255, .2); }
+  .trail-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .trail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .85rem; }
+  .trail-button[hidden] { display: none; }
+  .curated-link { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; font: 600 .82rem/1.35 Arial, sans-serif; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .trail-methods { list-style: none; margin: 0; padding: 0; }
+  .trail-methods li {
+    display: flex; gap: .65rem; align-items: center; padding: .15rem 0;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted); font: 600 .88rem/1.35 Arial, sans-serif;
+  }
+  .trail-methods li:last-child { border-bottom: 1px solid var(--border); }
+  .trail-methods a {
+    display: flex; align-items: center; min-height: 44px;
+    color: var(--text-muted); text-decoration-color: var(--border-strong);
+    text-underline-offset: .18rem; overflow-wrap: anywhere;
+  }
+  .trail-methods a:hover { color: var(--accent-strong); }
+  .trail-methods span { color: var(--accent); font: 700 .75rem/1 Arial, sans-serif; }
+  @media (max-width: 660px) {
+    .trail-feature { grid-template-columns: minmax(0, 1fr); gap: .75rem; margin: 1.35rem 0 1.85rem; }
+    .trail-methods li { font-size: .8rem; }
+  }
+</style>
