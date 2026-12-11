@@ -497,6 +497,17 @@
       "credit": "X-ray: NASA/CXC/SAO/D. Schwartz et al.; infrared: NASA/ESA/STScI/University of Arizona; illustration: NASA/CXC/SAO/M. Weiss; processing: NASA/CXC/SAO/N. Wolk",
       "license": "NASA/SAO no copyright asserted; NASA media usage guidelines",
       "sourceUrl": "https://www.chandra.harvard.edu/photo/2026/doubleagn/"
+    },
+    {
+      "id": "vanderburg-2026-storm58-lightcurve-figure1",
+      "note": "2026-12-11_exoplanets_storm-58-candidate-exomoons",
+      "files": [
+        "images/notes/2026-12-11-storm-58-lightcurve.jpg",
+        "images/notes/2026-12-11-storm-58-lightcurve-thumb.jpg"
+      ],
+      "credit": "Andrew Vanderburg, Mary Anne Limbach et al.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:STORM_58_JWST_transit_lightcurve.jpg"
     }
   ]
 }

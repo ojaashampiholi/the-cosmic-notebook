@@ -1,0 +1,36 @@
+{
+  "title": "JWST catches three possible newborn moons",
+  "topic": "Exoplanets / Planet Formation",
+  "date": "2026-12-11",
+  "freshness": "Peer-reviewed Astrophysical Journal Letters paper published on 2026-12-09; selected within the 15-day search window. The exomoon interpretation remains preliminary and unconfirmed.",
+  "excerpt": "JWST recorded four brief dimmings from STORM 58, a young object about eight times Jupiter's mass in the Orion Nebula Cluster. The researchers favor three transiting moons, but orbiting dust clumps remain a viable explanation.",
+  "whyItMatters": "If follow-up observations confirm the signals as moons, astronomers would gain their first direct look at a satellite system forming beyond the Solar System and a possible infant counterpart to Jupiter's large moons.",
+  "exploreFurther": {
+    "label": "Vanderburg et al., The Astrophysical Journal Letters paper",
+    "url": "https://doi.org/10.3847/2041-8213/aec1da"
+  },
+  "whatToExploreNext": "How repeated JWST observations could distinguish periodic moon transits from dust clouds that change shape between orbits",
+  "sources": [
+    {
+      "label": "Vanderburg et al., The Astrophysical Journal Letters paper",
+      "url": "https://doi.org/10.3847/2041-8213/aec1da"
+    },
+    {
+      "label": "Franson et al., Orion membership preprint",
+      "url": "https://arxiv.org/abs/2612.13874"
+    },
+    {
+      "label": "Center for Astrophysics release",
+      "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-11-storm-58-lightcurve.jpg",
+    "thumbSrc": "images/notes/2026-12-11-storm-58-lightcurve-thumb.jpg",
+    "alt": "Two JWST light curves of STORM 58 at 1.6 and 2.5 microns, with four labeled brightness dips A through D",
+    "credit": "Andrew Vanderburg, Mary Anne Limbach et al.",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:STORM_58_JWST_transit_lightcurve.jpg"
+  },
+  "body": "## Four shadows around a newborn world\n\nJWST watched a young planetary-mass object for 36 hours and recorded four short dips in its light. The object, called STORM 58, has about 8.5 times Jupiter's mass and sits in the Orion Nebula Cluster, a stellar nursery roughly 1,400 light-years away. The researchers' favored explanation is three large moons crossing in front of it, with one moon producing two of the four events.\n\nThat conclusion is promising, but it is not a confirmed exomoon detection. Dense clumps of dust orbiting STORM 58 could cast similar shadows. The distinction matters because either answer would reveal how material behaves around an object only about one million years old.\n\nThe team collected about 2,000 JWST images through two infrared filters, one centered near 1.6 microns and the other near 2.5 microns. Both filters recorded the same four events. Their strengths ranged from 4.1 to 23.8 times the expected random noise, and each dip was localized to within about one milliarcsecond of STORM 58. An arcsecond is the apparent width of a coin seen from several kilometers away; a milliarcsecond is one thousandth of that already tiny angle.\n\nThe researchers checked nearby stars, roughly 250 other light curves, and the observatory's pointing and detector records. None showed matching patterns that would point to a shared instrumental problem. Two shallow events, labeled A and D, also have closely similar shapes. If they came from one object completing an orbit, its period would be about 0.82 day. The other two candidate moons would circle in roughly 1.5 and 3 days.\n\nTransit models translate the amount of blocked light into sizes of about 4.6, 6.5, and 8.9 Earth radii. Those estimates have wide uncertainties because the bodies may only skim the edge of STORM 58's disk. The candidates would be far larger than moons in our Solar System, yet youth changes the comparison. At an age near one million years, low-mass worlds can remain swollen by heat and thick hydrogen and helium envelopes. Evolution models allow masses from roughly half an Earth to ten Earths, but those values depend strongly on assumptions about the young bodies.\n\nA separate astrometric study strengthens the setting rather than the moon claim itself. Nineteen years of Keck and JWST measurements show that STORM 58 moves with the Orion cluster and is not a foreground or background interloper. The analysis gives it a membership probability above 99.9 percent. Its youth is therefore well supported even though its exact age and origin remain uncertain.\n\nWhy suspect moons instead of dust? The four dips have broadly symmetric shapes, similar depths at both wavelengths, and durations that fit compact transiting bodies. Dust clouds often produce wavelength-dependent or asymmetric dimming. Still, the available observation covers too little time to prove that the events repeat on stable schedules.\n\nA second JWST visit could be decisive. Reappearing dips at the predicted times would support orbiting moons, while changing depths and shapes would favor evolving dust. Until then, STORM 58 is best described as a system with three candidate exomoons, not a completed discovery of three moons.\n\n**Measured:** four on-target infrared dimmings, clean instrument checks, and motion consistent with a very young Orion cluster member.\n\n**Inferred:** three transiting moons are the favored model; orbiting dust remains a viable alternative."
+}
