@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "status": "frozen",
-  "stage": "frozen",
+  "status": "verified",
+  "stage": "verified",
   "workingTitle": "JWST catches three possible newborn moons",
   "intendedFilename": "2026-12-11_exoplanets_storm-58-candidate-exomoons.json",
   "topic": "Exoplanets / Planet Formation",
@@ -22,24 +22,15 @@
     "If the signals are moons, their large apparent radii likely reflect young hydrogen-helium envelopes; their sizes and masses are model-dependent."
   ],
   "sources": [
-    {
-      "label": "Vanderburg et al., The Astrophysical Journal Letters",
-      "url": "https://doi.org/10.3847/2041-8213/aec1da"
-    },
-    {
-      "label": "Franson et al., STORM 58 membership preprint",
-      "url": "https://arxiv.org/abs/2612.13874"
-    },
-    {
-      "label": "Center for Astrophysics release",
-      "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
-    }
+    {"label": "Vanderburg et al., The Astrophysical Journal Letters", "url": "https://doi.org/10.3847/2041-8213/aec1da"},
+    {"label": "Franson et al., STORM 58 membership preprint", "url": "https://arxiv.org/abs/2612.13874"},
+    {"label": "Center for Astrophysics release", "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"}
   ],
   "image": {
-    "status": "not_checked"
+    "status": "verified",
+    "id": "vanderburg-2026-storm58-lightcurve-figure1",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:STORM_58_JWST_transit_lightcurve.jpg"
   },
-  "recovery": {
-    "status": "clean",
-    "lastError": null
-  }
+  "recovery": {"status": "clean", "lastError": null}
 }
