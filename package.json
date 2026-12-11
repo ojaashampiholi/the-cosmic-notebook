@@ -13,7 +13,7 @@
     "visuals:update": "node scripts/generate-topic-visuals.mjs",
     "prebuild": "npm run content:update",
     "build": "astro check && astro build",
-    "postbuild": "node scripts/check-discovery.mjs --dist",
+    "postbuild": "pagefind --site dist && node scripts/check-discovery.mjs --dist",
     "preview": "astro preview"
   },
   "dependencies": {
@@ -24,5 +24,8 @@
     "marked": "^18.0.14",
     "sharp": "^0.34.5",
     "typescript": "^5.6.3"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
   }
 }

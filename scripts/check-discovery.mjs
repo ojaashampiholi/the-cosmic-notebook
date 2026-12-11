@@ -203,6 +203,11 @@ function parseUrlset(xml) {
 
 function testDist() {
   const dist = path.join(root, "dist");
+  const searchIndex = JSON.parse(readFileSync(path.join(dist, "pagefind/pagefind-entry.json"), "utf8"));
+  assert.equal(searchIndex.languages?.en?.page_count, notes.length, "search must index exactly the published notes");
+  const searchHtml = readFileSync(path.join(dist, "search/index.html"), "utf8");
+  assert.match(searchHtml, /<meta name="robots" content="noindex, follow"/);
+
   const indexXml = readFileSync(path.join(dist, "sitemap-index.xml"), "utf8");
   const aliasXml = readFileSync(path.join(dist, "sitemap.xml"), "utf8");
   assert.equal(aliasXml, indexXml);
@@ -218,6 +223,7 @@ function testDist() {
   );
   const locs = entries.map((entry) => entry.loc);
   assert.equal(new Set(locs).size, locs.length, "duplicate sitemap URLs");
+  assertOmits(locs, absoluteUrl("/search/"));
 
   for (const entry of entries) {
     assert.ok(entry.loc, "sitemap entry missing loc");

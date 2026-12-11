@@ -29,7 +29,7 @@ export default defineConfig({
     sitemap({
       customPages: [`${SITE_ORIGIN}/rss.xml`],
       serialize(item) {
-        if (/\/archives\/\d+\/?$/.test(item.url)) {
+        if (/\/archives\/\d+\/?$/.test(item.url) || /\/search\/?$/.test(item.url)) {
           return undefined;
         }
 

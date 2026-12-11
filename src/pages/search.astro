@@ -1,0 +1,228 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE_NAME, withBase } from "../lib/site.ts";
+
+const base = withBase();
+const archive = withBase("archives/");
+const search = withBase("search/");
+---
+
+<BaseLayout
+  title={`Search the notebook | ${SITE_NAME}`}
+  description="Search the titles and full text of published astronomy and physics notes."
+  noindex
+>
+  <section class="search-page" data-note-search data-site-base={base}>
+    <a class="search-back" href={archive}>Back to Archive</a>
+    <p class="eyebrow">Find a discovery</p>
+    <h1>Search the notebook</h1>
+    <p class="search-lede">Look through the titles and full text of the notes. Try an instrument, an object, or a question.</p>
+
+    <form role="search" aria-label="Search published notes" action={search} method="get" data-search-form hidden>
+      <label for="note-query">Search all notes</label>
+      <div class="search-controls">
+        <input id="note-query" name="q" type="search" maxlength="180" placeholder="e.g. SPIRou or M87*" data-search-input />
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <noscript><p>Search uses JavaScript. You can still <a href={archive}>browse the Archive</a> or <a href={withBase("topics/")}>explore by topic</a>.</p></noscript>
+    <p class="search-status" role="status" aria-atomic="true" data-search-status></p>
+    <ol class="search-results" aria-label="Search results" data-search-results></ol>
+    <button type="button" data-search-more hidden>Show more results</button>
+  </section>
+</BaseLayout>
+
+<script>
+  type HitData = {
+    url: string;
+    excerpt: string;
+    plain_excerpt?: string;
+    meta: { title?: string; topic?: string; date?: string };
+  };
+  type Hit = { data: () => Promise<HitData> };
+  type SearchEngine = {
+    options: (options: { baseUrl: string }) => Promise<void>;
+    search: (query: string) => Promise<{ results: Hit[] }>;
+  };
+
+  const root = document.querySelector<HTMLElement>("[data-note-search]");
+  if (root) setupSearch(root);
+
+  function setupSearch(root: HTMLElement) {
+    const base = root.dataset.siteBase!;
+    const form = root.querySelector<HTMLFormElement>("[data-search-form]")!;
+    const input = root.querySelector<HTMLInputElement>("[data-search-input]")!;
+    const status = root.querySelector<HTMLElement>("[data-search-status]")!;
+    const list = root.querySelector<HTMLOListElement>("[data-search-results]")!;
+    const more = root.querySelector<HTMLButtonElement>("[data-search-more]")!;
+    const formatDate = new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeZone: "UTC" });
+    const batchSize = 12;
+    let engine: Promise<SearchEngine> | undefined;
+    let active = 0;
+    let hits: Hit[] = [];
+    let shown = 0;
+
+    function loadEngine() {
+      if (!engine) {
+        const entry = base + "pagefind/pagefind.js";
+        engine = (import(/* @vite-ignore */ entry) as Promise<SearchEngine>)
+          .then(async (module) => {
+            await module.options({ baseUrl: base });
+            return module;
+          })
+          .catch((error) => {
+            engine = undefined;
+            throw error;
+          });
+      }
+      return engine;
+    }
+
+    function makeResult(data: HitData) {
+      const url = new URL(data.url, location.origin);
+      if (url.origin !== location.origin || !url.pathname.startsWith(base + "posts/")) {
+        throw new Error("Unexpected search result URL");
+      }
+
+      const item = document.createElement("li");
+      item.className = "search-hit";
+      const title = document.createElement("h2");
+      const link = document.createElement("a");
+      link.href = url.href;
+      link.textContent = data.meta.title || "Open note";
+      title.append(link);
+
+      const meta = document.createElement("p");
+      meta.className = "search-hit-meta";
+      const date = data.meta.date ? new Date(data.meta.date) : null;
+      meta.textContent = [date && Number.isFinite(+date) ? formatDate.format(date) : null, data.meta.topic]
+        .filter(Boolean).join(" · ");
+
+      const snippet = document.createElement("p");
+      snippet.className = "search-hit-snippet";
+      // Pagefind inserts <mark> around matches. Copy only its text and mark
+      // nodes, never insert the returned HTML directly into the live page.
+      const excerpt = new DOMParser().parseFromString(data.excerpt || "", "text/html").body;
+      for (const part of excerpt.childNodes) {
+        if (part instanceof Element && part.tagName === "MARK") {
+          const mark = document.createElement("mark");
+          mark.textContent = part.textContent;
+          snippet.append(mark);
+        } else {
+          snippet.append(part.textContent || "");
+        }
+      }
+      if (!snippet.textContent) snippet.textContent = data.plain_excerpt ?? "";
+
+      item.append(title);
+      if (meta.textContent) item.append(meta);
+      item.append(snippet);
+      return item;
+    }
+
+    async function showMore(ticket: number, moveFocus = false) {
+      more.disabled = true;
+      const next = hits.slice(shown, shown + batchSize);
+      const batch = await Promise.all(next.map((hit) => hit.data()));
+      if (ticket !== active) return;
+      const items = batch.map(makeResult);
+      list.append(...items);
+      shown += items.length;
+      status.textContent = hits.length
+        ? `Showing ${shown} of ${hits.length} ${hits.length === 1 ? "note" : "notes"}.`
+        : "No matching notes. Try a shorter term or a different spelling.";
+      more.hidden = shown >= hits.length;
+      more.disabled = false;
+      if (moveFocus) items[0]?.querySelector("a")?.focus();
+    }
+
+    async function runSearch(raw: string) {
+      const query = raw.trim().slice(0, 180);
+      const ticket = ++active;
+      list.replaceChildren();
+      hits = [];
+      shown = 0;
+      more.hidden = true;
+      more.disabled = false;
+      if (!query) {
+        status.textContent = "";
+        return;
+      }
+      status.textContent = "Searching published notes…";
+      try {
+        const api = await loadEngine();
+        const result = await api.search(query);
+        if (ticket !== active) return;
+        hits = result.results;
+        await showMore(ticket);
+      } catch {
+        if (ticket === active) status.textContent = "Search couldn’t load. Try again or browse the Archive.";
+      }
+    }
+
+    function restoreQuery() {
+      input.value = new URL(location.href).searchParams.get("q")?.slice(0, 180) ?? "";
+      void runSearch(input.value);
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const url = new URL(location.href);
+      const query = input.value.trim();
+      if (query) url.searchParams.set("q", query);
+      else url.searchParams.delete("q");
+      if (url.href !== location.href) history.pushState(null, "", url);
+      void runSearch(query);
+    });
+    more.addEventListener("click", () => {
+      const ticket = active;
+      void showMore(ticket, true).catch(() => {
+        if (ticket !== active) return;
+        status.textContent = "Couldn’t load more notes. Try again.";
+        more.disabled = false;
+      });
+    });
+    window.addEventListener("popstate", restoreQuery);
+    form.hidden = false;
+    restoreQuery();
+  }
+</script>
+
+<style>
+  .search-page { max-width: 54rem; margin-inline: auto; }
+  .search-page [hidden] { display: none; }
+  .search-back { display: inline-flex; align-items: center; min-height: 44px; font: 700 .9rem/1.4 Arial, sans-serif; }
+  .search-page h1 { margin-block: .45rem .85rem; }
+  .search-lede { max-width: 35rem; margin-bottom: 1.3rem; color: var(--text-muted); }
+  label { display: block; margin-bottom: .4rem; font: 700 .88rem/1.4 Arial, sans-serif; }
+  .search-controls { display: flex; gap: .5rem; }
+  input, button {
+    min-height: 44px;
+    border: 1px solid var(--border-strong);
+    border-radius: .5rem;
+    font: 700 1rem/1.4 Arial, sans-serif;
+  }
+  input { flex: 1 1 auto; min-width: 0; padding-inline: .7rem; background: var(--observatory-slate); color: var(--heading); }
+  input::placeholder { color: var(--text-muted); font-weight: 400; }
+  button { padding: .4rem .73rem; color: var(--heading); background: var(--bg-chip); cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button[disabled] { opacity: .65; cursor: wait; }
+  .search-page :is(a, input, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .search-status { margin: .9rem 0; color: var(--text-muted); font: 600 .86rem/1.45 Arial, sans-serif; }
+  .search-results { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
+  .search-results :global(.search-hit) {
+    padding: .8rem .9rem; border: 1px solid var(--border); border-radius: .65rem; background: var(--observatory-slate);
+  }
+  .search-results :global(.search-hit h2) {
+    margin: 0; color: var(--heading); text-transform: none; font: 700 1.16rem/1.3 Georgia, serif;
+    letter-spacing: 0; overflow-wrap: anywhere;
+  }
+  .search-results :global(.search-hit h2 a) { overflow-wrap: anywhere; }
+  .search-results :global(.search-hit-meta) { margin: .3rem 0; color: var(--text-muted); font: 600 .78rem/1.4 Arial, sans-serif; }
+  .search-results :global(.search-hit-snippet) { margin: .35rem 0 0; color: var(--text-muted); line-height: 1.5; }
+  .search-results :global(.search-hit-snippet mark) {
+    background: var(--observatory-gold); color: var(--observatory-slate); border-radius: .15rem; padding-inline: .08rem;
+  }
+  [data-search-more] { margin-top: 1rem; }
+</style>

@@ -171,6 +171,10 @@ const breadcrumbJsonLd = {
 
   <article
     class="note-page paper-plain"
+    data-pagefind-body
+    data-pagefind-meta="topic[data-search-topic], date[data-search-date]"
+    data-search-topic={post.data.topic}
+    data-search-date={publishedTime.slice(0, 10)}
     itemscope
     itemtype="https://schema.org/BlogPosting"
   >
@@ -188,7 +192,7 @@ const breadcrumbJsonLd = {
 
       <h1 itemprop="headline">{post.data.title}</h1>
 
-      <p class="note-details">
+      <p class="note-details" data-pagefind-ignore>
         <a href={`${SITE_CANONICAL_ORIGIN}/about/`} rel="author">
           <span itemprop="author">{SITE_AUTHOR}</span>
         </a>
