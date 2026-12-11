@@ -38,7 +38,7 @@ const choices = [...byTopic.entries()]
 const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
 ---
 
-<section class="trail-feature" data-reading-start aria-labelledby="featured-trail-title">
+<section id="start-here" class="trail-feature" data-reading-start aria-labelledby="featured-trail-title" tabindex="-1">
   <div class="feature-copy">
     <p class="eyebrow">Start here · 3 notes</p>
     <h2 id="featured-trail-title" data-reading-question>{trailTitle}</h2>
@@ -135,6 +135,7 @@ const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
     align-items: center;
     gap: clamp(1.25rem, 4vw, 3.5rem);
     max-width: 66rem;
+    scroll-margin-top: 1rem;
     margin: 2rem 0 2.75rem;
     padding: clamp(1.15rem, 3vw, 2.25rem);
     border: 1px solid var(--border-strong);
@@ -144,6 +145,7 @@ const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
       linear-gradient(133deg, #141d34, #0d1426 70%);
     box-shadow: var(--shadow);
   }
+  .trail-feature:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .eyebrow { margin: 0 0 .6rem; }
   h2 {
     margin: 0;
@@ -181,7 +183,9 @@ const optionsJson = JSON.stringify(choices).replace(/</g, "\\u003c");
   .trail-methods a:hover { color: var(--accent-strong); }
   .trail-methods span { color: var(--accent); font: 700 .75rem/1 Arial, sans-serif; }
   @media (max-width: 660px) {
-    .trail-feature { grid-template-columns: minmax(0, 1fr); gap: .75rem; margin: 1.35rem 0 1.85rem; }
+    .trail-feature { grid-template-columns: minmax(0, 1fr); gap: .55rem; margin: 1.15rem 0 1.65rem; }
+    .feature-description { margin: .55rem 0 .65rem; }
+    .trail-actions { gap: 0 .75rem; }
     .trail-methods li { font-size: .8rem; }
   }
 </style>

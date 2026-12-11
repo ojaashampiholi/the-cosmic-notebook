@@ -1,5 +1,5 @@
 ---
-import { SITE_LINKS, SITE_NAME, withBase } from "../lib/site.ts";
+import { SITE_NAME, withBase } from "../lib/site.ts";
 
 const currentPath = Astro.url.pathname.replace(/\/?$/, "/");
 
@@ -37,7 +37,7 @@ function isCurrent(href: string, prefix = false) {
       class:list={{ "is-active": isCurrent(homeHref) }}
       aria-current={isCurrent(homeHref) ? "page" : undefined}
     >
-      Latest notes
+      Latest
     </a>
     <a
       href={archiveHref}
@@ -59,15 +59,6 @@ function isCurrent(href: string, prefix = false) {
       aria-current={isCurrent(aboutHref) ? "page" : undefined}
     >
       About
-    </a>
-    <a href={SITE_LINKS.linkedin} target="_blank" rel="noreferrer">
-      LinkedIn
-    </a>
-    <a href={SITE_LINKS.medium} target="_blank" rel="noreferrer">
-      Medium
-    </a>
-    <a href={SITE_LINKS.substack} target="_blank" rel="noreferrer">
-      Substack
     </a>
   </nav>
 </header>
@@ -120,6 +111,11 @@ function isCurrent(href: string, prefix = false) {
   }
 
   .site-nav a {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
     padding: 8px 12px;
     color: var(--accent);
     background: transparent;
@@ -231,12 +227,23 @@ function isCurrent(href: string, prefix = false) {
     }
   }
 
-  @media (max-width: 600px) {
+  @media (max-width: 640px) {
     .site-header {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: 14px;
-      margin-bottom: 42px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+      margin-bottom: 30px;
+      padding: 10px 12px 4px;
+    }
+
+    .site-nav {
+      gap: 4px;
+      width: 100%;
+    }
+
+    .site-nav a {
+      padding: 4px 8px;
+      white-space: nowrap;
     }
 
     .header-orb-one {
