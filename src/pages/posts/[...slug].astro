@@ -160,13 +160,19 @@ const breadcrumbJsonLd = {
   jsonLd={[articleJsonLd, breadcrumbJsonLd]}
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href={`${SITE_CANONICAL_ORIGIN}/`}>{SITE_NAME}</a>
-    <span aria-hidden="true">→</span>
-    <a href={`${SITE_CANONICAL_ORIGIN}/topics/`}>Topics</a>
-    <span aria-hidden="true">→</span>
-    <a href={topicHref(primaryTopic)}>{primaryTopic}</a>
-    <span aria-hidden="true">→</span>
-    <span aria-current="page">{post.data.title}</span>
+    <span class="breadcrumb-trail">
+      <a href={`${SITE_CANONICAL_ORIGIN}/`}>{SITE_NAME}</a>
+      <span aria-hidden="true">→</span>
+      <a href={`${SITE_CANONICAL_ORIGIN}/topics/`}>Topics</a>
+      <span aria-hidden="true">→</span>
+      <a href={topicHref(primaryTopic)}>{primaryTopic}</a>
+      <span aria-hidden="true">→</span>
+      <span aria-current="page">{post.data.title}</span>
+    </span>
+    <a class="breadcrumb-back" href={topicHref(primaryTopic)}>
+      <span aria-hidden="true">←</span>
+      <span>Back to {primaryTopic}</span>
+    </a>
   </nav>
 
   <article
@@ -290,6 +296,32 @@ const breadcrumbJsonLd = {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+  }
+
+  .breadcrumb-trail { display: contents; }
+  .breadcrumb-back { display: none; }
+
+  .breadcrumbs a:focus-visible {
+    outline: 2px solid var(--observatory-gold);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 640px) {
+    .breadcrumbs { margin-bottom: 8px; }
+    .breadcrumb-trail { display: none; }
+    .breadcrumbs .breadcrumb-back {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      min-height: 44px;
+      max-width: 100%;
+      padding: .25rem .2rem;
+      color: var(--accent-strong);
+      text-decoration: underline;
+      text-underline-offset: .16rem;
+      overflow-wrap: anywhere;
+    }
+    .breadcrumb-back > span:first-child { flex-shrink: 0; }
   }
 
   .note-page {

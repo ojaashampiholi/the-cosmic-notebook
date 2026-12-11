@@ -58,7 +58,20 @@ const topicCounts = new Map(
       </div>
     </div>
 
-    <div class="topic-filters" role="group" aria-label="Filter archive by topic">
+    <div class="archive-filter-disclosure" data-archive-disclosure hidden>
+      <button
+        class="archive-filter-toggle"
+        type="button"
+        aria-controls="archive-topic-options"
+        aria-expanded="false"
+        data-archive-filter-toggle
+      >
+        Filter by topic <span aria-hidden="true"></span>
+      </button>
+      <p class="archive-active-topics" data-archive-active-topics hidden></p>
+    </div>
+
+    <div class="topic-filters" id="archive-topic-options" role="group" aria-label="Filter archive by topic">
       <button
         class="topic-filter is-active"
         type="button"
@@ -149,6 +162,9 @@ const topicCounts = new Map(
     );
     const emptyState = browser.querySelector<HTMLElement>("[data-empty-state]");
     const selectedTopics = new Set<string>();
+    const archiveDisclosure = browser.querySelector<HTMLElement>("[data-archive-disclosure]");
+    const archiveFilterToggle = browser.querySelector<HTMLButtonElement>("[data-archive-filter-toggle]");
+    const activeTopicSummary = browser.querySelector<HTMLElement>("[data-archive-active-topics]");
     const pageSize = 30;
     const initialParameters = new URLSearchParams(window.location.search);
     let currentPage = Number(initialParameters.get("page") ?? "1");
@@ -167,6 +183,18 @@ const topicCounts = new Map(
         selectedTopics.add(topic);
       }
     });
+
+    if (archiveDisclosure && archiveFilterToggle) {
+      browser.dataset.archiveFilterEnhanced = "";
+      browser.dataset.archiveFilterCollapsed = "";
+      archiveDisclosure.hidden = false;
+
+      archiveFilterToggle.addEventListener("click", () => {
+        const expanded = archiveFilterToggle.getAttribute("aria-expanded") !== "true";
+        archiveFilterToggle.setAttribute("aria-expanded", String(expanded));
+        browser.toggleAttribute("data-archive-filter-collapsed", !expanded);
+      });
+    }
 
     function cardMatchesSelectedTopics(card: HTMLElement) {
       if (selectedTopics.size === 0) {
@@ -320,6 +348,13 @@ const topicCounts = new Map(
 
       const showingAllPosts = selectedTopics.size === 0;
 
+      if (activeTopicSummary) {
+        activeTopicSummary.hidden = showingAllPosts;
+        activeTopicSummary.textContent = showingAllPosts
+          ? ""
+          : `Active topics: ${[...selectedTopics].join(" · ")}`;
+      }
+
       if (allPostsButton) {
         allPostsButton.classList.toggle("is-active", showingAllPosts);
         allPostsButton.setAttribute("aria-pressed", String(showingAllPosts));
@@ -427,4 +462,55 @@ const topicCounts = new Map(
   }
 
   .archive-month[hidden] { display: none; }
+
+  .archive-filter-disclosure { display: none; }
+
+  @media (max-width: 600px) {
+    [data-archive-filter-enhanced] .filter-heading,
+    [data-archive-filter-collapsed] #archive-topic-options { display: none; }
+
+    .archive-filter-disclosure:not([hidden]) { display: block; }
+
+    .archive-filter-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: .7rem;
+      min-height: 44px;
+      padding: .55rem .85rem;
+      border: 1px solid var(--border-strong);
+      border-radius: .6rem;
+      background: var(--bg-chip);
+      color: var(--heading);
+      cursor: pointer;
+      font: 700 .84rem/1.3 Arial, sans-serif;
+    }
+
+    .archive-filter-toggle:focus-visible {
+      outline: 2px solid var(--observatory-gold);
+      outline-offset: 3px;
+    }
+
+    .archive-filter-toggle span {
+      width: .5rem;
+      height: .5rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+      margin-bottom: .22rem;
+    }
+
+    .archive-filter-toggle[aria-expanded="true"] span {
+      transform: rotate(225deg);
+      margin-bottom: -.22rem;
+    }
+
+    .archive-active-topics {
+      margin: .6rem 0 .2rem;
+      color: var(--text-muted);
+      font: 600 .78rem/1.5 Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    [data-archive-filter-enhanced] #archive-topic-options { margin-top: .6rem; }
+  }
 </style>
