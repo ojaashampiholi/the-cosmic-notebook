@@ -13,6 +13,12 @@ const allPosts = (await getCollection("posts")).sort(
 const archivePosts = allPosts.slice(10);
 const pageSize = 30;
 const spans = scatterSpans(archivePosts.length, false);
+const monthKey = (date: Date) => date.toISOString().slice(0, 7);
+const monthFormat = new Intl.DateTimeFormat("en-GB", {
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
 
 const topics = [
   ...new Set(
@@ -82,15 +88,27 @@ const topicCounts = new Map(
 
     <ul class="notebook-scatter">
       {
-        archivePosts.map((post, index) => (
-          <NotebookCard
-            post={post}
-            rank={index + 1}
-            context="archive"
-            span={spans[index]}
-            hidden={index >= pageSize}
-          />
-        ))
+        archivePosts.map((post, index) => {
+          const month = monthKey(post.data.date);
+          const previous = archivePosts[index - 1];
+          const startsMonth = !previous || month !== monthKey(previous.data.date);
+          return (
+            <Fragment>
+              {startsMonth && (
+                <li class="archive-month" data-archive-month={month} hidden={index >= pageSize}>
+                  {monthFormat.format(post.data.date)}
+                </li>
+              )}
+              <NotebookCard
+                post={post}
+                rank={index + 1}
+                context="archive"
+                span={spans[index]}
+                hidden={index >= pageSize}
+              />
+            </Fragment>
+          );
+        })
       }
     </ul>
 
@@ -110,6 +128,15 @@ const topicCounts = new Map(
   if (browser) {
     const postCards = Array.from(
       browser.querySelectorAll<HTMLElement>("[data-post-card]")
+    );
+    const monthLabels = new Map(
+      Array.from(browser.querySelectorAll<HTMLElement>("[data-archive-month]"), (label) => [
+        label.dataset.archiveMonth,
+        label,
+      ])
+    );
+    const cardMonths = new Map(
+      postCards.map((card) => [card, card.querySelector("time")?.dateTime.slice(0, 7)])
     );
     const topicButtons = Array.from(
       browser.querySelectorAll<HTMLButtonElement>("[data-topic-filter]")
@@ -223,7 +250,7 @@ const topicCounts = new Map(
           applyFilters();
           window.scrollTo({
             top: browser.offsetTop,
-            behavior: "smooth",
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
           });
         });
 
@@ -266,9 +293,21 @@ const topicCounts = new Map(
         setCardVisibility(card, false);
       });
 
+      for (const label of monthLabels.values()) label.hidden = true;
+
+      let previousMonth: string | undefined;
       matchingCards
         .slice((currentPage - 1) * pageSize, currentPage * pageSize)
         .forEach((card) => {
+          const month = cardMonths.get(card);
+          if (month && month !== previousMonth) {
+            const label = monthLabels.get(month);
+            if (label) {
+              card.before(label);
+              label.hidden = false;
+            }
+          }
+          previousMonth = month;
           setCardVisibility(card, true);
         });
 
@@ -366,3 +405,26 @@ const topicCounts = new Map(
     applyFilters();
   }
 </script>
+
+<style>
+  .archive-month {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: .75rem;
+    margin-top: .45rem;
+    color: var(--observatory-gold);
+    font: 700 .76rem/1.35 Arial, sans-serif;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .archive-month::after {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    content: "";
+  }
+
+  .archive-month[hidden] { display: none; }
+</style>

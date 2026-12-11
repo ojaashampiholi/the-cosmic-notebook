@@ -1,5 +1,8 @@
 :root {
   color-scheme: dark;
+  --observatory-ink: #eae6da;
+  --observatory-slate: #161c26;
+  --observatory-gold: #e4b779;
   --sky-deep: #070b15;
   --sky-mid: #0b1120;
   --sky-horizon: #090d18;
@@ -253,12 +256,21 @@ main > * {
   z-index: 1;
 }
 
-body.is-reading .page-sky {
-  opacity: 0.34;
+body.is-reading {
+  --reading-ink: var(--observatory-ink);
+  --reading-heading: #f2ede1;
+  --reading-bg: var(--observatory-slate);
+  --text-muted: #aab7ca;
+  --accent-strong: #a9bbff;
+  background: #0b101a;
 }
 
+body.is-reading .page-sky,
+body.is-reading .header-sky,
+body.is-reading .footer-sky,
+body.is-reading::before,
 body.is-reading main::before {
-  background: var(--reading-veil);
+  display: none;
 }
 
 a {
@@ -551,4 +563,14 @@ p {
   to {
     opacity: 0.2;
   }
+}
+
+/* Dense discovery pages share one straight, scannable list. */
+.notebook-list {
+  display: grid;
+  gap: .45rem;
+  max-width: 66rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
