@@ -8,6 +8,10 @@ const posts = defineCollection({
     topic: z.string(),
     date: z.coerce.date(),
     freshness: z.string(),
+    updates: z.array(z.object({
+      date: z.string().date(),
+      summary: z.string().trim().min(1),
+    })).optional(),
     excerpt: z.string(),
     whyItMatters: z.string(),
     exploreFurther: z.object({
@@ -56,6 +60,17 @@ const posts = defineCollection({
      * Short JSON notes without this field remain valid.
      */
     body: z.string().optional(),
+  }).superRefine((post, ctx) => {
+    const published = post.date.toISOString().slice(0, 10);
+    post.updates?.forEach((update, index) => {
+      if (update.date < published) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ["updates", index, "date"],
+          message: "An update cannot be dated before the original publication.",
+        });
+      }
+    });
   }),
 });
 

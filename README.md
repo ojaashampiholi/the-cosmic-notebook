@@ -83,6 +83,21 @@ One of `src` or `url` is required. Images in this repository are downloaded into
 
 New notes are added as dated JSON files. The build regenerates `public/llms.txt` and topic preview images, then checks the image ledger, before compiling the site.
 
+### Dated editorial updates
+
+For a substantive correction or a change in the evidence (for example, a preprint becomes a published paper), keep the original `date` and add an entry to the note’s optional `updates` array. Dates use `YYYY-MM-DD`. In `summary`, say what changed and why; add supporting references to the note’s `sources` as needed. Leave ordinary typo fixes out of the log.
+
+```json
+"updates": [
+  {
+    "date": "2026-12-11",
+    "summary": "Replaced the preprint reference with the journal version. The conclusion is unchanged."
+  }
+]
+```
+
+This is an illustrative entry, not an update to an existing note. Entries appear newest first on the article page. They update that article’s modified date without moving it up Latest or republishing it to RSS.
+
 ## Stack
 
 - **Astro** static site, with typed content collections

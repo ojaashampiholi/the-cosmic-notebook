@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import RelatedNotes from "../../components/RelatedNotes.astro";
+import NoteUpdates from "../../components/NoteUpdates.astro";
 import TrailEvidence from "../../components/TrailEvidence.astro";
 import TrailNavigation from "../../components/TrailNavigation.astro";
 import { findTrailStop } from "../../lib/reading-trail.ts";
@@ -64,6 +65,8 @@ const formattedDate = post.data.date.toLocaleDateString("en-GB", {
 });
 
 const publishedTime = post.data.date.toISOString();
+const updates = (post.data.updates ?? []).slice().sort((a: { date: string }, b: { date: string }) => b.date.localeCompare(a.date));
+const modifiedTime = updates[0]?.date ?? publishedTime;
 const pageTitle = `${post.data.title} | ${SITE_NAME}`;
 const socialImage = noteImageFull ?? topicVisual(post.data.topic);
 const canonicalUrl = `${SITE_CANONICAL_ORIGIN}/posts/${post.id}/`;
@@ -83,7 +86,7 @@ const articleJsonLd = {
   name: post.data.title,
   description: post.data.excerpt,
   datePublished: publishedTime,
-  dateModified: publishedTime,
+  dateModified: modifiedTime,
   url: canonicalUrl,
   mainEntityOfPage: {
     "@type": "WebPage",
@@ -211,6 +214,8 @@ const breadcrumbJsonLd = {
     </header>
 
     <p class="note-lede">{post.data.excerpt}</p>
+
+    {updates.length > 0 && <NoteUpdates updates={updates} />}
 
     {trailMatch?.stop.evidence && <TrailEvidence evidence={trailMatch.stop.evidence} />}
 

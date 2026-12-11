@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import NewSinceLastVisit from "../components/NewSinceLastVisit.astro";
 import NotebookCard from "../components/NotebookCard.astro";
 import ReadingTrailFeature from "../components/ReadingTrailFeature.astro";
 import { scatterSpans } from "../lib/paper.ts";
@@ -55,6 +56,7 @@ const topicCounts = new Map(
         <span class="entry-detail">Three discoveries from one part of the universe.</span>
       </a>
     </nav>
+    <NewSinceLastVisit />
   </header>
 
   <ReadingTrailFeature posts={posts} />
