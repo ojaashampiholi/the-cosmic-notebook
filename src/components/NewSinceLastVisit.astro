@@ -1,0 +1,81 @@
+<details class="new-notes" data-new-notes hidden>
+  <summary><span data-new-count></span></summary>
+  <div class="new-notes-body">
+    <p>Published since your previous visit to Latest in this browser.</p>
+    <ul data-new-list></ul>
+  </div>
+</details>
+
+<script>
+  import { trackVisit } from "../lib/visit-notes.mjs";
+
+  function showNewNotes() {
+    const panel = document.querySelector<HTMLDetailsElement>("[data-new-notes]");
+    const count = panel?.querySelector("[data-new-count]");
+    const list = panel?.querySelector("[data-new-list]");
+    if (!panel || !count || !list) return;
+
+    const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>("[data-post-list] [data-post-card] a.notebook-card"));
+    const titles = new Map(cards.flatMap((card) => {
+      const href = card.getAttribute("href");
+      const title = card.querySelector("h2")?.textContent?.trim();
+      return href && title ? [[href, title] as const] : [];
+    }));
+    if (!titles.size) return;
+
+    const key = "cosmic-notebook:latest-visit:v1";
+    let previous: unknown;
+    let ids: string[];
+    try {
+      const raw = window.localStorage.getItem(key);
+      if (raw) {
+        try { previous = JSON.parse(raw); } catch { /* Start fresh on an invalid snapshot. */ }
+      }
+      const { state, newIds } = trackVisit(previous, [...titles.keys()], Date.now());
+      window.localStorage.setItem(key, JSON.stringify(state));
+      ids = newIds;
+    } catch {
+      // No stored state means no reliable way to show a new-note count.
+      return;
+    }
+
+    if (!ids.length) return;
+    for (const href of ids) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = titles.get(href) ?? "";
+      item.append(link);
+      list.append(item);
+    }
+    count.textContent = `${ids.length} new ${ids.length === 1 ? "note" : "notes"} since your last visit`;
+    panel.hidden = false;
+  }
+  showNewNotes();
+</script>
+
+<style>
+  .new-notes[hidden] { display: none; }
+  .new-notes { margin-top: .55rem; }
+  summary {
+    width: fit-content;
+    max-width: 100%;
+    min-height: 44px;
+    padding: .67rem .2rem .67rem .1rem;
+    color: var(--accent-strong);
+    cursor: pointer;
+    font: 700 .86rem/1.4 Arial, sans-serif;
+  }
+  summary:hover { text-decoration: underline; }
+  summary:focus-visible, .new-notes a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .new-notes-body {
+    max-width: 42rem;
+    padding: .6rem .85rem;
+    border: 1px solid var(--border);
+    border-radius: .7rem;
+    background: var(--bg-muted);
+  }
+  .new-notes p { margin: 0 0 .25rem; color: var(--text-muted); font-size: .9rem; }
+  .new-notes ul { margin: 0; padding-left: 1.15rem; }
+  .new-notes a { display: block; padding: .58rem 0; line-height: 1.4; }
+</style>
