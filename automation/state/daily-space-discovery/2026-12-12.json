@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "status": "frozen",
+  "stage": "frozen",
+  "outcome": null,
+  "workingTitle": "A solar loop brightens after its footpoints begin to swirl",
+  "intendedFilename": "2026-12-12_sun-space-weather_braided-coronal-loop.json",
+  "topic": "Sun & Space Weather",
+  "publicationDate": "2026-12-10",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Accepted for publication in Astronomy & Astrophysics on 2026-12-07; arXiv preprint posted 2026-12-10",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.17036",
+    "https://arxiv.org/html/2612.17036v1"
+  ],
+  "coreFacts": [
+    "Coordinated Solar Orbiter, IRIS, and SDO observations followed one loop system and three recurrent brightenings.",
+    "Horizontal flow speed, vertical vorticity, and a vertical Poynting-flux proxy increased about 2 to 4 minutes before the brightenings.",
+    "The loop showed a cool 0.05 to 0.08 MK envelope around narrower 0.8 to 2 MK strands, plus a resolved apparent strand-unwinding episode.",
+    "A modelled Alfvén travel time of about 3.8 minutes matches the observed delay, supporting but not proving upward transport of twist.",
+    "The inferred twist free energy for the clearest event was about 30 to 45 percent of the estimated coronal thermal energy; unresolved magnetic evolution and sequential brightening remain caveats."
+  ],
+  "sources": [
+    {
+      "label": "Vasantharaju et al., accepted Astronomy & Astrophysics paper",
+      "url": "https://arxiv.org/abs/2612.17036"
+    }
+  ],
+  "image": {
+    "status": "pending",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2612.17036v1"
+  },
+  "validation": {
+    "json": "pending",
+    "imagesCheck": "pending",
+    "build": "pending",
+    "humanizerGate": "pending",
+    "readBack": "pending",
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
