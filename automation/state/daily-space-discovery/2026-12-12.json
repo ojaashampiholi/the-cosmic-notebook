@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "status": "frozen",
-  "stage": "frozen",
+  "status": "draft_validated",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A solar loop brightens after its footpoints begin to swirl",
   "intendedFilename": "2026-12-12_sun-space-weather_braided-coronal-loop.json",
@@ -27,15 +27,17 @@
     }
   ],
   "image": {
-    "status": "pending",
+    "status": "included",
+    "id": "arxiv-2612-17036-figure-3",
     "license": "CC BY 4.0",
-    "sourceUrl": "https://arxiv.org/html/2612.17036v1"
+    "sourceUrl": "https://arxiv.org/html/2612.17036v1#S3.F3"
   },
   "validation": {
-    "json": "pending",
-    "imagesCheck": "pending",
-    "build": "pending",
-    "humanizerGate": "pending",
+    "bodyWords": 590,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": "pending",
     "deployment": "pending",
     "liveHttp": null
