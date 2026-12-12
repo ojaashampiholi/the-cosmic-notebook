@@ -1,0 +1,87 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import GuideDiagram from "../../components/GuideDiagram.astro";
+import { guideHref, guideIndexHref, guides, type Guide } from "../../lib/guides.ts";
+import { SITE_AUTHOR, SITE_NAME, PERSON_ID, ORG_ID, SITE_CANONICAL_ORIGIN, postHref, withBase } from "../../lib/site.ts";
+import { topicVisual } from "../../lib/topic-visuals.ts";
+import { topicHref } from "../../lib/topics.ts";
+
+export async function getStaticPaths() {
+  const articles = new Map((await getCollection("posts")).map(post => [post.id, post.data.title]));
+  return guides.map(guide => ({
+    params: { slug: guide.slug },
+    props: {
+      guide,
+      related: guide.notes.map(slug => {
+        const title = articles.get(slug);
+        if (!title) throw new Error(`Guide ${guide.slug}: missing source note ${slug}`);
+        return { slug, title };
+      }),
+    },
+  }));
+}
+
+const { guide, related } = Astro.props as { guide: Guide; related: { slug: string; title: string }[] };
+const canonical = new URL(guideHref(guide.slug), SITE_CANONICAL_ORIGIN).href;
+const authorUrl = `${SITE_CANONICAL_ORIGIN}/about/`;
+const image = topicVisual(guide.topics[0]!);
+const jsonLd = {
+  "@type": "Article",
+  "@id": canonical,
+  mainEntityOfPage: canonical,
+  url: canonical,
+  inLanguage: "en",
+  headline: guide.title,
+  description: guide.description,
+  image: new URL(image, SITE_CANONICAL_ORIGIN).href,
+  author: { "@id": PERSON_ID, "@type": "Person", name: SITE_AUTHOR, url: authorUrl },
+  publisher: { "@id": ORG_ID },
+  articleSection: guide.topics,
+  citation: guide.sources.map(source => source.url),
+};
+---
+<BaseLayout title={`${guide.title} | ${SITE_NAME}`} description={guide.description} type="article" section={guide.topics[0]} image={image} jsonLd={jsonLd}>
+  <article class="guide">
+    <nav aria-label="Breadcrumb"><a href={guideIndexHref}>← All astronomy guides</a></nav>
+    <header>
+      <p class="eyebrow">Astronomy guide</p>
+      <h1>{guide.title}</h1>
+      <p class="byline">By <a rel="author" href={withBase("about/")}>{SITE_AUTHOR}</a> · <a href="#sources">Sources</a></p>
+      <p class="guide-lede">{guide.summary}</p>
+    </header>
+    <GuideDiagram slug={guide.slug} diagram={guide.diagram} />
+    {guide.sections.map(({heading, paragraphs}) => (
+      <section><h2>{heading}</h2>{paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>
+    ))}
+    <section class="guide-evidence" aria-labelledby="evidence-heading">
+      <h2 id="evidence-heading">Read the evidence</h2>
+      <dl>{["Measured", "Inferred", "Still open"].map((label, i) => <><dt>{label}</dt><dd>{guide.evidence[i]}</dd></>)}</dl>
+    </section>
+    <section aria-labelledby="related-notes">
+      <h2 id="related-notes">Read the related notes</h2>
+      <ul>{related.map(note => <li><a href={postHref(note.slug)}>{note.title}</a></li>)}</ul>
+      <p>Browse more on {guide.topics.map((topic, i) => <>{i > 0 && " · "}<a href={topicHref(topic)}>{topic}</a></>)}.</p>
+    </section>
+    <section aria-labelledby="sources">
+      <h2 id="sources">Sources</h2>
+      <ul>{guide.sources.map(source => <li><a href={source.url}>{source.title}</a></li>)}</ul>
+    </section>
+    <p><a href={guideIndexHref}>Explore all astronomy guides</a></p>
+  </article>
+</BaseLayout>
+<style>
+  .guide { max-width: 50rem; margin-inline: auto; padding: clamp(1rem,4vw,2.5rem); background: var(--observatory-slate); border: 1px solid var(--border); border-radius: .85rem; overflow-wrap: anywhere; }
+  nav, .byline { font: 650 .86rem/1.65 Arial,sans-serif; }
+  header { margin-top: 1.3rem; }
+  h1 { margin: .4rem 0 .6rem; text-wrap: balance; }
+  .guide-lede { font-size: 1.12rem; line-height: 1.55; }
+  h2 { font: 650 clamp(1.3rem,3vw,1.65rem)/1.25 Georgia,serif; text-transform: none; letter-spacing: normal; }
+  section { margin-block: 1.55rem; }
+  section p, li { line-height: 1.6; }
+  .guide-evidence { padding: .85rem 1rem; border-inline-start: 3px solid var(--observatory-gold); background: var(--bg-muted); }
+  .guide-evidence h2, dl { margin: 0 0 .35rem; }
+  dt { color: var(--observatory-gold); font-weight: 700; margin-top: .5rem; }
+  dd { margin-inline-start: 0; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+</style>

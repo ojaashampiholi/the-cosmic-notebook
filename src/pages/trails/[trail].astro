@@ -1,5 +1,7 @@
 ---
 import { getCollection } from "astro:content";
+import GuideLinks from "../../components/GuideLinks.astro";
+import { guides } from "../../lib/guides.ts";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { readingTrails, trailIndexHref, type ReadingTrail } from "../../lib/reading-trail.ts";
 import { SITE_NAME, postHref } from "../../lib/site.ts";
@@ -42,6 +44,7 @@ const { trail, number } = Astro.props as { trail: ReadingTrail; number: number }
         </li>
       ))}
     </ol>
+    <GuideLinks guides={guides.filter(guide => trail.stops.some(stop => guide.notes.includes(stop.slug)))} />
   </div>
 </BaseLayout>
 

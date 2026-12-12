@@ -1,0 +1,64 @@
+---
+import type { Guide } from "../lib/guides.ts";
+interface Props { slug: string; diagram: Guide["diagram"] }
+const { slug, diagram } = Astro.props;
+---
+<figure>
+  <svg viewBox="0 0 480 154" role="img" aria-label={diagram.alt} focusable="false">
+    {slug === "how-gaia-finds-black-holes" && <>
+      <ellipse cx="140" cy="75" rx="96" ry="46" transform="rotate(-17 140 75)" class="dashed" />
+      <path d="M124 79h12m-6-6v12M217 48h53m-8-8 8 8-8 8" class="sky" />
+      <circle cx="56" cy="91" r="5" class="gold-fill" /><circle cx="98" cy="113" r="5" class="gold-fill" />
+      <circle cx="178" cy="100" r="5" class="gold-fill" /><circle cx="222" cy="73" r="5" class="gold-fill" />
+      <circle cx="208" cy="40" r="5" class="gold-fill" /><circle cx="143" cy="32" r="5" class="gold-fill" />
+      <path d="M295 113V33m0 80h145" class="sky" /><path d="M297 77Q330 19 355 77T429 77" class="gold" />
+    </>}
+    {slug === "exoplanet-transmission-spectroscopy" && <>
+      <circle cx="88" cy="76" r="54" class="gold-fill faint" /><circle cx="88" cy="76" r="54" class="gold" />
+      <path d="M132 50h114m-11-7 11 7-11 7m-103 45h114m-11-7 11 7-11 7" class="gold" />
+      <circle cx="173" cy="76" r="30" class="sky" /><circle cx="173" cy="76" r="22" class="dark-fill" />
+      <path d="M281 24v106h163" class="sky" />
+      <path d="M293 105h26q14 0 22-33t19-23q10 4 17 33t19 23h36" class="gold" />
+    </>}
+    {slug === "gravitational-lensing" && <>
+      <circle cx="54" cy="77" r="9" class="gold-fill" />
+      <circle cx="228" cy="77" r="40" class="dashed" /><circle cx="228" cy="77" r="21" class="sky" />
+      <circle cx="220" cy="70" r="4" class="sky-fill" /><circle cx="237" cy="84" r="4" class="sky-fill" />
+      <path d="M62 75C140 50 169 23 228 27S365 56 419 76M62 79C140 104 169 131 228 127S365 98 419 78" class="gold" />
+      <path d="M367 51l-68-31M367 103l-68 31M418 77h17" class="dashed" /><circle cx="426" cy="77" r="7" class="sky" />
+    </>}
+    {slug === "enceladus-ocean-evidence" && <>
+      <circle cx="214" cy="69" r="59" class="ice-fill" />
+      <circle cx="214" cy="69" r="48" class="sky-fill" />
+      <circle cx="214" cy="69" r="32" class="dark-fill" />
+      <path d="M207 130q-16 7-25 15m33-16v18m7-17q16 7 25 15M134 63q6-28 25-44m-9 0 9 0 0 10m127 46q-1 29-20 47m9 0-9 0v-9" class="gold" />
+      <circle cx="172" cy="148" r="3" class="gold-fill" /><circle cx="253" cy="145" r="3" class="gold-fill" />
+    </>}
+    {slug === "sub-neptune-interiors" && <>
+      <circle cx="142" cy="76" r="59" class="sky-fill" /><circle cx="142" cy="76" r="36" class="dark-fill" />
+      <circle cx="338" cy="76" r="59" class="ice-fill" /><circle cx="338" cy="76" r="51" class="dark-fill" />
+      <circle cx="142" cy="76" r="59" class="sky" /><circle cx="338" cy="76" r="59" class="sky" />
+      <path d="M225 69h30m-30 14h30" class="gold" />
+      <path d="M76 76h132m64 0h132" class="dashed" />
+    </>}
+  </svg>
+  <figcaption>
+    <ul>{diagram.labels.map(label => <li>{label}</li>)}</ul>
+    <p>{diagram.caption}</p>
+  </figcaption>
+</figure>
+<style>
+  figure { margin: 1.4rem 0 1.8rem; padding: .7rem .85rem; border: 1px solid var(--border-strong); background: #111a2b; border-radius: .7rem; }
+  svg { width: 100%; height: auto; max-height: 14rem; display: block; }
+  .sky, .gold, .dashed { fill: none; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+  .sky, .dashed { stroke: #a9c3ef; }
+  .gold { stroke: #f0cf91; }
+  .dashed { stroke-dasharray: 5 5; opacity: .72; }
+  .gold-fill { fill: #f0cf91; }
+  .ice-fill { fill: #e0edff; }
+  .sky-fill { fill: #6fa8df; }
+  .dark-fill { fill: #283447; }
+  .faint { opacity: .42; }
+  figcaption ul { display: flex; flex-wrap: wrap; gap: .2rem .9rem; justify-content: center; list-style: none; padding: 0; margin: .42rem 0; color: #e5edff; font: 700 .8rem/1.35 Arial,sans-serif; }
+  figcaption p { margin: .45rem 0 0; color: var(--text-muted); font-size: .9rem; }
+</style>

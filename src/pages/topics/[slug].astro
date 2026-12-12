@@ -1,6 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import NotebookListRow from "../../components/NotebookListRow.astro";
+import GuideLinks from "../../components/GuideLinks.astro";
+import { guides } from "../../lib/guides.ts";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { readingQuestions } from "../../lib/reading-questions.ts";
 import { topicStarter } from "../../lib/topic-starts.ts";
@@ -131,6 +133,8 @@ const breadcrumbJsonLd = {
       in this topic.
     </p>
   </header>
+
+  <GuideLinks guides={guides.filter(guide => guide.topics.includes(topic))} />
 
   {starter && (
     <section class="topic-starter" aria-labelledby="topic-starter-heading">

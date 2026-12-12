@@ -10,6 +10,7 @@ import {
   lastmodForUrl,
   loadIndexNowKey,
   loadNotes,
+  loadGuideSlugs,
   topicSlug,
   urlsForChanges,
 } from "./discovery.mjs";
@@ -266,6 +267,40 @@ function testDist() {
   assertIncludes(locs, absoluteUrl("/archives/"));
   assertIncludes(locs, absoluteUrl("/topics/"));
   assertIncludes(locs, absoluteUrl("/rss.xml"));
+
+  const titles = new Set();
+  const descriptions = new Set();
+  const index = readFileSync(path.join(dist, "guides/index.html"), "utf8");
+  assertIncludes(locs, absoluteUrl("/guides/"));
+  const slugs = loadGuideSlugs(root);
+  assert.ok(slugs.length > 0, "expected evergreen guides");
+  for (const slug of slugs) {
+    const canonical = absoluteUrl(`/guides/${slug}/`);
+    assertIncludes(locs, canonical);
+    assert.ok(index.includes(`/guides/${slug}/`), slug);
+    const html = readFileSync(path.join(dist, "guides", slug, "index.html"), "utf8");
+    assert.ok(html.includes(`rel="canonical" href="${canonical}"`), slug);
+    assert.match(html, /<meta name="robots" content="index, follow/);
+    assert.match(html, /<a rel="author" href="[^"]*\/about\/"[^>]*>Ojaas Hampiholi<\/a>/);
+    const graph = JSON.parse(html.match(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)[1])["@graph"];
+    const article = graph.find(node => node["@type"] === "Article");
+    assert.equal(article.url, canonical);
+    assert.equal(article.author.name, "Ojaas Hampiholi");
+    assert.equal(article.author.url, absoluteUrl("/about/"));
+    assert.ok(graph.some(node => node["@type"] === "Person" && node["@id"] === article.author["@id"]));
+    assert.ok(!titles.has(article.headline) && !descriptions.has(article.description), slug);
+    titles.add(article.headline);
+    descriptions.add(article.description);
+    const { notes: guideNotes } = JSON.parse(readFileSync(path.join(root, "src/data/guides", slug + ".json"), "utf8"));
+    for (const id of guideNotes) {
+      assert.ok(html.includes(`/posts/${id}/`), `missing link from ${slug} to ${id}`);
+      const article = readFileSync(path.join(dist, "posts", id, "index.html"), "utf8");
+      assert.ok(article.includes(`/guides/${slug}/`), `missing backlink from ${id} to ${slug}`);
+    }
+    const ping = urlsForChanges([{ status: "M", path: `src/data/guides/${slug}.json` }], notes);
+    assertIncludes(ping, canonical);
+    assertIncludes(ping, absoluteUrl("/guides/"));
+  }
 
   const rss = readFileSync(path.join(dist, "rss.xml"), "utf8");
   assert.match(rss, /^<\?xml version="1\.0" encoding="UTF-8"\?>/);

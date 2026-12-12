@@ -1,0 +1,63 @@
+{
+  "slug": "sub-neptune-interiors",
+  "title": "What are sub-Neptunes made of?",
+  "description": "Learn what mass and radius reveal about sub-Neptune interiors, and why water-rich and gas-wrapped planets can have the same bulk density.",
+  "topics": [
+    "Exoplanets",
+    "Planet Formation"
+  ],
+  "summary": "Sub-Neptunes do not all have the same recipe. A planet between Earth and Neptune in size might be rocky, contain a large amount of water, or have a rocky interior wrapped in hydrogen and helium. Mass and radius can rule out some of these possibilities. They rarely tell us exactly how much of each ingredient is inside.",
+  "sections": [
+    {
+      "heading": "Size and mass come from different measurements",
+      "paragraphs": [
+        "A planet crossing in front of its star blocks some of the star’s light. If we know the star’s size, the depth of that dip tells us the planet’s effective radius. Mass usually takes a different measurement. As a planet and star orbit their common centre of mass, the star moves a little toward and away from us. A spectrograph detects this motion as a repeating shift in the star’s spectral lines. Astronomers have to separate that signal from other changes, including the effects of starspots and stellar rotation."
+      ]
+    },
+    {
+      "heading": "Why equal densities don’t imply equal interiors",
+      "paragraphs": [
+        "Divide mass by volume and you get average density. If two planets have the same mass and radius, they have the same average density. But density is an average, not a view inside. A small amount of light gas can take up a large share of a planet’s volume. A different mix of rock and water can produce a similar radius without the same gas envelope. Water in an interior model also does not mean an Earth-like surface ocean: its state depends on pressure and temperature."
+      ]
+    },
+    {
+      "heading": "Four planets make the ambiguity concrete",
+      "paragraphs": [
+        "One analysis reprocessed velocity measurements consistently across 12 systems and obtained well-constrained masses for four planets. Kepler-21 b was consistent with exposed Earth-like rock. K2-66 b, Kepler-538 b and K2-182 b were too large for their masses to be bare rock in the study’s models. The paper found that lighter material, such as a substantial amount of water or a relatively thin hydrogen-helium envelope, could explain those measurements. It did not observe those layers directly or establish how common each type is."
+      ]
+    },
+    {
+      "heading": "What would narrow the possibilities?",
+      "paragraphs": [
+        "A sharper mass measurement can rule out more models if the surviving predictions lie far enough apart. An atmosphere spectrum can add an independent constraint on the outer layers, but it does not measure the composition of the core. The point of combining the observations is to ask which models still work together, not to treat any one measurement as a complete inventory."
+      ]
+    }
+  ],
+  "diagram": {
+    "alt": "Two schematic planets have the same diameter. One has a broad water-rich layer and the other has a larger rocky interior with a thinner light-gas envelope.",
+    "caption": "Same observed size, different possible interiors. The layers and their widths are illustrative, not fitted planet models.",
+    "labels": [
+      "Water-rich model",
+      "Same apparent radius",
+      "Light-gas envelope model"
+    ]
+  },
+  "evidence": [
+    "Transit depths and periodic shifts in stellar spectra.",
+    "Mass, radius and the range of interior models compatible with them.",
+    "Which mix of rock, water and gas lies beneath the visible atmosphere."
+  ],
+  "notes": [
+    "2026-11-28_exoplanets_sub-neptune-mass-recheck"
+  ],
+  "sources": [
+    {
+      "title": "Mass campaign: measurements and interior models for four planets",
+      "url": "https://arxiv.org/abs/2611.32356"
+    },
+    {
+      "title": "NASA Exoplanet Archive: K2-182 b system data",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K2-182%20b"
+    }
+  ]
+}
