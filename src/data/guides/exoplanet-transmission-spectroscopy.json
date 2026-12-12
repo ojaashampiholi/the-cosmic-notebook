@@ -1,0 +1,68 @@
+{
+  "slug": "exoplanet-transmission-spectroscopy",
+  "title": "How JWST reads exoplanet atmospheres",
+  "description": "See how JWST turns wavelength-by-wavelength transit measurements into atmospheric clues, and why clouds and active stars can muddy the result.",
+  "topics": [
+    "Exoplanets",
+    "Telescopes & Observatories"
+  ],
+  "summary": "JWST studies some exoplanet atmospheres by watching a planet cross in front of its star. A little starlight passes through the thin ring of gas around the planet. If that gas absorbs certain wavelengths, the planet blocks slightly more light at those wavelengths. The pattern is a transmission spectrum. It carries chemical clues, but it is not a photograph of the atmosphere.",
+  "sections": [
+    {
+      "heading": "Turn one transit into many light curves",
+      "paragraphs": [
+        "A transit is a small dip in starlight. Webb’s spectrographs separate the light into wavelength bands and repeatedly measure the brightness in each band. Compare the brightness before and during the crossing and you can estimate how much light the planet blocks in each band. Where the atmosphere absorbs strongly, the planet casts a slightly bigger shadow. Plot transit depth against wavelength and you get the spectrum astronomers interpret."
+      ]
+    },
+    {
+      "heading": "Read fingerprints, not a list of ingredients",
+      "paragraphs": [
+        "Molecules absorb light in characteristic bands. Astronomers compare the measured spectrum with models that account for chemistry, temperature and clouds. A smooth spectrum does not necessarily mean a planet has no atmosphere or no water. High clouds and other aerosols can block light before it reaches deeper, molecule-rich layers. A transmission spectrum also mostly samples the rim where day and night meet. It doesn’t automatically describe the air everywhere else on the planet."
+      ]
+    },
+    {
+      "heading": "WASP-94A b: two edges, two different spectra",
+      "paragraphs": [
+        "For the hot Jupiter WASP-94A b, researchers combined observations from two Webb instruments. They looked at both how deep the transit was and how its fitted midpoint shifted with wavelength. Differences between the leading and trailing edges can leave a timing signature, even when the telescope cannot directly resolve them. Their model found that aerosols veiled the morning edge, while the clearer evening edge showed molecular features including water vapour. A single spectrum averaged across the limb would have blurred the contrast."
+      ]
+    },
+    {
+      "heading": "When the star gets into the spectrum",
+      "paragraphs": [
+        "A telescope always measures the planet against the light of its star. In a separate ground-based study of V1298 Tau b, researchers saw helium absorption in four transits. But the star’s own helium signal varied, so the repeated feature made a planetary contribution plausible without settling how much came from escaping gas. A line in a spectrum and an explanation for that line are two different things."
+      ]
+    }
+  ],
+  "diagram": {
+    "alt": "During a transit, starlight filters through the planet’s atmospheric rim. An absorption band makes the measured transit deeper over a range of wavelengths.",
+    "caption": "Read the plot from wavelength (horizontal) to transit depth (vertical). The hump is an illustrative absorption band, not a measurement.",
+    "labels": [
+      "Starlight",
+      "Atmospheric rim",
+      "Transmission spectrum"
+    ]
+  },
+  "evidence": [
+    "Brightness through time at different wavelengths.",
+    "Atmospheric properties that fit the spectrum, subject to assumptions about clouds and the star.",
+    "What obscured layers contain, and how much some variable stars contribute."
+  ],
+  "notes": [
+    "2026-10-19_exoplanets_wasp-94a-b-two-limbs",
+    "2026-10-26_exoplanets_v1298-tau-b-helium"
+  ],
+  "sources": [
+    {
+      "title": "NASA Webb: how spectroscopy is used to study exoplanets",
+      "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/webbs-impact-on-exoplanet-research/"
+    },
+    {
+      "title": "Mukherjee et al.: WASP-94A b’s two limbs",
+      "url": "https://arxiv.org/abs/2610.22271"
+    },
+    {
+      "title": "Guilluy et al.: repeated helium transits of V1298 Tau b",
+      "url": "https://arxiv.org/abs/2610.32815"
+    }
+  ]
+}

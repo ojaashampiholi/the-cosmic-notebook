@@ -1,0 +1,63 @@
+{
+  "slug": "gravitational-lensing",
+  "title": "How gravitational lensing turns galaxy clusters into telescopes",
+  "description": "Learn how gravitational lensing bends light into arcs and multiple images, and how astronomers use galaxy clusters to see otherwise hidden details.",
+  "topics": [
+    "Cosmology & Early Universe",
+    "Gravity & Fundamental Physics"
+  ],
+  "summary": "Gravitational lensing happens when mass in the foreground bends the paths of light from something farther away. A galaxy cluster can stretch a background galaxy into an arc, create several images of it and magnify its light enough to make an otherwise faint source easier to study. The trick is working out which details belong to the distant galaxy and which were added by the lens.",
+  "sections": [
+    {
+      "heading": "Why one galaxy can appear more than once",
+      "paragraphs": [
+        "A massive cluster curves the spacetime around it. Light follows that curvature as it crosses the cluster’s neighbourhood. Under the right alignment, light from the same background galaxy reaches us along more than one path, so it appears at several positions in the sky. This is strong gravitational lensing. Near-perfect alignment behind a sufficiently symmetric lens can produce an Einstein ring. Other alignments produce arcs or separate images. The foreground cluster and the background galaxy are not touching. They simply line up from our point of view."
+      ]
+    },
+    {
+      "heading": "What an arc tells us about invisible mass",
+      "paragraphs": [
+        "Take an arc in a Webb image. It might contain several bright knots. If the same arrangement of knots appears elsewhere around the cluster, flipped or stretched, astronomers have a clue that both images come from one galaxy. A model has to place the copies where the telescope sees them. Their positions constrain how mass is distributed along that line of sight, including mass that gives off no light. The VENUS team fitted the positions of roughly 4,500 images across 60 clusters to refine their mass maps. Those clusters were chosen for strong lensing, not to represent every cluster."
+      ]
+    },
+    {
+      "heading": "A sharper view comes with a trade-off",
+      "paragraphs": [
+        "Magnification can spread fine details across more of a detector, allowing a telescope to distinguish features it would otherwise blur together. But a lens can stretch one direction more than another. To estimate an object’s true size or brightness, astronomers have to account for that distortion with a model.",
+        "The system MG B2016+112 takes the same idea down a scale: the lens is a foreground galaxy, not a whole cluster. It helped Chandra and ground-based observers distinguish two active supermassive black holes. Their estimated separation of about 570 light-years is a projected distance reconstructed with the lens model, not a ruler laid across an image."
+      ]
+    }
+  ],
+  "diagram": {
+    "alt": "Two bent light paths from one distant source pass opposite sides of a foreground lens and reach the same observer.",
+    "caption": "Two paths, one source. The observer looks back along the incoming directions and sees images in different parts of the sky.",
+    "labels": [
+      "Background source",
+      "Foreground lens",
+      "Observer"
+    ]
+  },
+  "evidence": [
+    "Where arcs and repeated images appear, and what their light contains.",
+    "Which images belong together and which mass distributions could produce them.",
+    "How sensitive sizes, brightnesses and separations are to alternative lens models."
+  ],
+  "notes": [
+    "2026-11-09_cosmology_venus-galaxy-cluster-lenses",
+    "2026-12-10_black-holes_tight-dual-agn"
+  ],
+  "sources": [
+    {
+      "title": "NASA Webb: gravitational lensing diagram",
+      "url": "https://science.nasa.gov/asset/webb/gravitational-lensing-diagram/"
+    },
+    {
+      "title": "VENUS: lens models for 60 galaxy clusters",
+      "url": "https://arxiv.org/abs/2611.08630"
+    },
+    {
+      "title": "Schwartz et al.: the lensed black-hole pair",
+      "url": "https://doi.org/10.3847/1538-4357/aeaed4"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { guideIndexHref } from "../lib/guides.ts";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NewSinceLastVisit from "../components/NewSinceLastVisit.astro";
 import NotebookCard from "../components/NotebookCard.astro";
@@ -60,6 +61,7 @@ const topicCounts = new Map(
   </header>
 
   <ReadingTrailFeature posts={posts} />
+  <p><a href={guideIndexHref}>Explore the astronomy guides</a> to learn the methods behind the notes.</p>
 
   <section class="topic-filter-section" data-post-browser>
     <div class="filter-heading">

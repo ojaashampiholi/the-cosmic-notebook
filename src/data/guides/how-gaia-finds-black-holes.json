@@ -1,0 +1,64 @@
+{
+  "slug": "how-gaia-finds-black-holes",
+  "title": "How Gaia finds black holes it can’t see",
+  "description": "Follow Gaia BH3 from a star’s wobble to a black-hole mass estimate, and learn what the method can and can’t detect.",
+  "topics": [
+    "Black Holes",
+    "Stars & Stellar Evolution"
+  ],
+  "summary": "Gaia can find a black hole without seeing it. The telescope measures how a visible star moves across the sky. If the star follows an orbit around something too massive to be a neutron star and too faint to be an ordinary star of that mass, a black hole is a strong explanation. Gaia BH3 shows how that case is made.",
+  "sections": [
+    {
+      "heading": "First, separate the wobble from the star’s other motion",
+      "paragraphs": [
+        "A star’s position changes for several reasons. It drifts across the sky, and its apparent position shifts as the observer moves around the Sun. That annual shift, called parallax, gives a distance estimate. A star orbiting a companion adds another pattern. Astronomers fit those motions together rather than treating each change in position as evidence of a companion. The distance then lets them translate the orbit’s angular size into a physical scale."
+      ]
+    },
+    {
+      "heading": "Gaia BH3: weigh the object that isn’t shining",
+      "paragraphs": [
+        "The visible star in Gaia BH3 was moving as if it shared an orbit with a much heavier object. The Gaia team’s solution gave a period of about 11.6 years and a companion mass of about 33 Suns, with a reported uncertainty of roughly one solar mass. The calculation combines the size and geometry of the fitted orbit, its period, and an estimate of the visible star’s own mass. Gaia also measured how the star moved toward and away from us. Those velocities tested the orbit inferred from positions on the sky, and ground-based spectroscopy provided further checks."
+      ]
+    },
+    {
+      "heading": "Why a wobble alone is not enough",
+      "paragraphs": [
+        "An ordinary stellar companion produces a wobble too. So can a planet. What makes Gaia BH3 different is the combination of its dynamical mass and the absence of light from the object expected to carry it. A normal star of about 33 solar masses would be conspicuous. A neutron star cannot account for a mass that high. That is an inference from orbital motion and light, not a photograph of a black hole. Dormant means the system was not identified by bright emission from gas falling onto the black hole."
+      ]
+    },
+    {
+      "heading": "What Gaia can miss",
+      "paragraphs": [
+        "This technique needs a visible star and motion large enough to distinguish from other effects. Distance, orbital geometry and how much of an orbit the observations cover affect what can be recovered. It does not find an isolated black hole by this method. The later Gaia census illustrates why detecting more systems is not the same as measuring the size of the entire population."
+      ]
+    }
+  ],
+  "diagram": {
+    "alt": "Positions of a visible star trace an orbit in the sky. Changes in line-of-sight velocity give a complementary view of the same motion.",
+    "caption": "Schematic, not a plot of the Gaia BH3 data. Sky positions and line-of-sight velocities test the same orbit from different directions.",
+    "labels": [
+      "Sky-position measurements",
+      "Fitted orbit",
+      "Line-of-sight velocity"
+    ]
+  },
+  "evidence": [
+    "Changing positions and velocities of a visible star.",
+    "Gaia BH3 has a dark companion of about 33 solar masses.",
+    "How many binaries like this lie beyond the method’s reach."
+  ],
+  "notes": [
+    "2026-12-02_black-holes_gaia-dormant-black-hole-census",
+    "2026-11-12_stars_j0008-hidden-heavy-neutron-star"
+  ],
+  "sources": [
+    {
+      "title": "Gaia Collaboration: discovery paper for Gaia BH3",
+      "url": "https://www.eso.org/public/archives/releases/sciencepapers/eso2408/eso2408a-panuzzo-et-al.pdf"
+    },
+    {
+      "title": "ESO: Gaia BH3 discovery and the ground-based checks",
+      "url": "https://www.eso.org/public/news/eso2408/"
+    }
+  ]
+}

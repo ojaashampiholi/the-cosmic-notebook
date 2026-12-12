@@ -1,0 +1,17 @@
+---
+import { guideHref, type Guide } from "../lib/guides.ts";
+interface Props { guides: Guide[] }
+const { guides } = Astro.props;
+---
+{guides.length > 0 && (
+  <aside class="guide-links" aria-label="Related astronomy guides" data-pagefind-ignore>
+    <p>Learn the method</p>
+    <ul>{guides.map((guide) => <li><a href={guideHref(guide.slug)}>{guide.title}</a></li>)}</ul>
+  </aside>
+)}
+<style>
+  .guide-links { margin: 1rem 0 1.5rem; padding: .7rem 1rem; border-inline-start: 3px solid var(--observatory-gold); background: var(--observatory-slate); }
+  p { color: var(--observatory-gold); margin: 0 0 .2rem; font: 700 .77rem/1.4 Arial,sans-serif; text-transform: uppercase; letter-spacing: .04em; }
+  ul { margin: 0; padding-left: 1.1rem; }
+  a { display: inline-block; padding-block: .28rem; }
+</style>

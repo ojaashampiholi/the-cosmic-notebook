@@ -1,0 +1,65 @@
+{
+  "slug": "enceladus-ocean-evidence",
+  "title": "How do we know Enceladus has an ocean?",
+  "description": "Cassini never saw Enceladus’s ocean directly. Learn how its wobble and salty ice grains reveal liquid water beneath the ice, and what remains unknown.",
+  "topics": [
+    "Solar System & Planetary Science",
+    "Astrobiology & Habitability"
+  ],
+  "summary": "Cassini found evidence for a global ocean inside Enceladus without looking through its ice. The strongest clue to its extent was a tiny wobble: the icy surface rocks more than it could if rigidly joined to the rocky core. Salts in ice grains add a different clue. They point to liquid water feeding the plumes near the south pole.",
+  "sections": [
+    {
+      "heading": "A plume tells us where to start looking",
+      "paragraphs": [
+        "Cassini’s cameras saw material escaping through cracks in Enceladus’s south polar ice. Some ice grains escape and feed Saturn’s broad E ring, where Cassini could record them beyond the immediate plume. But a plume by itself is not a map of the interior. It does not tell you whether there is a small reservoir beneath those cracks or a layer of water extending around the moon."
+      ]
+    },
+    {
+      "heading": "The wobble tests whether the ocean is global",
+      "paragraphs": [
+        "Like our Moon, Enceladus keeps broadly the same face toward the planet it orbits. Its orbit around Saturn is slightly elliptical, though, and its orientation rocks a little during each orbit. Astronomers tracked the same surface landmarks in Cassini images collected over seven years. After accounting for viewing geometry, they measured a physical rocking motion, called a libration, of about 0.12 degrees. Interior models with the core and surface locked together could not account for that much movement. A global layer of liquid separates the ice shell from the rock, letting the shell rock more independently. It is evidence from motion, not a photograph of water under the ice."
+      ]
+    },
+    {
+      "heading": "The spray answers a different question",
+      "paragraphs": [
+        "Cassini’s Cosmic Dust Analyzer measured the composition of individual ice grains. Some in Saturn’s E ring contained sodium salts, evidence that the material came from liquid water rather than solely from vapour freezing into ice. But the grains are not miniature bottles of ocean water. Lab experiments and reanalysis of Cassini’s grain measurements suggest that salts can separate as droplets freeze and break apart on the way through vents. A grain rich in one salt therefore does not tell us the ocean’s average concentration of that salt. Nor does finding liquid water and interesting chemistry establish that anything is alive there."
+      ]
+    }
+  ],
+  "diagram": {
+    "alt": "Inferred cutaway of Enceladus: a shell of ice surrounds a global ocean and a rocky core. Arrows show the shell rocking and grains escaping at the south pole.",
+    "caption": "Two clues to one ocean: the wobble tests how freely the shell moves; the plume carries material from below. Inferred cutaway, not to scale.",
+    "labels": [
+      "Ice shell",
+      "Liquid ocean",
+      "Rocky core"
+    ]
+  },
+  "evidence": [
+    "South-pole plumes, salt in individual ice grains and a small periodic wobble.",
+    "A salty liquid reservoir feeds the plumes. The wobble supports a global ocean.",
+    "The thickness of the ice and ocean, how vents alter samples, and whether life is present."
+  ],
+  "notes": [
+    "2026-10-05_solar-system_enceladus-salt-sorting"
+  ],
+  "sources": [
+    {
+      "title": "NASA Cassini: the case for a global ocean",
+      "url": "https://science.nasa.gov/missions/cassini/cassini-finds-global-ocean-in-saturns-moon-enceladus/"
+    },
+    {
+      "title": "Thomas et al.: the measured libration",
+      "url": "https://doi.org/10.1016/j.icarus.2015.08.037"
+    },
+    {
+      "title": "Postberg et al.: sodium salts in ice grains",
+      "url": "https://www.nature.com/articles/nature08046"
+    },
+    {
+      "title": "Lab experiments and Cassini grain reanalysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614379/"
+    }
+  ]
+}

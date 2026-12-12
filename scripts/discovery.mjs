@@ -7,7 +7,7 @@
  *
  * topicSlug must stay identical to src/lib/topics.ts.
  */
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 export const SITE_HOST = "ojaashampiholi.github.io";
@@ -68,6 +68,14 @@ export function loadNotes(root = process.cwd()) {
         image: data.image ?? null,
       };
     });
+}
+
+export function loadGuideSlugs(root = process.cwd()) {
+  const directory = path.join(root, "src/data/guides");
+  if (!existsSync(directory)) return [];
+  return readdirSync(directory)
+    .filter((name) => /^[a-z0-9-]+\.json$/.test(name))
+    .map((name) => name.slice(0, -5));
 }
 
 export function loadIndexNowKey(root = process.cwd()) {
@@ -223,6 +231,9 @@ export function allPingUrls(notes) {
   addListingHubs(urls);
   urls.add(absoluteUrl("/about/"));
   urls.add(absoluteUrl("/robots.txt"));
+  const guideSlugs = loadGuideSlugs();
+  if (guideSlugs.length) urls.add(absoluteUrl("/guides/"));
+  for (const slug of guideSlugs) urls.add(absoluteUrl(`/guides/${slug}/`));
 
   for (const note of notes) {
     urls.add(absoluteUrl(`/posts/${note.id}/`));
@@ -281,6 +292,17 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
       filePath.startsWith("public/images/topic-previews/")
     ) {
       all = true;
+      continue;
+    }
+
+    const guidePath = /^src\/data\/guides\/([a-z0-9-]+)\.json$/;
+    const guide = guidePath.exec(filePath);
+    const previousGuide = entry.oldPath && guidePath.exec(entry.oldPath.replaceAll("\\", "/"));
+    if (guide || previousGuide) {
+      urls.add(absoluteUrl("/guides/"));
+      for (const matched of [guide, previousGuide]) {
+        if (matched) urls.add(absoluteUrl(`/guides/${matched[1]}/`));
+      }
       continue;
     }
 

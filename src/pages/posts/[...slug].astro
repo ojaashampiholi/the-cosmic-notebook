@@ -1,6 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import GuideLinks from "../../components/GuideLinks.astro";
+import { guides } from "../../lib/guides.ts";
 import RelatedNotes from "../../components/RelatedNotes.astro";
 import NoteUpdates from "../../components/NoteUpdates.astro";
 import TrailEvidence from "../../components/TrailEvidence.astro";
@@ -273,6 +275,7 @@ const breadcrumbJsonLd = {
 
   </article>
 
+  <GuideLinks guides={guides.filter(guide => guide.notes.includes(post.id))} />
   <RelatedNotes notes={related} />
 </BaseLayout>
 
