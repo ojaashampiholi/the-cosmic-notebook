@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "status": "committed",
-  "stage": "committed",
-  "outcome": "COMMITTED_NOT_LIVE",
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "A solar loop brightens after its footpoints begin to swirl",
   "intendedFilename": "2026-12-12_sun-space-weather_braided-coronal-loop.json",
   "topic": "Sun & Space Weather",
@@ -39,11 +39,11 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "48313970595d029f560b5cceffec304a6c1e83c2",
-  "deploymentRunId": null,
+  "deploymentRunId": 48977378107,
   "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-12_sun-space-weather_braided-coronal-loop/",
   "recovery": {
     "status": "clean",
