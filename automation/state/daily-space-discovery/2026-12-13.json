@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "status": "frozen",
-  "stage": "discovery_frozen",
+  "status": "draft_validated",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A red giant's 302-day mystery is not an orbiting companion",
   "intendedFilename": "2026-12-13_stars_red-giant-long-secondary-period.json",
@@ -27,17 +27,17 @@
     }
   ],
   "image": {
-    "status": "pending",
-    "id": null,
-    "license": null,
-    "sourceUrl": null
+    "status": "included",
+    "id": "arxiv-2612-15654-figure-2",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2612.15654v1#S3.F2"
   },
   "validation": {
-    "bodyWords": null,
-    "json": "pending",
-    "imagesCheck": "pending",
-    "build": "pending",
-    "humanizerGate": "pending",
+    "bodyWords": 518,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": "pending",
     "deployment": "pending",
     "liveHttp": null
