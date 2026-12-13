@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "status": "frozen",
+  "stage": "discovery_frozen",
+  "outcome": null,
+  "workingTitle": "A red giant's 302-day mystery is not an orbiting companion",
+  "intendedFilename": "2026-12-13_stars_red-giant-long-secondary-period.json",
+  "topic": "Stars & Stellar Evolution",
+  "publicationDate": "2026-12-09",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Unreviewed arXiv preprint submitted to The Astrophysical Journal on 2026-12-09",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.15654",
+    "https://arxiv.org/html/2612.15654v1"
+  ],
+  "coreFacts": [
+    "HD 56159 is a luminous red giant about 500 parsecs away with a 302-day long secondary period.",
+    "A joint Gaia DR4 fit to 89 radial-velocity measurements and along-scan astrometry identifies a separate stellar companion on an 858.8-day orbit.",
+    "The fitted orbit has eccentricity 0.1852 and radial-velocity semi-amplitude 11.32 kilometres per second.",
+    "One million Monte Carlo realizations of a hypothetical companion on the 302-day orbit all failed the Mardling-Aarseth dynamical-stability test.",
+    "The result rules out a conventional orbiting-companion explanation for this star, not for the full long-secondary-period population; the preprint remains unreviewed."
+  ],
+  "sources": [
+    {
+      "label": "Ruz-Mieres et al., arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.15654"
+    }
+  ],
+  "image": {
+    "status": "pending",
+    "id": null,
+    "license": null,
+    "sourceUrl": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": "pending",
+    "imagesCheck": "pending",
+    "build": "pending",
+    "humanizerGate": "pending",
+    "readBack": "pending",
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
