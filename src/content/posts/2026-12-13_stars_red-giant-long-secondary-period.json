@@ -1,0 +1,28 @@
+{
+  "title": "A red giant's 302-day mystery is not an orbiting companion",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-13",
+  "freshness": "Unreviewed arXiv preprint submitted to The Astrophysical Journal on 2026-12-09; selected within the 15-day search window.",
+  "excerpt": "The red giant HD 56159 dims and brightens every 302 days, yet Gaia data reveal its known companion takes 858.8 days to orbit. A million simulated versions of a second, 302-day companion were all dynamically unstable, ruling out the usual companion explanation for this star while leaving the wider century-old mystery open.",
+  "whyItMatters": "At least one third of luminous red giants and supergiants show long secondary periods whose cause remains unknown. Eliminating an orbiting body for a well-measured example narrows the possibilities and gives astronomers a direct way to test whether one mechanism can explain the whole class.",
+  "exploreFurther": {
+    "label": "Ruz-Mieres et al., arXiv preprint",
+    "url": "https://arxiv.org/abs/2612.15654"
+  },
+  "whatToExploreNext": "How oscillatory convective modes could produce long secondary periods in red giants",
+  "sources": [
+    {
+      "label": "Ruz-Mieres et al., arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.15654"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-13-red-giant-lsp.png",
+    "thumbSrc": "images/notes/2026-12-13-red-giant-lsp-thumb.jpg",
+    "alt": "Plots of Gaia radial-velocity and astrometric measurements for HD 56159 with a fitted orbital curve",
+    "credit": "Piotr Ruz-Mieres, Andrzej Niedzielski, Maciej Konacki, Sara Rezaei Kh. and Oleg Y. Gnedin; Figure 2 from the preprint",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2612.15654v1#S3.F2"
+  },
+  "body": "## The wrong clock for a companion\n\nThe red giant HD 56159 slowly dims and brightens every 302 days. Such a rhythm is called a long secondary period, or LSP, because it lasts far longer than the star's ordinary 22.81-day pulsation. A new analysis finds that the 302-day cycle cannot be the orbital signature of another body around this particular star.\n\nLSPs have frustrated astronomers for nearly a century. At least one third of luminous red giants and supergiants show them, but no proposed cause explains every observation. One popular idea places a faint companion near the star, followed by a cloud of dust that periodically blocks some light. Other ideas invoke huge convective cells or an unusual internal oscillation.\n\nHD 56159, about 500 parsecs or 1,630 light-years away, offers an unusually sharp test. The researchers combined 89 radial-velocity measurements from Gaia Data Release 4 with Gaia's along-scan astrometry, which records tiny shifts in the star's apparent position. Both datasets reveal a real stellar companion, but it follows a different clock.\n\nThe joint fit gives the companion an orbital period of 858.8 plus or minus 1.1 days and an eccentricity of 0.1852. It makes the red giant's line-of-sight speed swing with a semi-amplitude of 11.32 kilometres per second. The inferred relative orbit spans about 2.5 astronomical units, and the unseen companion is probably a roughly Sun-mass star. Those mass and separation estimates depend on an adopted model for the red giant, but the 858.8-day orbit itself is securely traced in both motion and velocity.\n\nThat companion cannot directly create a 302-day signal. The two periods have a ratio of about 2.844, not a simple resonance. Saving the companion idea would therefore require a triple system: a second, lower-mass body circling the red giant every 302 days inside the measured stellar orbit.\n\nThe team tested that possibility with one million Monte Carlo realizations. Each trial drew from the measured outer-orbit uncertainties, assigned the hypothetical inner companion a mass between 0.01 and 0.1 times the Sun's mass, and applied a standard stability boundary for hierarchical triple systems. Every trial landed in the unstable region. The proposed inner and outer orbits would be about twice as tightly packed as long-term stability permits.\n\nThis is a dynamical exclusion, not a direct image of what drives the changing light. It also concerns one star. The authors explicitly do not rule out companion-based explanations for other LSP stars. HD 56159 could instead support an internal oscillation linked to convection, or it could be an unusual case that entered the LSP catalog for a different reason.\n\nThe result is also preliminary. The manuscript was posted as an unreviewed preprint and submitted to The Astrophysical Journal. Its strongest conclusion is deliberately narrow: if the 302-day variability is a genuine LSP, a conventional orbiting companion cannot be its cause in HD 56159.\n\n**Measured:** a 302-day brightness cycle, a 22.81-day pulsation, and a separate 858.8-day stellar orbit seen in Gaia velocities and astrometry.\n\n**Inferred:** a second body on the 302-day orbit would make the system dynamically unstable; an internal stellar process is plausible but has not been identified."
+}

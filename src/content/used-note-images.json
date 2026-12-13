@@ -519,6 +519,17 @@
       "credit": "N. Vasantharaju, H. Peter, L. P. Chitta, D. I. Pontin and S. Mandal; Figure 3 from the accepted paper",
       "license": "CC BY 4.0",
       "sourceUrl": "https://arxiv.org/html/2612.17036v1#S3.F3"
+    },
+    {
+      "id": "arxiv-2612-15654-figure-2",
+      "note": "2026-12-13_stars_red-giant-long-secondary-period",
+      "files": [
+        "images/notes/2026-12-13-red-giant-lsp.png",
+        "images/notes/2026-12-13-red-giant-lsp-thumb.jpg"
+      ],
+      "credit": "Piotr Ruz-Mieres, Andrzej Niedzielski, Maciej Konacki, Sara Rezaei Kh. and Oleg Y. Gnedin; Figure 2 from the preprint",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://arxiv.org/html/2612.15654v1#S3.F2"
     }
   ]
 }
