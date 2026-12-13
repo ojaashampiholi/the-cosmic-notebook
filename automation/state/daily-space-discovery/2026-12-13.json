@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "content_committed",
   "outcome": null,
   "workingTitle": "A red giant's 302-day mystery is not an orbiting companion",
   "intendedFilename": "2026-12-13_stars_red-giant-long-secondary-period.json",
@@ -38,11 +38,11 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": "pending",
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "f9393ad90e5b5ca1fe484f7bc09e661248dfbc98",
   "deploymentRunId": null,
   "liveUrl": null,
   "recovery": {
