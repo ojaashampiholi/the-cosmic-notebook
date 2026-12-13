@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
-  "status": "committed",
-  "stage": "content_committed",
-  "outcome": null,
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "A red giant's 302-day mystery is not an orbiting companion",
   "intendedFilename": "2026-12-13_stars_red-giant-long-secondary-period.json",
   "topic": "Stars & Stellar Evolution",
@@ -39,12 +39,12 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "f9393ad90e5b5ca1fe484f7bc09e661248dfbc98",
-  "deploymentRunId": null,
-  "liveUrl": null,
+  "deploymentRunId": 49113935484,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-13_stars_red-giant-long-secondary-period/",
   "recovery": {
     "status": "clean",
     "lastError": null
