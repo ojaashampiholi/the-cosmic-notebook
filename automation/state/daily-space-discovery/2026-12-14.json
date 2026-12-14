@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "content_committed",
   "outcome": null,
   "workingTitle": "Venus's spin may have cut short any habitable era",
   "intendedFilename": "2026-12-14_solar-system_venus-spin-climate-habitability.json",
@@ -41,11 +41,11 @@
     "imagesCheck": "not_applicable",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": "pending",
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "ff75fe7630b8ac0978fbb569f723b23c024f6748",
   "deploymentRunId": null,
   "liveUrl": null,
   "recovery": {
