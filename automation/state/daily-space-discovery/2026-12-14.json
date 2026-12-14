@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "status": "frozen",
+  "stage": "discovery_frozen",
+  "outcome": null,
+  "workingTitle": "Venus's spin may have cut short any habitable era",
+  "intendedFilename": "2026-12-14_solar-system_venus-spin-climate-habitability.json",
+  "topic": "Solar System & Planetary Science / Astrobiology & Habitability",
+  "publicationDate": "2026-12-07",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed Nature Astronomy paper published on 2026-12-07; arXiv version posted 2026-12-11",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.18527",
+    "https://arxiv.org/html/2612.18527v1",
+    "https://doi.org/10.1038/s41550-026-03020-3"
+  ],
+  "coreFacts": [
+    "The authors ran 50,000 coupled spin-climate Monte Carlo simulations with initial rotation periods from 1 to 400 days and obliquities from 0 to 180 degrees.",
+    "In habitable model states, atmospheric thermal tides accelerated Venus's rotation, weakened protective dayside cloud cover, and triggered a runaway greenhouse.",
+    "Among simulations that ended with a modern-Venus spin state, habitable intervals averaged about 130 million years and reached at most about 290 to 300 million years.",
+    "Four fifths of simulations beginning with rotation periods shorter than about 11 days never entered a habitable state, and periods shorter than 4 days did not evolve to today's spin within Solar System age.",
+    "The work constrains a model, not direct evidence of ancient surface water; steam and modern atmosphere phases were simplified and the steam phase was manually terminated to give habitability an optimistic chance."
+  ],
+  "sources": [
+    {
+      "label": "Salazar and Wordsworth, Nature Astronomy paper",
+      "url": "https://arxiv.org/abs/2612.18527"
+    }
+  ],
+  "image": {
+    "status": "skipped",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": "The rolling ten will retain six illustrated notes without an image, and the arXiv copy does not provide a reusable open-image license."
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": "pending",
+    "imagesCheck": "not_applicable",
+    "build": "pending",
+    "humanizerGate": "pending",
+    "readBack": "pending",
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
