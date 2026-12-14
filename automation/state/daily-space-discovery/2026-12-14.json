@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "status": "frozen",
-  "stage": "discovery_frozen",
+  "status": "verified",
+  "stage": "verified",
   "outcome": null,
   "workingTitle": "Venus's spin may have cut short any habitable era",
   "intendedFilename": "2026-12-14_solar-system_venus-spin-climate-habitability.json",
@@ -27,6 +27,7 @@
       "url": "https://arxiv.org/abs/2612.18527"
     }
   ],
+  "sourceStatus": "The full peer-reviewed paper was read through its author-posted arXiv version; its abstract page verifies the Nature Astronomy publication date and DOI. Separate corroboration was unnecessary for the model's own methods and results.",
   "image": {
     "status": "skipped",
     "id": null,
