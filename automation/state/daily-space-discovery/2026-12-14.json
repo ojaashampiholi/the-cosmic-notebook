@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "status": "committed",
-  "stage": "content_committed",
-  "outcome": null,
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "Venus's spin may have cut short any habitable era",
   "intendedFilename": "2026-12-14_solar-system_venus-spin-climate-habitability.json",
   "topic": "Solar System & Planetary Science / Astrobiology & Habitability",
@@ -42,12 +42,12 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "ff75fe7630b8ac0978fbb569f723b23c024f6748",
-  "deploymentRunId": null,
-  "liveUrl": null,
+  "deploymentRunId": 49296419870,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-14_solar-system_venus-spin-climate-habitability/",
   "recovery": {
     "status": "clean",
     "lastError": null
