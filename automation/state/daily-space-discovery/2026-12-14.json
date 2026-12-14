@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "status": "verified",
-  "stage": "verified",
+  "status": "draft_validated",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "Venus's spin may have cut short any habitable era",
   "intendedFilename": "2026-12-14_solar-system_venus-spin-climate-habitability.json",
@@ -36,11 +36,11 @@
     "reason": "The rolling ten will retain six illustrated notes without an image, and the arXiv copy does not provide a reusable open-image license."
   },
   "validation": {
-    "bodyWords": null,
-    "json": "pending",
+    "bodyWords": 579,
+    "json": "passed",
     "imagesCheck": "not_applicable",
-    "build": "pending",
-    "humanizerGate": "pending",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": "pending",
     "deployment": "pending",
     "liveHttp": null
