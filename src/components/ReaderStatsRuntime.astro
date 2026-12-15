@@ -3,7 +3,7 @@ import { statsEnabled, statsPreview } from "../lib/reader-stats";
 import { withBase } from "../lib/site.ts";
 const { path } = Astro.props;
 const fixture = statsPreview ? {
-  startedOn: "2026-12-16",
+  startedOn: new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10),
   today: new Date().toISOString().slice(0, 10),
   generatedAt: new Date().toISOString(),
   pages: { [path]: { all: path.endsWith("/archives/") ? 524 : 1284, today: 23 } },
