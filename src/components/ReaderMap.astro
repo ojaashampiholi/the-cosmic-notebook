@@ -5,8 +5,7 @@ import paths from "../data/analytics/world-paths.json";
 ---
 {showReaderStats && (
   <section class="reader-map" data-reader-map data-pagefind-ignore hidden aria-labelledby="reader-map-title">
-    <p class="eyebrow">The Notebook's readers</p>
-    <h2 id="reader-map-title">Where readers are</h2>
+    <h3 id="reader-map-title">Where readers are</h3>
     <p data-reader-map-caption></p>
     <svg viewBox="0 0 720 284" fill-rule="evenodd" aria-hidden="true">
       {Object.entries(paths).map(([code, d]) => <path data-reader-country={code} d={d} />)}
@@ -26,8 +25,8 @@ import paths from "../data/analytics/world-paths.json";
   </section>
 )}
 <style>
-  .reader-map { max-width: 54rem; margin: 2.6rem auto 0; padding: 1.25rem clamp(1rem,4vw,2rem); border: 1px solid var(--border); border-radius: 1rem; }
-  .reader-map h2 { margin: .15rem 0 .45rem; }
+  .reader-map { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .reader-map h3 { margin: .15rem 0 .45rem; }
   .reader-map p { margin: .3rem 0; }
   .reader-map svg { display: block; width: 100%; height: auto; margin: .75rem 0 .35rem; border-radius: .65rem; background: #101b2b; }
   .reader-map path { fill: var(--country-fill, #344255); stroke: #101b2b; stroke-width: .55; }

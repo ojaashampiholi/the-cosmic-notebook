@@ -7,7 +7,7 @@ const fixture = statsPreview ? {
   startedOn: new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10),
   today: new Date().toISOString().slice(0, 10),
   generatedAt: new Date().toISOString(),
-  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : 1284, today: 23 } },
+  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : path.includes("/posts/") || path.includes("/guides/") ? 128 : 1284, today: path.endsWith("/archives/") ? 9 : 23 } },
   geography: {
     through: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
     countries: [{ code: "IN", count: 94 }, { code: "US", count: 41 }, { code: "GB", count: 20 }, { code: "AU", count: 12 }],
@@ -44,17 +44,32 @@ const fixture = statsPreview ? {
         const sample = data.sample ? "Sample · " : "";
         const freshToday = data.today === new Date().toISOString().slice(0, 10);
         const generated = new Date(data.generatedAt);
-        const updated = Number.isFinite(generated.getTime()) ? ` (updated ${generated.toISOString().slice(0, 16).replace("T", " ")} UTC)` : "";
+        const elapsed = Math.max(0, Math.floor((Date.now() - generated.getTime()) / 60000));
+        const updateLabel = !Number.isFinite(elapsed) ? "" : elapsed < 2 ? "Updated just now"
+          : elapsed < 60 ? `Updated ${elapsed} min ago`
+          : elapsed < 1440 ? `Updated ${Math.floor(elapsed / 60)} h ago`
+          : `Updated ${Math.floor(elapsed / 1440)}d ago`;
+        const stamp = [`Tracking since ${displayDate(data.startedOn)}`, updateLabel, "Daily counts use UTC"].filter(Boolean).join(" · ");
+        const atlas = document.querySelector("[data-reader-atlas]");
         for (const element of document.querySelectorAll("[data-reader-counter]")) {
           if (!validCount(values?.all)) continue;
-          const daily = element.querySelector("[data-reader-today]");
-          if (daily && freshToday && validCount(values.today)) {
-            daily.textContent = `${sample}${format.format(values.today)} visits today (UTC)`;
-            daily.hidden = false;
+          const all = element.querySelector("[data-reader-all]");
+          if (element.dataset.counterMode === "article") {
+            all.textContent = `${sample}${format.format(values.all)} ${values.all === 1 ? "visit" : "visits"}`;
+          } else {
+            const badge = element.querySelector("[data-reader-sample]");
+            if (badge && data.sample) badge.hidden = false;
+            const daily = element.querySelector("[data-reader-today]");
+            if (daily && freshToday && validCount(values.today)) {
+              daily.querySelector("strong").textContent = format.format(values.today);
+              daily.hidden = false;
+            }
+            all.querySelector("strong").textContent = format.format(values.all);
+            const detail = element.querySelector("[data-reader-stamp]");
+            if (detail) detail.textContent = stamp;
           }
-          element.querySelector("[data-reader-all]").textContent =
-            `${!daily || daily.hidden ? sample : ""}${format.format(values.all)} visits since ${displayDate(data.startedOn)}${updated}`;
           element.hidden = false;
+          if (atlas && element.dataset.counterMode === "atlas") atlas.hidden = false;
         }
         const map = document.querySelector("[data-reader-map]");
         const geo = data.geography;
@@ -81,6 +96,7 @@ const fixture = statsPreview ? {
         map.querySelector("[data-reader-map-caption]").textContent =
           `${sample}Recorded visits by country in the 30 days through ${displayDate(geo.through)} (UTC).`;
         map.hidden = false;
+        if (atlas) atlas.hidden = false;
       }
       if (fixture) render(fixture);
       else fetch(dataHref).then((res) => res.ok ? res.json() : null).then(render).catch(() => {});

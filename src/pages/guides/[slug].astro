@@ -48,9 +48,8 @@ const jsonLd = {
     <header>
       <p class="eyebrow">Astronomy guide</p>
       <h1>{guide.title}</h1>
-      <p class="byline">By <a rel="author" href={withBase("about/")}>{SITE_AUTHOR}</a> · <a href="#sources">Sources</a></p>
+      <p class="byline">By <a rel="author" href={withBase("about/")}>{SITE_AUTHOR}</a> · <a href="#sources">Sources</a> <ReaderCounter mode="article" /></p>
       <p class="guide-lede">{guide.summary}</p>
-      <ReaderCounter />
     </header>
     <GuideDiagram slug={guide.slug} diagram={guide.diagram} />
     {guide.sections.map(({heading, paragraphs}) => (

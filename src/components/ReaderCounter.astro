@@ -1,14 +1,39 @@
 ---
 import { showReaderStats } from "../lib/reader-stats";
-const { today = false } = Astro.props;
+interface Props {
+  mode: "home" | "archive" | "article" | "atlas";
+}
+const { mode } = Astro.props;
 ---
-{showReaderStats && (
-  <p class="reader-counter" data-reader-counter data-pagefind-ignore hidden>
-    {today && <span data-reader-today hidden></span>}
-    <span data-reader-all></span>
-  </p>
-)}
+{showReaderStats && (mode === "article" ? (
+  <span class="byline-visits" data-reader-counter data-counter-mode="article" data-pagefind-ignore hidden>
+    <span aria-hidden="true">·</span> <span data-reader-all></span>
+  </span>
+) : (
+  <div class:list={["reader-counter", mode === "atlas" && "atlas-counter"]} data-reader-counter data-counter-mode={mode} data-pagefind-ignore hidden>
+    <p class="counter-line">
+      <span class="counter-sample" data-reader-sample hidden>Sample</span>
+      <span class="metric" data-reader-today hidden><strong></strong> <span>{mode === "atlas" ? "Visits today" : "today"}</span></span>
+      <span class="metric" data-reader-all><strong></strong> <span>{mode === "atlas" ? "All-time homepage visits" : "all time"}</span></span>
+      {mode === "home" && <a href="#reader-atlas">Reader Atlas <span aria-hidden="true">↓</span></a>}
+    </p>
+    {mode === "archive" && <details class="counter-details"><summary>Stats details</summary><p data-reader-stamp></p></details>}
+    {mode === "atlas" && <p class="counter-stamp" data-reader-stamp></p>}
+  </div>
+))}
 <style>
-  .reader-counter { margin: .65rem 0; color: var(--text-muted); font: .81rem/1.55 system-ui, sans-serif; }
-  [data-reader-today]:not([hidden])::after { content: " · "; margin: 0 .2rem; }
+  .byline-visits { white-space: nowrap; }
+  .byline-visits > span:first-child { margin-inline: .18rem; }
+  .reader-counter { margin: .65rem 0; color: var(--text-muted); font: .84rem/1.55 system-ui, sans-serif; }
+  .counter-line { margin: 0; display: flex; flex-wrap: wrap; gap: .18rem .75rem; align-items: baseline; font: inherit; }
+  .counter-line strong { color: var(--heading); font-variant-numeric: tabular-nums; }
+  .counter-line a { text-underline-offset: .19em; margin-inline-start: .1rem; }
+  .counter-sample { border: 1px solid var(--border); border-radius: .35rem; padding: 0 .3rem; font-size: .72rem; }
+  .counter-details { font-size: .76rem; margin-top: .25rem; }
+  .counter-details summary { cursor: pointer; width: fit-content; }
+  .counter-details p, .counter-stamp { margin: .3rem 0 0; font: .76rem/1.55 system-ui, sans-serif; }
+  .atlas-counter { margin: .85rem 0 1.15rem; }
+  .atlas-counter .counter-line { column-gap: clamp(1.4rem, 5vw, 2.75rem); row-gap: .55rem; }
+  .atlas-counter .counter-line .metric strong { display: block; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.15; }
+  .atlas-counter .counter-sample:not([hidden]) { width: fit-content; }
 </style>

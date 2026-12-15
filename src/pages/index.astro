@@ -1,5 +1,5 @@
 ---
-import ReaderMap from "../components/ReaderMap.astro";
+import ReaderAtlas from "../components/ReaderAtlas.astro";
 import ReaderCounter from "../components/ReaderCounter.astro";
 import { getCollection } from "astro:content";
 import { guideIndexHref } from "../lib/guides.ts";
@@ -60,7 +60,7 @@ const topicCounts = new Map(
       </a>
     </nav>
     <NewSinceLastVisit />
-  <ReaderCounter today />
+    <ReaderCounter mode="home" />
   </header>
 
   <ReadingTrailFeature posts={posts} />
@@ -193,7 +193,7 @@ const topicCounts = new Map(
       </div>
     </div>
   </section>
-  <ReaderMap />
+  <ReaderAtlas />
 </BaseLayout>
 
 <script>
