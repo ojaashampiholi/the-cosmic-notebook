@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "status": "frozen",
-  "stage": "discovery_frozen",
+  "status": "verified",
+  "stage": "verified",
   "outcome": null,
   "workingTitle": "A hot-dust clock links quasar activity to disappearing galactic dust",
   "intendedFilename": "2026-12-15_galaxies_quasar-hot-dust-clock.json",
@@ -26,6 +26,7 @@
       "url": "https://arxiv.org/abs/2612.22524"
     }
   ],
+  "sourceStatus": "The accepted paper's full arXiv text, methods, robustness tests and caveats were read. Its own measurements directly support the note; separate corroboration was unnecessary for reporting this result.",
   "image": {
     "status": "skipped",
     "id": null,
