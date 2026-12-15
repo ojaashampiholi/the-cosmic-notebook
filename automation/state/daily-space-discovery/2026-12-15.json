@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "status": "committed",
-  "stage": "content_committed",
-  "outcome": null,
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "A hot-dust clock links quasar activity to disappearing galactic dust",
   "intendedFilename": "2026-12-15_galaxies_quasar-hot-dust-clock.json",
   "topic": "Galaxies & Galactic Evolution",
@@ -41,12 +41,12 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "c1c3d0849ab71f65c988db900fc3eaee9787eb25",
-  "deploymentRunId": null,
-  "liveUrl": null,
+  "deploymentRunId": 49544160373,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-15_galaxies_quasar-hot-dust-clock/",
   "recovery": {
     "status": "clean",
     "lastError": null
