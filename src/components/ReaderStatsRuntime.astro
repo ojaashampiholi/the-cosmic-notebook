@@ -1,5 +1,6 @@
 ---
 import { statsEnabled, statsPreview } from "../lib/reader-stats";
+import visitBands from "../data/analytics/country-bands.json";
 import { withBase } from "../lib/site.ts";
 const { path } = Astro.props;
 const fixture = statsPreview ? {
@@ -16,7 +17,7 @@ const fixture = statsPreview ? {
 } : null;
 ---
 {(statsEnabled || statsPreview) && (
-  <script is:inline define:vars={{ path, statsEnabled, fixture, dataHref: withBase("reader-stats.json") }}>
+  <script is:inline define:vars={{ path, statsEnabled, fixture, visitBands, dataHref: withBase("reader-stats.json") }}>
     (() => {
       const production = location.origin === "https://ojaashampiholi.github.io"
         && location.pathname.startsWith("/the-cosmic-notebook/");
@@ -62,7 +63,12 @@ const fixture = statsPreview ? {
         if (!rows.length) return;
         const list = map.querySelector("[data-reader-country-list]");
         for (const { code, count } of rows) {
-          map.querySelector(`[data-reader-country="${code}"]`)?.setAttribute("data-shaded", "");
+          const band = visitBands.findLast(({ min }) => count >= min);
+          const shape = map.querySelector(`[data-reader-country="${code}"]`);
+          if (band && shape) {
+            shape.style.setProperty("--country-fill", band.color);
+            shape.dataset.visitBand = String(band.min);
+          }
           const entry = document.createElement("li");
           entry.textContent = `${region.of(code)}: ${format.format(count)}`;
           list.append(entry);

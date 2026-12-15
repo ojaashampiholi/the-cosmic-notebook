@@ -1,5 +1,6 @@
 ---
 import { showReaderStats } from "../lib/reader-stats";
+import visitBands from "../data/analytics/country-bands.json";
 import paths from "../data/analytics/world-paths.json";
 ---
 {showReaderStats && (
@@ -10,7 +11,13 @@ import paths from "../data/analytics/world-paths.json";
     <svg viewBox="0 0 720 284" fill-rule="evenodd" aria-hidden="true">
       {Object.entries(paths).map(([code, d]) => <path data-reader-country={code} d={d} />)}
     </svg>
-    <p class="legend"><span aria-hidden="true">■</span> Countries with at least five recorded visits</p>
+    <div class="map-key">
+      <p>Recorded visits</p>
+      <ul class="legend" aria-label="Map colour scale">
+        {visitBands.map(({ label, color }) => <li><span aria-hidden="true" style={{ backgroundColor: color }}></span>{label}</li>)}
+      </ul>
+      <p class="map-note">Grey: fewer than five visits or no disclosed data.</p>
+    </div>
     <details>
       <summary>View the country list</summary>
       <ul data-reader-country-list></ul>
@@ -23,10 +30,13 @@ import paths from "../data/analytics/world-paths.json";
   .reader-map h2 { margin: .15rem 0 .45rem; }
   .reader-map p { margin: .3rem 0; }
   .reader-map svg { display: block; width: 100%; height: auto; margin: .75rem 0 .35rem; border-radius: .65rem; background: #101b2b; }
-  .reader-map path { fill: #344255; stroke: #101b2b; stroke-width: .55; }
-  .reader-map path[data-shaded] { fill: #92d5ed; }
-  .reader-map .legend span { color: #92d5ed; }
-  .reader-map .legend, .reader-map small, .reader-map summary { color: var(--text-muted); font: .82rem/1.55 system-ui, sans-serif; }
+  .reader-map path { fill: var(--country-fill, #344255); stroke: #101b2b; stroke-width: .55; }
+  .reader-map .map-key { font: .82rem/1.55 system-ui, sans-serif; }
+  .reader-map .map-key > p:first-child { color: var(--heading); font-weight: 600; }
+  .reader-map .legend { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .25rem .85rem; margin: .35rem 0; }
+  .reader-map .legend li { display: inline-flex; gap: .32rem; align-items: center; color: var(--heading); }
+  .reader-map .legend span { width: .8rem; height: .72rem; border-radius: 2px; }
+  .reader-map .map-note, .reader-map small, .reader-map summary { color: var(--text-muted); font: .82rem/1.55 system-ui, sans-serif; }
   .reader-map details { margin: .45rem 0; }
   .reader-map summary { cursor: pointer; }
   .reader-map li { font: .84rem/1.6 system-ui, sans-serif; }
