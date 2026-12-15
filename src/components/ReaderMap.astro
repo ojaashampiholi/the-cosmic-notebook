@@ -1,0 +1,33 @@
+---
+import { showReaderStats } from "../lib/reader-stats";
+import paths from "../data/analytics/world-paths.json";
+---
+{showReaderStats && (
+  <section class="reader-map" data-reader-map data-pagefind-ignore hidden aria-labelledby="reader-map-title">
+    <p class="eyebrow">The Notebook's readers</p>
+    <h2 id="reader-map-title">Where readers are</h2>
+    <p data-reader-map-caption></p>
+    <svg viewBox="0 0 720 284" fill-rule="evenodd" aria-hidden="true">
+      {Object.entries(paths).map(([code, d]) => <path data-reader-country={code} d={d} />)}
+    </svg>
+    <p class="legend"><span aria-hidden="true">■</span> Countries with at least five recorded visits</p>
+    <details>
+      <summary>View the country list</summary>
+      <ul data-reader-country-list></ul>
+    </details>
+    <small>Locations are approximate. Map: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>.</small>
+  </section>
+)}
+<style>
+  .reader-map { max-width: 54rem; margin: 2.6rem auto 0; padding: 1.25rem clamp(1rem,4vw,2rem); border: 1px solid var(--border); border-radius: 1rem; }
+  .reader-map h2 { margin: .15rem 0 .45rem; }
+  .reader-map p { margin: .3rem 0; }
+  .reader-map svg { display: block; width: 100%; height: auto; margin: .75rem 0 .35rem; border-radius: .65rem; background: #101b2b; }
+  .reader-map path { fill: #344255; stroke: #101b2b; stroke-width: .55; }
+  .reader-map path[data-shaded] { fill: #92d5ed; }
+  .reader-map .legend span { color: #92d5ed; }
+  .reader-map .legend, .reader-map small, .reader-map summary { color: var(--text-muted); font: .82rem/1.55 system-ui, sans-serif; }
+  .reader-map details { margin: .45rem 0; }
+  .reader-map summary { cursor: pointer; }
+  .reader-map li { font: .84rem/1.6 system-ui, sans-serif; }
+</style>

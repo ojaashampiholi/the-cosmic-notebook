@@ -1,4 +1,5 @@
 ---
+import ReaderCounter from "../../components/ReaderCounter.astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import GuideDiagram from "../../components/GuideDiagram.astro";
@@ -49,6 +50,7 @@ const jsonLd = {
       <h1>{guide.title}</h1>
       <p class="byline">By <a rel="author" href={withBase("about/")}>{SITE_AUTHOR}</a> · <a href="#sources">Sources</a></p>
       <p class="guide-lede">{guide.summary}</p>
+      <ReaderCounter />
     </header>
     <GuideDiagram slug={guide.slug} diagram={guide.diagram} />
     {guide.sections.map(({heading, paragraphs}) => (

@@ -1,4 +1,5 @@
 ---
+import ReaderCounter from "../components/ReaderCounter.astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NotebookCard from "../components/NotebookCard.astro";
@@ -49,6 +50,7 @@ const topicCounts = new Map(
     Notes that have moved beyond the latest ten discoveries, kept here for
     readers who want to keep exploring.
   </p>
+  <ReaderCounter today />
   <a class="archive-search-link" href={withBase("search/")}>Search all notes</a>
 
   <section class="topic-filter-section" data-archive-browser>

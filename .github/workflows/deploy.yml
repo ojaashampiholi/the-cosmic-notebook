@@ -6,6 +6,13 @@ on:
       - main
   pull_request:
   workflow_dispatch:
+    inputs:
+      refresh_reader_stats:
+        description: Refresh reader stats and publish the result (main only)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 */2 * * *"
 
 permissions:
   contents: read
@@ -17,6 +24,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'schedule' || vars.PUBLIC_READER_STATS_ENABLED == 'true'
     runs-on: ubuntu-latest
 
     steps:
@@ -40,8 +48,28 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test reader stats
+        run: node --test scripts/reader-stats.test.mjs
+
       - name: Build Astro site
+        env:
+          PUBLIC_READER_STATS_ENABLED: ${{ github.ref == 'refs/heads/main' && vars.PUBLIC_READER_STATS_ENABLED == 'true' && 'true' || 'false' }}
         run: npm run build
+
+      - name: Fetch aggregate reader stats
+        if: github.ref == 'refs/heads/main' && vars.PUBLIC_READER_STATS_ENABLED == 'true'
+        env:
+          GOATCOUNTER_STATS_TOKEN: ${{ secrets.GOATCOUNTER_STATS_TOKEN }}
+          GOATCOUNTER_START_DATE: ${{ vars.GOATCOUNTER_START_DATE }}
+        run: |
+          if ! node scripts/refresh-reader-stats.mjs; then
+            if [[ "${{ github.event_name }}" == "push" ]]; then
+              echo "::warning::Reader stats unavailable; publishing the notes without counters."
+            else
+              echo "::error::Reader stats refresh failed; leaving the deployed site unchanged."
+              exit 1
+            fi
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
@@ -52,7 +80,7 @@ jobs:
           path: ./dist
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (vars.PUBLIC_READER_STATS_ENABLED == 'true' && (github.event_name == 'schedule' || inputs.refresh_reader_stats == true)))
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -72,21 +100,21 @@ jobs:
       # Runs only after a successful production deploy. continue-on-error keeps
       # a missed ping from failing the Pages publish.
       - name: Checkout repository for IndexNow
-        if: steps.deployment.outcome == 'success'
+        if: steps.deployment.outcome == 'success' && github.event_name == 'push'
         continue-on-error: true
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
       - name: Set up Node.js for IndexNow
-        if: steps.deployment.outcome == 'success'
+        if: steps.deployment.outcome == 'success' && github.event_name == 'push'
         continue-on-error: true
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: 22
 
       - name: Ping IndexNow
-        if: steps.deployment.outcome == 'success'
+        if: steps.deployment.outcome == 'success' && github.event_name == 'push'
         continue-on-error: true
         env:
           INDEXNOW_BEFORE: ${{ github.event.before }}

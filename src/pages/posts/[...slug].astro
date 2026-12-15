@@ -1,4 +1,5 @@
 ---
+import ReaderCounter from "../../components/ReaderCounter.astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import GuideLinks from "../../components/GuideLinks.astro";
@@ -213,6 +214,7 @@ const breadcrumbJsonLd = {
         <span aria-hidden="true">·</span>
         <a href="#sources">Sources</a>
       </p>
+      <ReaderCounter />
     </header>
 
     <p class="note-lede">{post.data.excerpt}</p>

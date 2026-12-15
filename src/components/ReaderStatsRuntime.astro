@@ -1,0 +1,83 @@
+---
+import { statsEnabled, statsPreview } from "../lib/reader-stats";
+import { withBase } from "../lib/site.ts";
+const { path } = Astro.props;
+const fixture = statsPreview ? {
+  startedOn: "2026-12-16",
+  today: new Date().toISOString().slice(0, 10),
+  generatedAt: new Date().toISOString(),
+  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : 1284, today: 23 } },
+  geography: {
+    through: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
+    countries: [{ code: "IN", count: 94 }, { code: "US", count: 41 }, { code: "GB", count: 20 }, { code: "AU", count: 12 }],
+    other: 8,
+  },
+  sample: true,
+} : null;
+---
+{(statsEnabled || statsPreview) && (
+  <script is:inline define:vars={{ path, statsEnabled, fixture, dataHref: withBase("reader-stats.json") }}>
+    (() => {
+      const production = location.origin === "https://ojaashampiholi.github.io"
+        && location.pathname.startsWith("/the-cosmic-notebook/");
+      if (statsEnabled && !production) return;
+      if (statsEnabled) {
+        const tracker = document.createElement("script");
+        tracker.async = true;
+        tracker.src = "https://gc.zgo.at/count.js";
+        tracker.dataset.goatcounter = "https://cosmic-notebook.goatcounter.com/count";
+        tracker.dataset.goatcounterSettings = JSON.stringify({ path, referrer: "", title: "", allow_local: false });
+        tracker.referrerPolicy = "no-referrer";
+        document.head.append(tracker);
+      }
+      const displayDate = (day) => new Intl.DateTimeFormat("en-GB", {
+        timeZone: "UTC", day: "numeric", month: "short", year: "numeric",
+      }).format(new Date(day + "T00:00:00Z"));
+      const format = new Intl.NumberFormat("en-IN");
+      const region = new Intl.DisplayNames(["en"], { type: "region" });
+      const validCount = (n) => Number.isSafeInteger(n) && n >= 0;
+      const validDate = (day) => /^\d{4}-\d\d-\d\d$/.test(day) && Number.isFinite(Date.parse(day));
+      function render(data) {
+        if (!data || !validDate(data.startedOn) || (!data.sample && data.version !== 1)) return;
+        const values = data.pages?.[path];
+        const sample = data.sample ? "Sample · " : "";
+        const freshToday = data.today === new Date().toISOString().slice(0, 10);
+        const generated = new Date(data.generatedAt);
+        const updated = Number.isFinite(generated.getTime()) ? ` (updated ${generated.toISOString().slice(0, 16).replace("T", " ")} UTC)` : "";
+        for (const element of document.querySelectorAll("[data-reader-counter]")) {
+          if (!validCount(values?.all)) continue;
+          const daily = element.querySelector("[data-reader-today]");
+          if (daily && freshToday && validCount(values.today)) {
+            daily.textContent = `${sample}${format.format(values.today)} visits today (UTC)`;
+            daily.hidden = false;
+          }
+          element.querySelector("[data-reader-all]").textContent =
+            `${!daily || daily.hidden ? sample : ""}${format.format(values.all)} visits since ${displayDate(data.startedOn)}${updated}`;
+          element.hidden = false;
+        }
+        const map = document.querySelector("[data-reader-map]");
+        const geo = data.geography;
+        if (!map || !geo || !Array.isArray(geo.countries) || !validDate(geo.through)) return;
+        const rows = geo.countries.filter(({ code, count }) => /^[A-Z]{2}$/.test(code) && validCount(count) && count >= 5);
+        if (!rows.length) return;
+        const list = map.querySelector("[data-reader-country-list]");
+        for (const { code, count } of rows) {
+          map.querySelector(`[data-reader-country="${code}"]`)?.setAttribute("data-shaded", "");
+          const entry = document.createElement("li");
+          entry.textContent = `${region.of(code)}: ${format.format(count)}`;
+          list.append(entry);
+        }
+        if (validCount(geo.other) && geo.other >= 5) {
+          const entry = document.createElement("li");
+          entry.textContent = `Other or unknown: ${format.format(geo.other)}`;
+          list.append(entry);
+        }
+        map.querySelector("[data-reader-map-caption]").textContent =
+          `${sample}Recorded visits by country in the 30 days through ${displayDate(geo.through)} (UTC).`;
+        map.hidden = false;
+      }
+      if (fixture) render(fixture);
+      else fetch(dataHref).then((res) => res.ok ? res.json() : null).then(render).catch(() => {});
+    })();
+  </script>
+)}

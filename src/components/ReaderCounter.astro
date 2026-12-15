@@ -1,0 +1,14 @@
+---
+import { showReaderStats } from "../lib/reader-stats";
+const { today = false } = Astro.props;
+---
+{showReaderStats && (
+  <p class="reader-counter" data-reader-counter data-pagefind-ignore hidden>
+    {today && <span data-reader-today hidden></span>}
+    <span data-reader-all></span>
+  </p>
+)}
+<style>
+  .reader-counter { margin: .65rem 0; color: var(--text-muted); font: .81rem/1.55 system-ui, sans-serif; }
+  [data-reader-today]:not([hidden])::after { content: " · "; margin: 0 .2rem; }
+</style>
