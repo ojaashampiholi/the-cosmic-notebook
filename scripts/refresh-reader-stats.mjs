@@ -13,7 +13,10 @@ export async function compileStats({ request, startedOn, now = new Date(), allow
   const day = now.toISOString().slice(0, 10);
   if (startedOn > day) throw new Error("Tracking start date is in the future");
   const start = startedOn + "T00:00:00Z";
-  const end = now.toISOString();
+  const boundary = Date.parse(day + "T00:00:00Z");
+  const reportDate = iso(boundary - DAY).slice(0, 10);
+  const hasReport = reportDate >= startedOn;
+  const end = iso(boundary - 1);
   const loadHits = async (rangeStart) => {
     const result = new Map();
     const exclude = [];
@@ -32,17 +35,16 @@ export async function compileStats({ request, startedOn, now = new Date(), allow
     }
     throw new Error("GoatCounter pagination limit exceeded");
   };
-  const all = await loadHits(start);
-  // GoatCounter groups by whole UTC hours. Query UTC calendar days rather than
-  // pretending its hour bins can be split at the half-hour IST boundary.
-  const today = end.slice(0, 10);
-  const daily = await loadHits(today + "T00:00:00Z");
+  // Both counters end at the same completed UTC day. Nothing from the
+  // in-progress day is published, including on a manual refresh.
+  const all = hasReport ? await loadHits(start) : new Map();
+  const daily = hasReport ? await loadHits(reportDate + "T00:00:00Z") : new Map();
   const pages = Object.fromEntries([...allowedPaths].sort().map(path => [path, {
     all: all.get(path) ?? 0,
-    today: daily.get(path) ?? 0,
+    daily: daily.get(path) ?? 0,
   }]));
   // Freeze the 30-day window between daily refreshes; never expose same-day geography.
-  const geoEnd = Date.parse(today + "T00:00:00Z");
+  const geoEnd = boundary;
   const geoStart = Math.max(geoEnd - 30 * DAY, Date.parse(start));
   const countryCounts = new Map();
   let other = 0;
@@ -66,7 +68,7 @@ export async function compileStats({ request, startedOn, now = new Date(), allow
     else countries.push({ code, count });
   }
   countries.sort((a, b) => b.count - a.count || a.code.localeCompare(b.code));
-  return { version: 1, generatedAt: end, startedOn, today, pages, geography: { through: iso(geoEnd - DAY).slice(0, 10), countries, ...(other >= 5 ? { other } : {}) } };
+  return { version: 2, generatedAt: now.toISOString(), startedOn, reportDate: hasReport ? reportDate : null, pages, geography: { through: iso(geoEnd - DAY).slice(0, 10), countries, ...(other >= 5 ? { other } : {}) } };
 }
 
 export function makeRequest(token, fetcher = fetch) {

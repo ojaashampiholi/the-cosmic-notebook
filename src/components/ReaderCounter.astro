@@ -13,12 +13,12 @@ const { mode } = Astro.props;
   <div class:list={["reader-counter", mode === "atlas" && "atlas-counter"]} data-reader-counter data-counter-mode={mode} data-pagefind-ignore hidden>
     <p class="counter-line">
       <span class="counter-sample" data-reader-sample hidden>Sample</span>
-      <span class="metric" data-reader-today hidden><strong></strong><span>{mode === "atlas" ? "Visits today" : " today"}</span></span>
-      <span class="metric" data-reader-all><strong></strong><span>{mode === "atlas" ? "All-time homepage visits" : " all time"}</span></span>
+      <span class="metric" data-reader-daily hidden><strong></strong><span>{mode === "atlas" ? "Daily visitors" : " daily visitors"}</span></span>
+      <span class="metric" data-reader-all><strong></strong><span>{mode === "atlas" ? "Overall visitors" : " overall visitors"}</span></span>
       {mode === "home" && <a href="#reader-atlas">Reader Atlas <span aria-hidden="true">↓</span></a>}
     </p>
-    {mode === "archive" && <details class="counter-details"><summary>Stats details</summary><p data-reader-stamp></p></details>}
-    {mode === "atlas" && <p class="counter-stamp" data-reader-stamp></p>}
+    {mode === "archive" && <details class="counter-details"><summary>Stats details</summary><p data-reader-stamp></p><p>Counts represent recorded visits, not unique people across days.</p></details>}
+    {mode === "atlas" && <details class="counter-details"><summary>Stats details</summary><p data-reader-stamp></p><p>Counts represent recorded visits, not unique people across days.</p></details>}
   </div>
 ))}
 <style>

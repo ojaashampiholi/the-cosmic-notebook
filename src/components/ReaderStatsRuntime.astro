@@ -5,9 +5,9 @@ import { withBase } from "../lib/site.ts";
 const { path } = Astro.props;
 const fixture = statsPreview ? {
   startedOn: new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10),
-  today: new Date().toISOString().slice(0, 10),
+  reportDate: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
   generatedAt: new Date().toISOString(),
-  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : path.includes("/posts/") || path.includes("/guides/") ? 128 : 1284, today: path.endsWith("/archives/") ? 9 : 23 } },
+  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : path.includes("/posts/") || path.includes("/guides/") ? 128 : 1284, daily: path.endsWith("/archives/") ? 9 : 23 } },
   geography: {
     through: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
     countries: [{ code: "IN", count: 94 }, { code: "US", count: 41 }, { code: "GB", count: 20 }, { code: "AU", count: 12 }],
@@ -39,17 +39,16 @@ const fixture = statsPreview ? {
       const validCount = (n) => Number.isSafeInteger(n) && n >= 0;
       const validDate = (day) => /^\d{4}-\d\d-\d\d$/.test(day) && Number.isFinite(Date.parse(day));
       function render(data) {
-        if (!data || !validDate(data.startedOn) || (!data.sample && data.version !== 1)) return;
+        if (!data || !validDate(data.startedOn) || !validDate(data.reportDate) || (!data.sample && data.version !== 2)) return;
         const values = data.pages?.[path];
         const sample = data.sample ? "Sample · " : "";
-        const freshToday = data.today === new Date().toISOString().slice(0, 10);
         const generated = new Date(data.generatedAt);
         const elapsed = Math.max(0, Math.floor((Date.now() - generated.getTime()) / 60000));
         const updateLabel = !Number.isFinite(elapsed) ? "" : elapsed < 2 ? "Updated just now"
           : elapsed < 60 ? `Updated ${elapsed} min ago`
           : elapsed < 1440 ? `Updated ${Math.floor(elapsed / 60)} h ago`
           : `Updated ${Math.floor(elapsed / 1440)}d ago`;
-        const stamp = [`Tracking since ${displayDate(data.startedOn)}`, updateLabel, "Daily counts use UTC"].filter(Boolean).join(" · ");
+        const stamp = [`Daily: ${displayDate(data.reportDate)} (UTC)`, `Overall begins ${displayDate(data.startedOn)}`, updateLabel].filter(Boolean).join(" · ");
         const atlas = document.querySelector("[data-reader-atlas]");
         for (const element of document.querySelectorAll("[data-reader-counter]")) {
           if (!validCount(values?.all)) continue;
@@ -59,9 +58,9 @@ const fixture = statsPreview ? {
           } else {
             const badge = element.querySelector("[data-reader-sample]");
             if (badge && data.sample) badge.hidden = false;
-            const daily = element.querySelector("[data-reader-today]");
-            if (daily && freshToday && validCount(values.today)) {
-              daily.querySelector("strong").textContent = format.format(values.today);
+            const daily = element.querySelector("[data-reader-daily]");
+            if (daily && validCount(values.daily)) {
+              daily.querySelector("strong").textContent = format.format(values.daily);
               daily.hidden = false;
             }
             all.querySelector("strong").textContent = format.format(values.all);
