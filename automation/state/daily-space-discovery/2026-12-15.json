@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "status": "draft_validated",
-  "stage": "draft_validated",
+  "status": "committed",
+  "stage": "content_committed",
   "outcome": null,
   "workingTitle": "A hot-dust clock links quasar activity to disappearing galactic dust",
   "intendedFilename": "2026-12-15_galaxies_quasar-hot-dust-clock.json",
@@ -40,11 +40,11 @@
     "imagesCheck": "not_applicable",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": "pending",
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "c1c3d0849ab71f65c988db900fc3eaee9787eb25",
   "deploymentRunId": null,
   "liveUrl": null,
   "recovery": {
