@@ -6,6 +6,7 @@ const currentPath = Astro.url.pathname.replace(/\/?$/, "/");
 const homeHref = withBase();
 const archiveHref = withBase("archives/");
 const topicsHref = withBase("topics/");
+const guidesHref = withBase("guides/");
 const aboutHref = withBase("about/");
 
 function isCurrent(href: string, prefix = false) {
@@ -52,6 +53,13 @@ function isCurrent(href: string, prefix = false) {
       aria-current={isCurrent(topicsHref, true) ? "page" : undefined}
     >
       Topics
+    </a>
+    <a
+      href={guidesHref}
+      class:list={{ "is-active": isCurrent(guidesHref, true) }}
+      aria-current={isCurrent(guidesHref) ? "page" : isCurrent(guidesHref, true) ? "location" : undefined}
+    >
+      Guides
     </a>
     <a
       href={aboutHref}
@@ -241,12 +249,16 @@ function isCurrent(href: string, prefix = false) {
     }
 
     .site-nav {
-      gap: 4px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 3px;
       width: 100%;
+      max-width: 24rem;
     }
 
     .site-nav a {
-      padding: 4px 8px;
+      padding: 4px 0;
+      letter-spacing: 0.01em;
       white-space: nowrap;
     }
 
