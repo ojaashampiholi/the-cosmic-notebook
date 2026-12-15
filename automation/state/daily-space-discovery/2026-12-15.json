@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "status": "verified",
-  "stage": "verified",
+  "status": "draft_validated",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A hot-dust clock links quasar activity to disappearing galactic dust",
   "intendedFilename": "2026-12-15_galaxies_quasar-hot-dust-clock.json",
@@ -35,11 +35,11 @@
     "reason": "The rolling ten retains six illustrated notes without an image, and the accessible paper uses arXiv's non-exclusive distribution license rather than a reusable open-image license."
   },
   "validation": {
-    "bodyWords": null,
-    "json": "pending",
+    "bodyWords": 566,
+    "json": "passed",
     "imagesCheck": "not_applicable",
-    "build": "pending",
-    "humanizerGate": "pending",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": "pending",
     "deployment": "pending",
     "liveHttp": null
