@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "status": "frozen",
+  "stage": "discovery_frozen",
+  "outcome": null,
+  "workingTitle": "A hot-dust clock links quasar activity to disappearing galactic dust",
+  "intendedFilename": "2026-12-15_galaxies_quasar-hot-dust-clock.json",
+  "topic": "Galaxies & Galactic Evolution",
+  "publicationDate": "2026-12-14",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Accepted for publication in The Astrophysical Journal Letters; arXiv preprint posted 2026-12-14",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.22524",
+    "https://arxiv.org/html/2612.22524v1"
+  ],
+  "coreFacts": [
+    "The study analyzes 25,886 luminous unobscured quasars for optical [O II] star-formation measurements and 3,983 quasars for stacked far-infrared measurements.",
+    "The authors rank quasars by circumnuclear hot-dust covering factor after removing mean trends with redshift, luminosity and black-hole mass; the rank is a statistical evolutionary coordinate, not a calibrated age.",
+    "Far-infrared-inferred star formation declines by a factor of about six along the sequence while the hosts remain actively star-forming at tens to hundreds of solar masses per year.",
+    "The inferred visual attenuation of star-forming regions falls below the normal-galaxy relation, with a deficit reaching about 1.3 magnitudes at the lowest hot-dust covering factors.",
+    "The growing attenuation deficit is most naturally explained by quasar feedback removing or destroying dust, but the star-formation decline alone does not prove quenching and may partly reflect changing gas supply."
+  ],
+  "sources": [
+    {
+      "label": "Wu et al., accepted Astrophysical Journal Letters paper",
+      "url": "https://arxiv.org/abs/2612.22524"
+    }
+  ],
+  "image": {
+    "status": "skipped",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": "The rolling ten retains six illustrated notes without an image, and the accessible paper uses arXiv's non-exclusive distribution license rather than a reusable open-image license."
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": "pending",
+    "imagesCheck": "not_applicable",
+    "build": "pending",
+    "humanizerGate": "pending",
+    "readBack": "pending",
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
