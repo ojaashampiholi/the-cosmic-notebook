@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { BASE, compileStats, makeRequest } from "./refresh-reader-stats.mjs";
+import { BASE, compileStats, makeRequest, verifyStatsAccess } from "./refresh-reader-stats.mjs";
 
 const article = BASE + "posts/first-note/";
 const archive = BASE + "archives/";
@@ -48,4 +48,20 @@ test("malformed or failed data is not published as zero", async () => {
     return { ok: false, status: 403 };
   });
   await assert.rejects(request("hits", {}), /403/);
+});
+
+test("preflight reads page and country stats on launch day without writing anything", async () => {
+  const calls = [];
+  await verifyStatsAccess(async (endpoint, params) => {
+    calls.push(endpoint);
+    assert.deepEqual(params, { start: "2026-12-17T00:00:00.000Z", end: "2026-12-17T23:59:59.999Z", limit: 1 });
+    return endpoint === "hits" ? { hits: null, total: 0, more: false } : { stats: null, more: false };
+  }, now);
+  assert.deepEqual(calls, ["hits", "locations"]);
+});
+
+test("preflight rejects unauthorized keys and malformed stats", async () => {
+  const denied = makeRequest("not-a-key", async () => ({ ok: false, status: 403 }));
+  await assert.rejects(verifyStatsAccess(denied, now), /403/);
+  await assert.rejects(verifyStatsAccess(async () => ({ hits: [], more: false }), now), /country stats/);
 });

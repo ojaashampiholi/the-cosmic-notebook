@@ -16,21 +16,15 @@ const fixture = statsPreview ? {
   sample: true,
 } : null;
 ---
+{statsEnabled && (
+  <script is:inline type="module" src={withBase("reader-visit.mjs")} data-reader-visit={path}></script>
+)}
 {(statsEnabled || statsPreview) && (
   <script is:inline define:vars={{ path, statsEnabled, fixture, visitBands, dataHref: withBase("reader-stats.json") }}>
     (() => {
       const production = location.origin === "https://ojaashampiholi.github.io"
         && location.pathname.startsWith("/the-cosmic-notebook/");
       if (statsEnabled && !production) return;
-      if (statsEnabled) {
-        const tracker = document.createElement("script");
-        tracker.async = true;
-        tracker.src = "https://gc.zgo.at/count.js";
-        tracker.dataset.goatcounter = "https://cosmic-notebook.goatcounter.com/count";
-        tracker.dataset.goatcounterSettings = JSON.stringify({ path, referrer: "", title: "", allow_local: false });
-        tracker.referrerPolicy = "no-referrer";
-        document.head.append(tracker);
-      }
       const displayDate = (day) => new Intl.DateTimeFormat("en-GB", {
         timeZone: "UTC", day: "numeric", month: "short", year: "numeric",
       }).format(new Date(day + "T00:00:00Z"));

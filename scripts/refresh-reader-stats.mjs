@@ -8,6 +8,20 @@ const validCode = (id) => /^[A-Z]{2}$/.test(id) && !!countryCodes.of(id) && id !
 const validCount = (n) => Number.isSafeInteger(n) && n >= 0;
 const iso = (ms) => new Date(ms).toISOString();
 
+// Probe a full historical UTC day without recording visits or publishing a report.
+export async function verifyStatsAccess(request, now = new Date()) {
+  const midnight = Date.parse(now.toISOString().slice(0, 10) + "T00:00:00Z");
+  const params = { start: iso(midnight - DAY), end: iso(midnight - 1), limit: 1 };
+  const pageData = await request("hits", params);
+  if (!(Array.isArray(pageData.hits) || (pageData.hits === null && pageData.total === 0 && !pageData.more)) || typeof pageData.more !== "boolean") {
+    throw new Error("GoatCounter page stats returned an unexpected response");
+  }
+  const countryData = await request("locations", params);
+  if (!(Array.isArray(countryData.stats) || (countryData.stats === null && !countryData.more)) || typeof countryData.more !== "boolean") {
+    throw new Error("GoatCounter country stats returned an unexpected response");
+  }
+}
+
 export async function compileStats({ request, startedOn, now = new Date(), allowedPaths }) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(startedOn) || !Number.isFinite(Date.parse(startedOn))) throw new Error("Set GOATCOUNTER_START_DATE to YYYY-MM-DD");
   const day = now.toISOString().slice(0, 10);
@@ -87,10 +101,16 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const { readFile } = await import("node:fs/promises");
   const token = process.env.GOATCOUNTER_STATS_TOKEN;
   if (!token) throw new Error("GOATCOUNTER_STATS_TOKEN is missing");
-  const sitemap = await readFile("dist/sitemap-0.xml", "utf8");
-  const candidates = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => new URL(url).pathname);
-  const allowedPaths = new Set(candidates.filter(path => path === BASE || path === BASE + "archives/" || path.startsWith(BASE + "posts/") || (path.startsWith(BASE + "guides/") && path !== BASE + "guides/")));
-  if (!allowedPaths.has(BASE) || !allowedPaths.has(BASE + "archives/") || allowedPaths.size < 3) throw new Error("Cannot determine published Notebook routes");
-  const result = await compileStats({ request: makeRequest(token), startedOn: process.env.GOATCOUNTER_START_DATE, allowedPaths });
-  await writeFile("dist/reader-stats.json", JSON.stringify(result) + "\n");
+  const request = makeRequest(token);
+  if (process.argv.includes("--check-access")) {
+    await verifyStatsAccess(request);
+    console.log("GoatCounter read access verified for page and country stats.");
+  } else {
+    const sitemap = await readFile("dist/sitemap-0.xml", "utf8");
+    const candidates = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => new URL(url).pathname);
+    const allowedPaths = new Set(candidates.filter(path => path === BASE || path === BASE + "archives/" || path.startsWith(BASE + "posts/") || (path.startsWith(BASE + "guides/") && path !== BASE + "guides/")));
+    if (!allowedPaths.has(BASE) || !allowedPaths.has(BASE + "archives/") || allowedPaths.size < 3) throw new Error("Cannot determine published Notebook routes");
+    const result = await compileStats({ request, startedOn: process.env.GOATCOUNTER_START_DATE, allowedPaths });
+    await writeFile("dist/reader-stats.json", JSON.stringify(result) + "\n");
+  }
 }

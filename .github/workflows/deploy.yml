@@ -46,15 +46,23 @@ jobs:
         run: npm ci
 
       - name: Test reader stats
-        run: node --test scripts/reader-stats.test.mjs
+        run: node --test scripts/reader-stats.test.mjs scripts/reader-visit.test.mjs
+
+      - name: Verify GoatCounter stats read access
+        id: goatcounter_access
+        if: github.ref == 'refs/heads/main' && vars.PUBLIC_READER_STATS_ENABLED == 'true' && (github.event_name == 'push' || inputs.refresh_reader_stats == true)
+        continue-on-error: ${{ github.event_name == 'push' }}
+        env:
+          GOATCOUNTER_STATS_TOKEN: ${{ secrets.GOATCOUNTER_STATS_TOKEN }}
+        run: node scripts/refresh-reader-stats.mjs --check-access
 
       - name: Build Astro site
         env:
-          PUBLIC_READER_STATS_ENABLED: ${{ github.ref == 'refs/heads/main' && vars.PUBLIC_READER_STATS_ENABLED == 'true' && 'true' || 'false' }}
+          PUBLIC_READER_STATS_ENABLED: ${{ steps.goatcounter_access.outcome == 'success' && 'true' || 'false' }}
         run: npm run build
 
       - name: Fetch aggregate reader stats
-        if: github.ref == 'refs/heads/main' && vars.PUBLIC_READER_STATS_ENABLED == 'true'
+        if: steps.goatcounter_access.outcome == 'success'
         env:
           GOATCOUNTER_STATS_TOKEN: ${{ secrets.GOATCOUNTER_STATS_TOKEN }}
           GOATCOUNTER_START_DATE: ${{ vars.GOATCOUNTER_START_DATE }}
