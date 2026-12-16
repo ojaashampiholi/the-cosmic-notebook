@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "TESS finds a star crossed by 76 exocomets",
   "intendedFilename": "2026-12-16_planet-formation_tess-transiting-exocomets.json",
@@ -35,11 +35,11 @@
     "reason": "The rolling ten retains six illustrated notes without a new image. The paper is licensed CC BY-NC-ND 4.0, and extracting or cropping a figure would create avoidable reuse ambiguity."
   },
   "validation": {
-    "bodyWords": null,
+    "bodyWords": 517,
     "json": "passed",
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
