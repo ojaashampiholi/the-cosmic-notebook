@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "status": "frozen",
+  "stage": "discovery_frozen",
+  "outcome": null,
+  "workingTitle": "TESS finds a star crossed by 76 exocomets",
+  "intendedFilename": "2026-12-16_planet-formation_tess-transiting-exocomets.json",
+  "topic": "Planet Formation",
+  "publicationDate": "2026-12-15",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Preprint submitted to The Astrophysical Journal Letters; arXiv v1 posted 2026-12-15",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.25147",
+    "https://arxiv.org/html/2612.25147v1"
+  ],
+  "coreFacts": [
+    "The authors searched TESS light curves for 25 extreme debris-disk systems and found two new systems with transiting exocomets.",
+    "They identified 76 asymmetric exocomet transits around WISE J045959.96-084136.7 across 106.18 days of usable TESS observations, a measured rate of 0.71 events per day.",
+    "Around TYC 8830-410-1, model comparison classified 3 events as exocomets while 29 others remained ambiguous transiting debris.",
+    "Candidate events were checked against nearby reference stars to reject instrumental or reduction artifacts.",
+    "Estimated comet sizes depend on an assumed mass-loss rate borrowed from another exocomet system, so those radii are model-dependent."
+  ],
+  "sources": [
+    {
+      "label": "Bell et al., submitted Astrophysical Journal Letters preprint",
+      "url": "https://arxiv.org/abs/2612.25147"
+    }
+  ],
+  "sourceStatus": "Primary preprint abstract and full HTML read; detailed methods, sample, false-positive checks, results and limitations inspected.",
+  "image": {
+    "status": "not_checked",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": null,
+    "imagesCheck": null,
+    "build": null,
+    "humanizerGate": null,
+    "readBack": null,
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
