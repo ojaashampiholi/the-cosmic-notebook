@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "status": "frozen",
-  "stage": "draft_validated",
-  "outcome": null,
+  "status": "committed",
+  "stage": "content_committed",
+  "outcome": "COMMITTED_NOT_LIVE",
   "workingTitle": "TESS finds a star crossed by 76 exocomets",
   "intendedFilename": "2026-12-16_planet-formation_tess-transiting-exocomets.json",
   "topic": "Planet Formation",
@@ -40,11 +40,11 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": null,
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "7c81b0f809ed59e98ce6b67b88bee2200d06f5cc",
   "deploymentRunId": null,
   "liveUrl": null,
   "recovery": {
