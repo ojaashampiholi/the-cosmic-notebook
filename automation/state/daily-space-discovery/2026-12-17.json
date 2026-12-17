@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-17",
+  "status": "frozen",
+  "stage": "discovery_frozen",
+  "outcome": null,
+  "workingTitle": "A spacecraft saw Earth's ocean glint as if it were an exoplanet",
+  "intendedFilename": "2026-12-17_astrobiology_earth-ocean-glint.json",
+  "topic": "Astrobiology & Habitability / Exoplanets",
+  "publicationDate": "2026-12-16",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed open-access Nature article published 2026-12-16",
+  "primaryUrls": [
+    "https://doi.org/10.1038/s41586-026-11395-6",
+    "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+  ],
+  "coreFacts": [
+    "NASA's OSIRIS-APEX spacecraft observed Earth from about 17 million to 3 million kilometres away during its 2025 Earth approach, treating the planet as a distant unresolved exoplanet.",
+    "Visible-to-near-infrared spectra were collected at several phase angles above 90 degrees, where Earth appeared increasingly crescent-shaped.",
+    "Earth's visual-band phase curve agreed with atmospheric scattering models, while reflectance at wavelengths above about 1,500 nanometres levelled off or increased at high phase angles.",
+    "Near-simultaneous images showed a bright ocean-reflection region and helped distinguish the long-wavelength trend from clouds and ice.",
+    "The infrared brightening is highly suggestive of ocean glint, not a standalone proof of liquid water on an unknown exoplanet; partial-disk coverage, pointing uncertainty, clouds, seasons and 5 to 10 percent absolute calibration uncertainty limit the inference."
+  ],
+  "sources": [
+    {
+      "label": "Simon et al., Nature article",
+      "url": "https://doi.org/10.1038/s41586-026-11395-6"
+    },
+    {
+      "label": "NASA OSIRIS-APEX research release",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+    }
+  ],
+  "sourceStatus": "The open-access Nature article, its methods discussion and caveats, plus NASA's mission release were read. The journal article directly supports the measured spectral and imaging claims.",
+  "image": {
+    "status": "not_checked",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": null,
+    "imagesCheck": null,
+    "build": null,
+    "humanizerGate": null,
+    "readBack": null,
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
