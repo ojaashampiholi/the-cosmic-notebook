@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A spacecraft saw Earth's ocean glint as if it were an exoplanet",
   "intendedFilename": "2026-12-17_astrobiology_earth-ocean-glint.json",
@@ -39,11 +39,11 @@
     "reason": "The rolling ten retains six illustrated notes without a new image. The NASA release credits several partner institutions, but the page does not state a clear reusable license for the specific ocean-glint image."
   },
   "validation": {
-    "bodyWords": null,
+    "bodyWords": 495,
     "json": "passed",
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
