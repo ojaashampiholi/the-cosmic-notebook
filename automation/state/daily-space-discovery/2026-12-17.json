@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "status": "frozen",
-  "stage": "discovery_frozen",
+  "stage": "verified",
   "outcome": null,
   "workingTitle": "A spacecraft saw Earth's ocean glint as if it were an exoplanet",
   "intendedFilename": "2026-12-17_astrobiology_earth-ocean-glint.json",
@@ -32,15 +32,15 @@
   ],
   "sourceStatus": "The open-access Nature article, its methods discussion and caveats, plus NASA's mission release were read. The journal article directly supports the measured spectral and imaging claims.",
   "image": {
-    "status": "not_checked",
+    "status": "skipped",
     "id": null,
     "license": null,
     "sourceUrl": null,
-    "reason": null
+    "reason": "The rolling ten retains six illustrated notes without a new image. The NASA release credits several partner institutions, but the page does not state a clear reusable license for the specific ocean-glint image."
   },
   "validation": {
     "bodyWords": null,
-    "json": null,
+    "json": "passed",
     "imagesCheck": null,
     "build": null,
     "humanizerGate": null,
