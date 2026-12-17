@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "status": "frozen",
-  "stage": "draft_validated",
-  "outcome": null,
+  "status": "committed",
+  "stage": "content_committed",
+  "outcome": "COMMITTED_NOT_LIVE",
   "workingTitle": "A spacecraft saw Earth's ocean glint as if it were an exoplanet",
   "intendedFilename": "2026-12-17_astrobiology_earth-ocean-glint.json",
   "topic": "Astrobiology & Habitability / Exoplanets",
@@ -44,13 +44,13 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": null,
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "a16ead158204a44b1125f84faec3bc30717fcf91",
   "deploymentRunId": null,
-  "liveUrl": null,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-17_astrobiology_earth-ocean-glint/",
   "recovery": {
     "status": "clean",
     "lastError": null
