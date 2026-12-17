@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "status": "committed",
-  "stage": "content_committed",
-  "outcome": "COMMITTED_NOT_LIVE",
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "A spacecraft saw Earth's ocean glint as if it were an exoplanet",
   "intendedFilename": "2026-12-17_astrobiology_earth-ocean-glint.json",
   "topic": "Astrobiology & Habitability / Exoplanets",
@@ -45,14 +45,14 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "a16ead158204a44b1125f84faec3bc30717fcf91",
-  "deploymentRunId": null,
+  "deploymentRunId": 50057372169,
   "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-17_astrobiology_earth-ocean-glint/",
   "recovery": {
-    "status": "clean",
-    "lastError": null
+    "status": "recovered",
+    "lastError": "The workflow for the content commit was cancelled when the checkpoint commit advanced main. The successor checkpoint commit contained the same note and deployed successfully."
   }
 }
