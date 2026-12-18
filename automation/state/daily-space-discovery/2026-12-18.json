@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A galaxy kept the chemistry of the first stars alive",
   "intendedFilename": "2026-12-18_cosmology_ump-dla-1-pristine-galaxy.json",
@@ -45,11 +45,11 @@
     "reason": "Publishing without an image. With today's note the rolling ten will contain five illustrated entries, but the directly relevant spectrum figure is available through an arXiv non-exclusive license and the MPIA release does not state a clear reusable license. An unrelated visual would weaken the note."
   },
   "validation": {
-    "bodyWords": null,
-    "json": null,
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "bodyWords": 549,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
