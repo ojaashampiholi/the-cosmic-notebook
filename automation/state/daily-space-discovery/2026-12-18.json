@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "status": "frozen",
+  "stage": "selected",
+  "outcome": null,
+  "workingTitle": "A galaxy kept the chemistry of the first stars alive",
+  "intendedFilename": "2026-12-18_cosmology_ump-dla-1-pristine-galaxy.json",
+  "topic": "Cosmology & Early Universe / Galaxies & Galactic Evolution",
+  "publicationDate": "2026-12-16",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed open-access Nature article published 2026-12-16; accepted manuscript available on arXiv",
+  "primaryUrls": [
+    "https://doi.org/10.1038/s41586-026-11349-y",
+    "https://arxiv.org/abs/2610.16509",
+    "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+  ],
+  "coreFacts": [
+    "GHOST spectroscopy of quasar J1941-4500 revealed a damped Lyman-alpha absorber, UMP-DLA-1, at redshift 5.14, when the Universe was about 1.1 billion years old.",
+    "The team measured carbon at 1/11,000 of the solar abundance, with oxygen and silicon about 5,000 times below solar, making this the most chemically pristine galaxy gas reservoir yet found.",
+    "Carbon, oxygen and silicon absorption lines were detected at signal-to-noise above 10, while iron was not detected; the neutral hydrogen column density and self-shielding make ionisation corrections negligible.",
+    "Its carbon and oxygen abundances fall below the transition threshold where metal-line cooling supports an ordinary stellar mass distribution, implying star formation biased toward massive stars.",
+    "The abundance pattern cannot distinguish first-generation stars from extremely metal-poor second-generation stars, and the galaxy itself is detected through absorption rather than direct starlight."
+  ],
+  "sources": [
+    {
+      "label": "Bosman et al., Nature article",
+      "url": "https://doi.org/10.1038/s41586-026-11349-y"
+    },
+    {
+      "label": "Accepted manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2610.16509"
+    },
+    {
+      "label": "Max Planck Institute for Astronomy research release",
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+    }
+  ],
+  "sourceStatus": "The accepted full manuscript and MPIA release were read. The result is peer reviewed and the manuscript provides measured abundances, sample context, methods and caveats.",
+  "noveltyStatus": "Distinct from the 2026-10-29 note: that note reported two possible star-forming galaxies near a nearly pristine absorber without measuring their metallicities; UMP-DLA-1 itself crosses the ultra-metal-poor cooling threshold and directly constrains the stellar mass distribution that enriched it.",
+  "image": {
+    "status": "not_checked",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": null,
+    "imagesCheck": null,
+    "build": null,
+    "humanizerGate": null,
+    "readBack": null,
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
