@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "status": "frozen",
-  "stage": "draft_validated",
-  "outcome": null,
+  "status": "committed",
+  "stage": "committed",
+  "outcome": "COMMITTED_NOT_LIVE",
   "workingTitle": "A galaxy kept the chemistry of the first stars alive",
   "intendedFilename": "2026-12-18_cosmology_ump-dla-1-pristine-galaxy.json",
   "topic": "Cosmology & Early Universe / Galaxies & Galactic Evolution",
@@ -50,13 +50,13 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": null,
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "7b101af72b9c27ed4c5323e561661c47190f7bfd",
   "deploymentRunId": null,
-  "liveUrl": null,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/",
   "recovery": {
     "status": "clean",
     "lastError": null
