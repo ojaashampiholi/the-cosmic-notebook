@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "status": "frozen",
-  "stage": "selected",
+  "stage": "verified",
   "outcome": null,
   "workingTitle": "A galaxy kept the chemistry of the first stars alive",
   "intendedFilename": "2026-12-18_cosmology_ump-dla-1-pristine-galaxy.json",
@@ -38,11 +38,11 @@
   "sourceStatus": "The accepted full manuscript and MPIA release were read. The result is peer reviewed and the manuscript provides measured abundances, sample context, methods and caveats.",
   "noveltyStatus": "Distinct from the 2026-10-29 note: that note reported two possible star-forming galaxies near a nearly pristine absorber without measuring their metallicities; UMP-DLA-1 itself crosses the ultra-metal-poor cooling threshold and directly constrains the stellar mass distribution that enriched it.",
   "image": {
-    "status": "not_checked",
+    "status": "skipped",
     "id": null,
     "license": null,
     "sourceUrl": null,
-    "reason": null
+    "reason": "Publishing without an image. With today's note the rolling ten will contain five illustrated entries, but the directly relevant spectrum figure is available through an arXiv non-exclusive license and the MPIA release does not state a clear reusable license. An unrelated visual would weaken the note."
   },
   "validation": {
     "bodyWords": null,
