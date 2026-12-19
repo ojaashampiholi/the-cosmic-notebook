@@ -1,0 +1,98 @@
+---
+import { statsEnabled, statsPreview } from "../lib/reader-stats";
+import visitBands from "../data/analytics/country-bands.json";
+import { withBase } from "../lib/site.ts";
+const { path } = Astro.props;
+const fixture = statsPreview ? {
+  startedOn: new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10),
+  reportDate: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
+  generatedAt: new Date().toISOString(),
+  pages: { [path]: { all: path.endsWith("/archives/") ? 524 : path.includes("/posts/") || path.includes("/guides/") ? 128 : 1284, daily: path.endsWith("/archives/") ? 9 : 23 } },
+  geography: {
+    through: new Date(Date.now() - 86400000).toISOString().slice(0, 10),
+    countries: [{ code: "IN", count: 94 }, { code: "US", count: 41 }, { code: "GB", count: 20 }, { code: "AU", count: 12 }],
+    other: 8,
+  },
+  sample: true,
+} : null;
+---
+{statsEnabled && (
+  <script is:inline type="module" src={withBase("reader-visit.mjs")} data-reader-visit={path}></script>
+)}
+{(statsEnabled || statsPreview) && (
+  <script is:inline define:vars={{ path, statsEnabled, fixture, visitBands, dataHref: withBase("reader-stats.json") }}>
+    (() => {
+      const production = location.origin === "https://ojaashampiholi.github.io"
+        && location.pathname.startsWith("/the-cosmic-notebook/");
+      if (statsEnabled && !production) return;
+      const displayDate = (day) => new Intl.DateTimeFormat("en-GB", {
+        timeZone: "UTC", day: "numeric", month: "short", year: "numeric",
+      }).format(new Date(day + "T00:00:00Z"));
+      const format = new Intl.NumberFormat("en-IN");
+      const region = new Intl.DisplayNames(["en"], { type: "region" });
+      const validCount = (n) => Number.isSafeInteger(n) && n >= 0;
+      const validDate = (day) => /^\d{4}-\d\d-\d\d$/.test(day) && Number.isFinite(Date.parse(day));
+      function render(data) {
+        if (!data || !validDate(data.startedOn) || !validDate(data.reportDate) || (!data.sample && data.version !== 2)) return;
+        const values = data.pages?.[path];
+        const sample = data.sample ? "Sample · " : "";
+        const generated = new Date(data.generatedAt);
+        const elapsed = Math.max(0, Math.floor((Date.now() - generated.getTime()) / 60000));
+        const updateLabel = !Number.isFinite(elapsed) ? "" : elapsed < 2 ? "Updated just now"
+          : elapsed < 60 ? `Updated ${elapsed} min ago`
+          : elapsed < 1440 ? `Updated ${Math.floor(elapsed / 60)} h ago`
+          : `Updated ${Math.floor(elapsed / 1440)}d ago`;
+        const stamp = [`Daily: ${displayDate(data.reportDate)} (UTC)`, `Overall begins ${displayDate(data.startedOn)}`, updateLabel].filter(Boolean).join(" · ");
+        const atlas = document.querySelector("[data-reader-atlas]");
+        for (const element of document.querySelectorAll("[data-reader-counter]")) {
+          if (!validCount(values?.all)) continue;
+          const all = element.querySelector("[data-reader-all]");
+          if (element.dataset.counterMode === "article") {
+            all.textContent = `${sample}${format.format(values.all)} ${values.all === 1 ? "visit" : "visits"}`;
+          } else {
+            const badge = element.querySelector("[data-reader-sample]");
+            if (badge && data.sample) badge.hidden = false;
+            const daily = element.querySelector("[data-reader-daily]");
+            if (daily && validCount(values.daily)) {
+              daily.querySelector("strong").textContent = format.format(values.daily);
+              daily.hidden = false;
+            }
+            all.querySelector("strong").textContent = format.format(values.all);
+            const detail = element.querySelector("[data-reader-stamp]");
+            if (detail) detail.textContent = stamp;
+          }
+          element.hidden = false;
+          if (atlas && element.dataset.counterMode === "atlas") atlas.hidden = false;
+        }
+        const map = document.querySelector("[data-reader-map]");
+        const geo = data.geography;
+        if (!map || !geo || !Array.isArray(geo.countries) || !validDate(geo.through)) return;
+        const rows = geo.countries.filter(({ code, count }) => /^[A-Z]{2}$/.test(code) && validCount(count) && count >= 5);
+        if (!rows.length) return;
+        const list = map.querySelector("[data-reader-country-list]");
+        for (const { code, count } of rows) {
+          const band = visitBands.findLast(({ min }) => count >= min);
+          const shape = map.querySelector(`[data-reader-country="${code}"]`);
+          if (band && shape) {
+            shape.style.setProperty("--country-fill", band.color);
+            shape.dataset.visitBand = String(band.min);
+          }
+          const entry = document.createElement("li");
+          entry.textContent = `${region.of(code)}: ${format.format(count)}`;
+          list.append(entry);
+        }
+        if (validCount(geo.other) && geo.other >= 5) {
+          const entry = document.createElement("li");
+          entry.textContent = `Other or unknown: ${format.format(geo.other)}`;
+          list.append(entry);
+        }
+        map.querySelector("[data-reader-map-caption]").textContent =
+          `${sample}Recorded visits by country in the 30 days through ${displayDate(geo.through)} (UTC).`;
+        map.hidden = false;
+        if (atlas) atlas.hidden = false;
+      }
+      if (fixture) render(fixture);
+      else fetch(dataHref).then((res) => res.ok ? res.json() : null).then(render).catch(() => {});
+    })();
+  </script>
+)}

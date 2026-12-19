@@ -1,4 +1,5 @@
 ---
+import ReaderStatsRuntime from "../components/ReaderStatsRuntime.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import {
@@ -195,5 +196,6 @@ const structuredData = {
       <slot />
       <SiteFooter />
     </main>
+    {(type === "article" || pathname === withBase("") || pathname === withBase("archives/")) && <ReaderStatsRuntime path={pathname} />}
   </body>
 </html>
