@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "status": "frozen",
+  "stage": "selected",
+  "outcome": null,
+  "workingTitle": "A white dwarf and brown dwarf were likely born as a pair",
+  "intendedFilename": "2026-12-19_stars_v3101-cyg-brown-dwarf-origin.json",
+  "topic": "Stars & Stellar Evolution",
+  "publicationDate": "2026-12-11",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Peer-reviewed open-access Nature Astronomy article published 2026-12-11",
+  "primaryUrls": [
+    "https://doi.org/10.1038/s41550-026-03028-9",
+    "https://arxiv.org/abs/2612.25316",
+    "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together/"
+  ],
+  "coreFacts": [
+    "Hubble far-ultraviolet spectroscopy measured a white dwarf mass of 0.47 plus or minus 0.01 solar masses in V3101 Cyg.",
+    "Two independent mass estimates place the donor near 0.04 solar masses, about 43 Jupiter masses and below the hydrogen-burning limit.",
+    "The 77.07-minute binary is a cataclysmic variable in which the brown dwarf transfers matter to the white dwarf.",
+    "Pre-outburst photometry and Hubble cooling measurements imply unusually low quiescent temperatures and a very low mass-transfer rate.",
+    "MESA models of the standard period-bouncer route fail to match the temperatures, mass and radius, while a system born with a brown dwarf reproduces the observations; the origin remains model-supported rather than directly observed."
+  ],
+  "sources": [
+    {
+      "label": "Ramírez et al., Nature Astronomy article",
+      "url": "https://doi.org/10.1038/s41550-026-03028-9"
+    },
+    {
+      "label": "Accepted manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2612.25316"
+    },
+    {
+      "label": "University of Warwick research release",
+      "url": "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together/"
+    }
+  ],
+  "sourceStatus": "The peer-reviewed article, full accepted manuscript and university release were read. The paper provides the Hubble measurements, photometric constraints, model comparison and explicit limitations.",
+  "noveltyStatus": "No V3101 Cyg or equivalent white-dwarf plus born-substellar donor note exists in the repository. The subject is distinct from the previous day's early-universe chemical-abundance result.",
+  "image": {
+    "status": "not_checked",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": null,
+    "imagesCheck": null,
+    "build": null,
+    "humanizerGate": null,
+    "readBack": null,
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
