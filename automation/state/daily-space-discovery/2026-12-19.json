@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "status": "frozen",
-  "stage": "selected",
+  "stage": "draft_validated",
   "outcome": null,
   "workingTitle": "A white dwarf and brown dwarf were likely born as a pair",
   "intendedFilename": "2026-12-19_stars_v3101-cyg-brown-dwarf-origin.json",
@@ -38,18 +38,18 @@
   "sourceStatus": "The peer-reviewed article, full accepted manuscript and university release were read. The paper provides the Hubble measurements, photometric constraints, model comparison and explicit limitations.",
   "noveltyStatus": "No V3101 Cyg or equivalent white-dwarf plus born-substellar donor note exists in the repository. The subject is distinct from the previous day's early-universe chemical-abundance result.",
   "image": {
-    "status": "not_checked",
-    "id": null,
-    "license": null,
-    "sourceUrl": null,
-    "reason": null
+    "status": "included",
+    "id": "nature-s41550-026-03028-9-figure-1",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://doi.org/10.1038/s41550-026-03028-9",
+    "reason": "Figure 1 directly shows the rare 2019 outburst, re-brightenings and long fade that led to Hubble follow-up. The open-access Nature Astronomy article explicitly licenses article figures under CC BY 4.0."
   },
   "validation": {
-    "bodyWords": null,
-    "json": null,
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "bodyWords": 505,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
