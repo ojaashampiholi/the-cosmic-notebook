@@ -1,0 +1,36 @@
+{
+  "title": "A white dwarf and brown dwarf were likely born as a pair",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-19",
+  "freshness": "Peer-reviewed open-access Nature Astronomy article published on 2026-12-11; selected within the 15-day search window.",
+  "excerpt": "V3101 Cyg is a compact binary where a brown dwarf feeds matter to a white dwarf every 77 minutes. Hubble measurements and evolutionary models indicate that the companion was probably born substellar, rather than being stripped down from an ordinary star.",
+  "whyItMatters": "Astronomers have predicted for decades that some mass-transferring binaries should begin as white-dwarf and brown-dwarf pairs, yet no convincing example had emerged. V3101 Cyg gives researchers a nearby system for testing how such unequal partners survive, begin exchanging matter and produce rare outbursts.",
+  "exploreFurther": {
+    "label": "Ramírez et al., Nature Astronomy article",
+    "url": "https://doi.org/10.1038/s41550-026-03028-9"
+  },
+  "whatToExploreNext": "Why does mass transfer make the shortest-period cataclysmic binaries begin widening again?",
+  "sources": [
+    {
+      "label": "Ramírez et al., Nature Astronomy article",
+      "url": "https://doi.org/10.1038/s41550-026-03028-9"
+    },
+    {
+      "label": "Accepted manuscript on arXiv",
+      "url": "https://arxiv.org/abs/2612.25316"
+    },
+    {
+      "label": "University of Warwick research release",
+      "url": "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-19-v3101-cyg-lightcurve.jpg",
+    "thumbSrc": "images/notes/2026-12-19-v3101-cyg-lightcurve-thumb.jpg",
+    "alt": "Long-term brightness measurements of V3101 Cyg showing its 2019 outburst, repeated brightenings and gradual fade",
+    "credit": "Sergio H. Ramírez et al.; Figure 1 cropped from the Nature Astronomy article",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://doi.org/10.1038/s41550-026-03028-9"
+  },
+  "body": "## A quiet pair revealed by one large outburst\n\nA white dwarf and a brown dwarf only 353 light-years away appear to have formed as an unlikely pair. The system, V3101 Cyg, is now a cataclysmic variable: the brown dwarf circles its compact companion every 77.07 minutes and loses matter to it. New measurements suggest the brown dwarf began life below the mass needed to sustain ordinary hydrogen fusion. It was probably not an ordinary star eroded into a substellar object.\n\nAstronomers had predicted this route for more than two decades. Most cataclysmic variables are thought to begin with a white dwarf and a low-mass main-sequence star. As the white dwarf pulls matter away, the donor shrinks toward the brown-dwarf range. The orbit narrows to a minimum near 80 minutes, then begins widening as further mass loss makes the donor expand. A second route should also exist: a white dwarf and a brown dwarf can emerge from their shared early evolution already paired, then begin transferring matter later.\n\nV3101 Cyg was easy to miss. It had remained dormant for decades before Japanese amateur astronomer Hideo Nishimura saw it flare in July 2019. Its brightness rose by about 9.5 magnitudes, followed by several smaller re-brightenings. That event prompted observations with the Cosmic Origins Spectrograph aboard the Hubble Space Telescope.\n\nHubble's far-ultraviolet spectra allowed Sergio Ramírez and colleagues to isolate the white dwarf. They measured an average mass of 0.47 plus or minus 0.01 solar masses. Combining that result with the binary's mass ratio gave a donor mass of 0.041 plus or minus 0.007 solar masses, roughly 43 Jupiter masses and safely below the hydrogen-burning boundary. An independent dynamical estimate also placed the donor near 0.04 solar masses.\n\nThe mass alone does not reveal how the brown dwarf originated. A donor stripped down after billions of years could end at a similar value. The more revealing clues were temperature, radius and accretion rate. Archival observations from before the outburst indicate a white-dwarf temperature near 6,950 kelvin and a brown-dwarf temperature near 1,350 kelvin. The system also transfers matter at an unusually low average rate.\n\nThe team tested two histories with MESA stellar-evolution simulations. The standard period-bouncer model produced a donor that was too massive, hot and large, plus a white dwarf about 3,000 kelvin hotter than observed. Models beginning with a brown dwarf reproduced the measured orbital period, component temperatures, masses and donor radius within the reported uncertainties.\n\nThis is strong evidence, not a recording of the system's birth. The conclusion depends on how accurately the models represent angular-momentum loss, cooling and mass transfer. The authors call V3101 Cyg the strongest candidate so far for this formation channel. Its long dormant intervals also mean similar systems could remain undiscovered until a rare outburst gives them away.\n\n**Measured:** the white dwarf's ultraviolet spectrum, the donor's dynamical mass, a 77.07-minute orbit, pre-outburst temperatures and a very low mass-transfer rate.\n\n**Inferred:** the brown dwarf was probably born substellar alongside the white dwarf's progenitor, rather than produced by stripping an ordinary star."
+}

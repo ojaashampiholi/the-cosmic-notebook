@@ -530,6 +530,17 @@
       "credit": "Piotr Ruz-Mieres, Andrzej Niedzielski, Maciej Konacki, Sara Rezaei Kh. and Oleg Y. Gnedin; Figure 2 from the preprint",
       "license": "CC BY 4.0",
       "sourceUrl": "https://arxiv.org/html/2612.15654v1#S3.F2"
+    },
+    {
+      "id": "nature-s41550-026-03028-9-figure-1",
+      "note": "2026-12-19_stars_v3101-cyg-brown-dwarf-origin",
+      "files": [
+        "images/notes/2026-12-19-v3101-cyg-lightcurve.jpg",
+        "images/notes/2026-12-19-v3101-cyg-lightcurve-thumb.jpg"
+      ],
+      "credit": "Sergio H. Ramírez et al.; Figure 1 cropped from the Nature Astronomy article",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.1038/s41550-026-03028-9"
     }
   ]
 }
