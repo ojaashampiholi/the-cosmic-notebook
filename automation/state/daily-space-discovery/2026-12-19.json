@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "status": "committed",
-  "stage": "committed",
-  "outcome": "COMMITTED_NOT_LIVE",
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "A white dwarf and brown dwarf were likely born as a pair",
   "intendedFilename": "2026-12-19_stars_v3101-cyg-brown-dwarf-origin.json",
   "topic": "Stars & Stellar Evolution",
@@ -51,14 +51,14 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "77274031ba0e811afe2e684bd7d7d180ba779401",
-  "deploymentRunId": null,
+  "deploymentRunId": 50492284444,
   "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-19_stars_v3101-cyg-brown-dwarf-origin/",
   "recovery": {
-    "status": "awaiting_deployment",
+    "status": "clean",
     "lastError": null
   }
 }
