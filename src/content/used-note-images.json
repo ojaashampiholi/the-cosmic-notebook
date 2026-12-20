@@ -541,6 +541,17 @@
       "credit": "Sergio H. Ramírez et al.; Figure 1 cropped from the Nature Astronomy article",
       "license": "CC BY 4.0",
       "sourceUrl": "https://doi.org/10.1038/s41550-026-03028-9"
+    },
+    {
+      "id": "nature-s41550-026-03037-8-figure-1",
+      "note": "2026-12-20_solar-system_bennu-polyphosphates",
+      "files": [
+        "images/notes/2026-12-20-bennu-phosphate-grains.png",
+        "images/notes/2026-12-20-bennu-phosphate-grains-thumb.png"
+      ],
+      "credit": "Hiroshi Naraoka et al.; Figure 1 from the Nature Astronomy article",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://doi.org/10.1038/s41550-026-03037-8"
     }
   ]
 }

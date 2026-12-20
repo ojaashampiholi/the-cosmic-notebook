@@ -1,0 +1,32 @@
+{
+  "title": "Bennu carried a missing piece of life's energy chemistry",
+  "topic": "Solar System & Planetary Science / Astrobiology & Habitability",
+  "date": "2026-12-20",
+  "freshness": "Peer-reviewed open-access Nature Astronomy article published on 2026-12-11; selected within the 15-day search window.",
+  "excerpt": "Samples returned from asteroid Bennu contain soluble chains of phosphate, including triphosphate, a component of the molecule that powers every known cell. The finding shows that useful energy chemistry can form without biology in wet asteroid material.",
+  "whyItMatters": "Phosphorus chemistry has long been a difficult step in explanations for life's origin. Finding reactive, water-soluble polyphosphates in untouched asteroid material shows that ancient worlds could manufacture and distribute ingredients able to support prebiotic reactions.",
+  "exploreFurther": {
+    "label": "Naraoka et al., Nature Astronomy",
+    "url": "https://doi.org/10.1038/s41550-026-03037-8"
+  },
+  "whatToExploreNext": "How could polyphosphates help simple molecules assemble and exchange energy before cells or ATP existed?",
+  "sources": [
+    {
+      "label": "Naraoka et al., Nature Astronomy",
+      "url": "https://doi.org/10.1038/s41550-026-03037-8"
+    },
+    {
+      "label": "NASA OSIRIS-REx research release",
+      "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-20-bennu-phosphate-grains.png",
+    "thumbSrc": "images/notes/2026-12-20-bennu-phosphate-grains-thumb.png",
+    "alt": "Eight microscope views of dark Bennu grains before and after water extraction, including violet fluorescence from phosphate-rich material",
+    "credit": "Hiroshi Naraoka et al.; Figure 1 from the Nature Astronomy article",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://doi.org/10.1038/s41550-026-03037-8"
+  },
+  "body": "## An asteroid preserved soluble phosphate chains\n\nDust and rock returned from asteroid Bennu contain polyphosphates, chains of linked phosphate units that can transfer chemical energy. Among them is triphosphate, the three-phosphate component of adenosine triphosphate, or ATP. Every known cell uses ATP as a rechargeable carrier of energy. The researchers did not find ATP or life in the asteroid sample, but they did find chemistry that could have supported reactions before biology existed.\n\nNASA's OSIRIS-REx spacecraft collected the material directly from Bennu and delivered it to Earth in 2023. That protected the samples from the weathering and uncertain history faced by meteorites found on the ground. Hiroshi Naraoka and colleagues focused on mottled grains marked by bright phosphate-rich veins and coatings. They extracted soluble material with pure water, effectively asking which compounds ancient asteroid fluids could have moved around.\n\nIon chromatography separated the dissolved chemicals. Water extracts from three splits of a 7-milligram mottled sample contained ordinary phosphate, diphosphate, triphosphate and smaller amounts of tetraphosphate. A clean silica procedural blank did not show the same peaks. High-resolution mass spectrometry then matched the compounds to laboratory standards. A second, ultrahigh-resolution technique found straight chains extending as far as heptaphosphate, which contains seven phosphate units.\n\nThe material was not spread evenly through Bennu. A homogenized mottled sample contained about 740 parts per million of water-soluble phosphorus. An unsorted aggregate contained only 8.6 parts per million. In one tiny phosphate-rich grain, the team estimated that soluble phosphates made up roughly one quarter of its mass. Those contrasts point to localized chemical environments inside Bennu's much larger parent asteroid.\n\nMinerals in the mottled grains preserve evidence of salty, alkaline fluids. The researchers argue that water altered the parent body, moved phosphorus through cracks and later evaporated, concentrating phosphate salts. The absence of cyclic trimetaphosphate, together with the surrounding minerals, suggests the chains formed below 100 degrees Celsius. Oxidation of phosphorus-bearing minerals may also have contributed. The team's evaporation model shows qualitative chemical trends, not exact ancient concentrations, so the detailed pathway remains an inference.\n\nTriphosphate matters because its bonds can release energy when broken. Modern cells package it with adenine and ribose to make ATP. Earlier Bennu studies had already found adenine and ribose, meaning the three broad components needed to assemble ATP have now been identified in returned material. That does not show that ATP assembled on Bennu. It shows that asteroids could make and concentrate a set of ingredients that prebiotic chemistry might use.\n\n**Measured:** soluble polyphosphates from diphosphate through heptaphosphate in returned Bennu grains, checked with chromatography, mass spectrometry, standards and procedural blanks.\n\n**Inferred:** low-temperature alteration and evaporating brines on Bennu's parent body formed and concentrated these compounds before the asteroid fragment existed."
+}
