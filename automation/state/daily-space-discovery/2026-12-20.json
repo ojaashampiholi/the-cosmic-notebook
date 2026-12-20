@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "status": "frozen",
-  "stage": "frozen",
+  "stage": "verified",
   "outcome": "FROZEN_NOT_COMMITTED",
   "workingTitle": "Bennu carried a missing piece of life's energy chemistry",
   "intendedFilename": "2026-12-20_solar-system_bennu-polyphosphates.json",
@@ -14,11 +14,11 @@
     "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
   ],
   "coreFacts": [
-    "Ion chromatography of water extracts from returned Bennu regolith detected diphosphate, triphosphate and minor tetraphosphate.",
-    "Ultrahigh-resolution mass spectrometry independently identified straight-chain polyphosphates up to heptaphosphate.",
-    "Polyphosphates were concentrated in phosphate-rich mottled particles associated with evidence for ancient alkaline brines.",
-    "Triphosphate is one component of ATP, but ATP itself and life were not detected in the sample.",
-    "The authors infer that low-temperature fluid alteration and evaporation on Bennu's parent body produced and concentrated the polyphosphates."
+    "Water extracts from three splits of a 7 mg mottled Bennu sample contained phosphate, diphosphate, triphosphate and minor tetraphosphate; a clean SiO2 procedural blank did not show the peaks.",
+    "Ion chromatography with high-resolution mass spectrometry matched phosphate compounds to standards, and ultrahigh-resolution mass spectrometry identified straight-chain polyphosphates up to heptaphosphate.",
+    "A homogenized mottled sample contained 740 ppm water-soluble phosphorus, while an unsorted aggregate contained 8.6 ppm, showing that the compounds were concentrated in a particular phosphate-rich lithology.",
+    "The absence of cyclic trimetaphosphate and the mineral context support formation below 100 C during low-temperature fluid alteration and brine evaporation on Bennu's parent body.",
+    "Triphosphate is one component of ATP, but the study did not detect ATP, biology or evidence that life existed on Bennu."
   ],
   "sources": [
     {
@@ -30,7 +30,7 @@
       "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
     }
   ],
-  "sourceStatus": "The full open-access Nature Astronomy article and NASA's original OSIRIS-REx release were read. Critical measurements, sample masses, analytical methods and interpretation limits were checked against the paper.",
+  "sourceStatus": "Verified against the complete open-access Nature Astronomy article and NASA's OSIRIS-REx release. The primary paper reports sample masses, procedural blanks, standard-matched chromatography, independent high-resolution mass spectrometry and qualitative limits on the evaporation model.",
   "noveltyStatus": "No Bennu polyphosphate or triphosphate note exists in the repository. The result is distinct from recent notes on Venus climate and Earth ocean glint because it concerns laboratory chemistry measured in returned asteroid material.",
   "image": {
     "status": "not_checked",
