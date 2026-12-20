@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "outcome": "FROZEN_NOT_COMMITTED",
   "workingTitle": "Bennu carried a missing piece of life's energy chemistry",
   "intendedFilename": "2026-12-20_solar-system_bennu-polyphosphates.json",
@@ -33,18 +33,18 @@
   "sourceStatus": "Verified against the complete open-access Nature Astronomy article and NASA's OSIRIS-REx release. The primary paper reports sample masses, procedural blanks, standard-matched chromatography, independent high-resolution mass spectrometry and qualitative limits on the evaporation model.",
   "noveltyStatus": "No Bennu polyphosphate or triphosphate note exists in the repository. The result is distinct from recent notes on Venus climate and Earth ocean glint because it concerns laboratory chemistry measured in returned asteroid material.",
   "image": {
-    "status": "not_checked",
-    "id": null,
-    "license": null,
-    "sourceUrl": null,
+    "status": "included",
+    "id": "nature-s41550-026-03037-8-figure-1",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://doi.org/10.1038/s41550-026-03037-8",
     "reason": null
   },
   "validation": {
-    "bodyWords": null,
-    "json": null,
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "bodyWords": 453,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
