@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "status": "committed",
-  "stage": "committed",
-  "outcome": "COMMITTED_NOT_PUBLISHED",
+  "status": "published",
+  "stage": "published",
+  "outcome": "PUBLISHED",
   "workingTitle": "Bennu carried a missing piece of life's energy chemistry",
   "intendedFilename": "2026-12-20_solar-system_bennu-polyphosphates.json",
   "topic": "Solar System & Planetary Science / Astrobiology & Habitability",
@@ -46,11 +46,11 @@
     "build": "passed",
     "humanizerGate": "passed",
     "readBack": "passed",
-    "deployment": "pending",
-    "liveHttp": null
+    "deployment": "passed",
+    "liveHttp": 200
   },
   "commitSha": "d984449aa5838ddceee0317a42dd9e8fbc93652c",
-  "deploymentRunId": null,
+  "deploymentRunId": 50631375869,
   "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-20_solar-system_bennu-polyphosphates/",
   "recovery": {
     "status": "clean",
