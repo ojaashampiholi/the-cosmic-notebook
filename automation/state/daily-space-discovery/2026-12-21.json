@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "status": "frozen",
-  "stage": "frozen",
+  "stage": "verified",
   "outcome": "FROZEN_NOT_COMMITTED",
   "workingTitle": "Seventeen hidden neutron stars may orbit white dwarfs",
   "intendedFilename": "2026-12-21_stars_white-dwarf-neutron-star-candidates.json",
@@ -30,14 +30,14 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp225/"
     }
   ],
-  "sourceStatus": "Primary preprint full text and ESA Gaia DR4 documentation read. The neutron-star systems remain candidates and require follow-up.",
+  "sourceStatus": "Verified against the complete arXiv preprint and ESA Gaia DR4 documentation. The preprint is not peer reviewed. Gaia measured orbital motion, while the neutron-star identities are mass-based inferences that require spectroscopy and radial-velocity follow-up.",
   "noveltyStatus": "No existing note covers the Gaia DR4 white-dwarf and neutron-star candidate population. A recent stars note concerns the origin of a white-dwarf and brown-dwarf pair; this result instead reveals non-luminous compact companions through astrometric motion.",
   "image": {
-    "status": "not_checked",
+    "status": "skipped",
     "id": null,
     "license": null,
     "sourceUrl": null,
-    "reason": null
+    "reason": "The newest ten notes contain five images. ESA offers a licensed Gaia black-hole map, but it does not directly depict the neutron-star candidates; publishing without a potentially misleading visual is preferable."
   },
   "validation": {
     "bodyWords": null,
