@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "status": "frozen",
-  "stage": "draft_validated",
-  "outcome": "FROZEN_NOT_COMMITTED",
+  "status": "committed",
+  "stage": "committed",
+  "outcome": "COMMITTED_NOT_LIVE",
   "workingTitle": "Seventeen hidden neutron stars may orbit white dwarfs",
   "intendedFilename": "2026-12-21_stars_white-dwarf-neutron-star-candidates.json",
   "topic": "Stars & Stellar Evolution",
@@ -45,13 +45,13 @@
     "imagesCheck": "passed",
     "build": "passed",
     "humanizerGate": "passed",
-    "readBack": null,
+    "readBack": "passed",
     "deployment": "pending",
     "liveHttp": null
   },
-  "commitSha": null,
+  "commitSha": "49ca73e9a7ba7d8ae1caff5b5363d4b5e7afc0c5",
   "deploymentRunId": null,
-  "liveUrl": null,
+  "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-21_stars_white-dwarf-neutron-star-candidates/",
   "recovery": {
     "status": "clean",
     "lastError": null
