@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "status": "frozen",
-  "stage": "verified",
+  "stage": "draft_validated",
   "outcome": "FROZEN_NOT_COMMITTED",
   "workingTitle": "Seventeen hidden neutron stars may orbit white dwarfs",
   "intendedFilename": "2026-12-21_stars_white-dwarf-neutron-star-candidates.json",
@@ -40,11 +40,11 @@
     "reason": "The newest ten notes contain five images. ESA offers a licensed Gaia black-hole map, but it does not directly depict the neutron-star candidates; publishing without a potentially misleading visual is preferable."
   },
   "validation": {
-    "bodyWords": null,
-    "json": null,
-    "imagesCheck": null,
-    "build": null,
-    "humanizerGate": null,
+    "bodyWords": 509,
+    "json": "passed",
+    "imagesCheck": "passed",
+    "build": "passed",
+    "humanizerGate": "passed",
     "readBack": null,
     "deployment": "pending",
     "liveHttp": null
