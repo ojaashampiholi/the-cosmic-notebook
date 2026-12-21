@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-21",
+  "status": "frozen",
+  "stage": "frozen",
+  "outcome": "FROZEN_NOT_COMMITTED",
+  "workingTitle": "Seventeen hidden neutron stars may orbit white dwarfs",
+  "intendedFilename": "2026-12-21_stars_white-dwarf-neutron-star-candidates.json",
+  "topic": "Stars & Stellar Evolution",
+  "publicationDate": "2026-12-14",
+  "freshnessWindow": "15 days",
+  "publicationStatus": "Unreviewed arXiv preprint submitted 2026-12-14; preliminary",
+  "primaryUrls": [
+    "https://arxiv.org/abs/2612.22381",
+    "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp225/"
+  ],
+  "coreFacts": [
+    "The authors selected 983 Gaia DR4 sources consistent with white dwarfs within roughly 500 parsecs and focused on 481 main orbital solutions.",
+    "Gaia measured the visible white dwarfs' sky-position wobbles, allowing the team to infer the masses of unseen companions.",
+    "The analysis identified 27 possible white dwarf-neutron star binaries; 17 are considered strong candidates, while 10 are more likely double-white-dwarf systems.",
+    "The same method recovered Gaia BH21, a white-dwarf-black-hole system independently reported by the Gaia collaboration.",
+    "Spectroscopy and radial-velocity observations are still required to confirm the white dwarf masses and orbital solutions."
+  ],
+  "sources": [
+    {
+      "label": "Nelemans et al. arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.22381"
+    },
+    {
+      "label": "ESA Gaia DR4 documentation",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp225/"
+    }
+  ],
+  "sourceStatus": "Primary preprint full text and ESA Gaia DR4 documentation read. The neutron-star systems remain candidates and require follow-up.",
+  "noveltyStatus": "No existing note covers the Gaia DR4 white-dwarf and neutron-star candidate population. A recent stars note concerns the origin of a white-dwarf and brown-dwarf pair; this result instead reveals non-luminous compact companions through astrometric motion.",
+  "image": {
+    "status": "not_checked",
+    "id": null,
+    "license": null,
+    "sourceUrl": null,
+    "reason": null
+  },
+  "validation": {
+    "bodyWords": null,
+    "json": null,
+    "imagesCheck": null,
+    "build": null,
+    "humanizerGate": null,
+    "readBack": null,
+    "deployment": "pending",
+    "liveHttp": null
+  },
+  "commitSha": null,
+  "deploymentRunId": null,
+  "liveUrl": null,
+  "recovery": {
+    "status": "clean",
+    "lastError": null
+  }
+}
