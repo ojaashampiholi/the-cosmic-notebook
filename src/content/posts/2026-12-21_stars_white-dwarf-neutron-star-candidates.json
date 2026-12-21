@@ -1,0 +1,24 @@
+{
+  "title": "Seventeen hidden neutron stars may orbit white dwarfs",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-21",
+  "freshness": "Unreviewed arXiv preprint submitted on 2026-12-14; selected within the 15-day search window.",
+  "excerpt": "Gaia measured small orbital wobbles in nearby white dwarfs, allowing astronomers to estimate the masses of companions that give off almost no light. Seventeen systems now stand out as strong white dwarf and neutron star candidates, but follow-up observations are still needed.",
+  "whyItMatters": "Neutron stars are often found through radio pulses or X-rays, which misses quiet objects. Measuring how an unseen companion tugs on a white dwarf could reveal a population of compact stellar remnants that has largely escaped existing surveys.",
+  "exploreFurther": {
+    "label": "Nelemans et al. arXiv preprint",
+    "url": "https://arxiv.org/abs/2612.22381"
+  },
+  "whatToExploreNext": "How radial-velocity measurements can test whether an unseen companion is a neutron star rather than another white dwarf",
+  "sources": [
+    {
+      "label": "Nelemans et al. arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.22381"
+    },
+    {
+      "label": "ESA Gaia DR4 documentation",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp225/"
+    }
+  ],
+  "body": "## A visible stellar ember can betray a dark companion\n\nSeventeen nearby white dwarfs may be orbiting neutron stars that are otherwise almost invisible. The candidates emerged from Gaia's fourth data release, not because the suspected neutron stars shone, pulsed or fed on gas, but because their gravity made the visible white dwarfs trace tiny orbits across the sky.\n\nA white dwarf is the compact remnant left after a star like the Sun runs out of fuel. A neutron star is denser still: the collapsed core of a more massive star, packing roughly a star's mass into a sphere about the size of a city. Many neutron stars announce themselves with radio pulses or X-rays. Quiet ones can be difficult to find.\n\nGaia repeatedly measured the positions of stars over several years. For a binary system, the visible star does not travel in a straight line. It moves around the pair's shared centre of mass. Astronomers can combine the apparent size of that wobble with the system's distance and orbital period to estimate how massive an unseen companion must be.\n\nGijs Nelemans and colleagues began with 983 Gaia sources whose brightness and colour were consistent with white dwarfs within roughly 500 parsecs, or about 1,630 light-years. They concentrated on 481 systems with Gaia's main type of orbital solution. Their calculation placed 27 unseen companions in the mass range where neutron stars are plausible.\n\nThe sample then separated into two broad groups. Ten systems are more likely to contain a second white dwarf. Seventeen have combinations of orbital motion and estimated stellar mass that the team considers strong neutron-star candidates. Their periods range from about 85 days to nearly 2,400 days. Some appear to have noticeably stretched, rather than circular, orbits.\n\nThis is still an inference, not a census of confirmed neutron stars. The calculation depends on the mass assigned to each visible white dwarf and on the accuracy of Gaia's orbital solution. A heavier white dwarf can make its dark partner look lighter, or vice versa. Two targets already have unreliable white-dwarf mass estimates, and several orbital solutions have lower statistical significance. The paper is also an unreviewed preprint.\n\nThe same method recovered Gaia BH21, a system in which a white dwarf orbits an unseen object estimated at about 10.45 times the Sun's mass. The Gaia collaboration independently identified that companion as a black hole. That agreement shows that the wobble method can find genuinely dark, massive partners, but it does not confirm the seventeen neutron-star candidates by itself.\n\nSpectroscopy can refine the white dwarfs' temperatures, surface gravities and masses. Radial-velocity measurements can track their motion toward and away from Earth, providing an independent check on the orbits. If many candidates survive those tests, astronomers will gain a new way to count quiet neutron stars and reconstruct how two dead stars remain bound after mass transfer and supernova explosions.\n\n**Measured:** Gaia recorded the white dwarfs' positions, distances and orbital periods.\n\n**Inferred:** Seventeen unseen companions have masses and orbital properties consistent with neutron stars; follow-up observations must establish what they are."
+}
