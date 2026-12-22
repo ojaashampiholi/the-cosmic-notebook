@@ -1,0 +1,24 @@
+{
+  "title": "Hera found hundreds of boulders moving around two asteroids",
+  "topic": "Solar System & Planetary Science",
+  "date": "2026-12-22",
+  "freshness": "ESA announced the result on 2026-12-21, within the preferred 15-day search window.",
+  "excerpt": "ESA's Hera spacecraft expected to find two asteroids at Didymos. Instead, its cameras revealed hundreds of smaller boulders moving through the system, some as small as a football and others about the size of a washing machine.",
+  "whyItMatters": "The unexpected swarm offers a rare chance to study how debris behaves in the weak gravity around small asteroids. It also gives mission planners real data about the hazards spacecraft may encounter when approaching an asteroid after an impact.",
+  "exploreFurther": {
+    "label": "ESA: Hera asteroid mission versus boulders",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
+  },
+  "whatToExploreNext": "How can scientists reconstruct each boulder's path to learn whether it came from the DART impact or was already orbiting the asteroids?",
+  "sources": [
+    {
+      "label": "ESA: Hera asteroid mission versus boulders",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
+    },
+    {
+      "label": "Instituto de Astrofísica de Canarias: More than a simple impact",
+      "url": "https://www.iac.es/en/outreach/news/esas-hera-mission-reveals-first-images-asteroid-dimorphos-after-dart-impact"
+    }
+  ],
+  "body": "## Two asteroids, plus hundreds of companions\n\nESA's Hera spacecraft arrived to study a pair of asteroids and found the neighbourhood far more crowded than expected. Its cameras recorded hundreds of small boulders moving around Didymos and its moonlet Dimorphos. The visible objects range from roughly football size to washing-machine size.\n\nDidymos and Dimorphos form a binary asteroid system: the smaller body circles the larger one. In 2022, NASA's DART spacecraft deliberately struck Dimorphos to test whether a high-speed impact could alter an asteroid's motion. It worked. The collision shortened Dimorphos's orbit around Didymos by about 33 minutes. Hera is now examining the aftermath so researchers can understand how that deflection happened, not just measure that it happened.\n\nThe moving boulders add a new part to that story. A composite made from 11 long-exposure images shows their paths as dots and short trails. The main asteroids were removed from the composite to make the much fainter objects easier to see. Those observations were taken from about 29.9 kilometres away.\n\n## Motion in very weak gravity\n\nA small asteroid has only a tiny gravitational pull. Near Didymos and Dimorphos, the boulders drift at speeds of a few centimetres per second relative to the asteroids. That is slower than a relaxed walking pace by more than a factor of 30. Hera itself typically moves at about 12 centimetres per second relative to the pair.\n\nLow speed does not mean no risk. A collision could shove Hera hard enough to disturb it, while its smaller CubeSats could suffer damage to solar panels or antennas. The current estimate is that a collision is unlikely because the boulders are spread through a large volume of space. Mission controllers are keeping their planned flight paths while the science team maps the objects more precisely.\n\nThe boulders are also useful evidence. Their routes can reveal how material moves through the complicated gravity of two irregular bodies. Some may be fragments thrown off by DART's impact. Others might have been present before the collision, or may have been released by the asteroids through a different process. ESA says their origin and precise nature remain under study.\n\n**Measured:** Hera has detected hundreds of moving points, estimated their approximate sizes, and tracked very slow motion around the binary system.\n\n**Inferred:** Calling the objects boulders is the best current explanation for those observations. Their source, their individual paths, and any direct connection to DART have not yet been established. Continued tracking should turn a surprising field of dots into a map of how debris lives around a small pair of asteroids."
+}
