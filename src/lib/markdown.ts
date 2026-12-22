@@ -57,3 +57,29 @@ export function stripMarkdownSections(
 
   return kept.join("\n").trim();
 }
+
+/**
+ * Lift distinct, explicitly labelled evidence paragraphs into the article's
+ * evidence panel without relabelling the author's scientific claims.
+ * Non-evidence prose, fenced examples, quotations and lone labels stay in place.
+ */
+export function splitEvidenceSummary(source: string) {
+  const labels = /^(?:\*\*(Measured|Observed|Inferred|Modelled|Modeled|Not established):\*\*|\*\*(Measured|Observed|Inferred|Modelled|Modeled|Not established)\*\*:)[ \t]+\S/i;
+  const tokens = marked.lexer(source);
+  const matches = tokens.flatMap((token, index) => {
+    if (token.type !== "paragraph") return [];
+    const match = token.raw.trim().match(labels);
+    if (!match) return [];
+    const label = (match[1] ?? match[2]).toLowerCase().replace("modeled", "modelled");
+    return [{ index, label, markdown: token.raw.trim() }];
+  });
+  // Preserve the inline narrative when there isn't a meaningful comparison.
+  if (new Set(matches.map(match => match.label)).size < 2) {
+    return { evidenceBlocks: [], displayMarkdown: source };
+  }
+  const selected = new Set(matches.map(match => match.index));
+  return {
+    evidenceBlocks: matches.map(match => match.markdown),
+    displayMarkdown: tokens.filter((_, index) => !selected.has(index)).map(token => token.raw).join("").trim(),
+  };
+}
