@@ -313,16 +313,48 @@ function testDist() {
     assert.ok(!titles.has(article.headline) && !descriptions.has(article.description), slug);
     titles.add(article.headline);
     descriptions.add(article.description);
-    const { notes: guideNotes } = JSON.parse(readFileSync(path.join(root, "src/data/guides", slug + ".json"), "utf8"));
+    const { notes: guideNotes, noteContexts = {} } = JSON.parse(readFileSync(path.join(root, "src/data/guides", slug + ".json"), "utf8"));
     for (const id of guideNotes) {
       assert.ok(html.includes(`/posts/${id}/`), `missing link from ${slug} to ${id}`);
       const article = readFileSync(path.join(dist, "posts", id, "index.html"), "utf8");
       assert.ok(article.includes(`/guides/${slug}/`), `missing backlink from ${id} to ${slug}`);
+      assert.ok(noteContexts[id]?.trim(), `missing editorial context for ${slug} and ${id}`);
+      assert.ok(html.includes(noteContexts[id]), `missing visible guide context ${id}`);
+      assert.ok(article.includes(noteContexts[id]), `missing visible article context ${id}`);
     }
     const ping = urlsForChanges([{ status: "M", path: `src/data/guides/${slug}.json` }], notes);
     assertIncludes(ping, canonical);
     assertIncludes(ping, absoluteUrl("/guides/"));
+    for (const id of guideNotes) assertIncludes(ping, absoluteUrl(`/posts/${id}/`));
   }
+
+  // Search metadata: ensure overrides refer to real notes, every note remains
+  // eligible, and the actual search result fields are distinct.
+  const overrides = JSON.parse(readFileSync(path.join(root, "src/data/article-search-overrides.json"), "utf8"));
+  const postTitles = new Set(), postDescriptions = new Set();
+  for (const id of Object.keys(overrides)) assert.ok(notes.some(note => note.id === id), `unknown search override ${id}`);
+  // Attribute escaping is context-specific (apostrophes can remain literal
+  // inside a double-quoted attribute). Compare decoded DOM text.
+  const decodeHtml = (text) => text.replace(/&#(x[0-9a-f]+|\d+);|&(amp|lt|gt|quot|apos);/gi, (_, numeric, named) => {
+    if (numeric) return String.fromCodePoint(numeric.startsWith("x") ? parseInt(numeric.slice(1),16) : Number(numeric));
+    return { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" }[named];
+  });
+  for (const note of notes) {
+    const raw = JSON.parse(readFileSync(path.join(root, "src/content/posts", note.id + ".json"), "utf8"));
+    const html = readFileSync(path.join(dist, "posts", note.id, "index.html"), "utf8");
+    const title = raw.searchTitle || overrides[note.id]?.title || raw.title;
+    const description = raw.searchDescription || overrides[note.id]?.description || raw.excerpt;
+    assert.ok(title.trim() && description.trim(), note.id);
+    assert.ok(!postTitles.has(title), `duplicate search title ${title}`);
+    assert.ok(!postDescriptions.has(description), `duplicate search description ${note.id}`);
+    postTitles.add(title);postDescriptions.add(description);
+    const renderedTitle = html.match(/<title>(.*?)<\/title>/s)?.[1];
+    assert.equal(decodeHtml(renderedTitle ?? ""), `${title} | The Cosmic Notebook`, `incorrect search title: ${note.id}`);
+    const meta = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
+    assert.equal(decodeHtml(meta ?? ""), description, `incorrect search description: ${note.id}`);
+    assert.match(html, /<meta name="robots" content="index, follow/);
+  }
+  assert.equal(postTitles.size, notes.length);
 
   const rss = readFileSync(path.join(dist, "rss.xml"), "utf8");
   assert.match(rss, /^<\?xml version="1\.0" encoding="UTF-8"\?>/);

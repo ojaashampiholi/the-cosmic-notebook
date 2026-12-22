@@ -44,7 +44,9 @@
   ],
   "notes": [
     "2026-11-09_cosmology_venus-galaxy-cluster-lenses",
-    "2026-12-10_black-holes_tight-dual-agn"
+    "2026-12-10_black-holes_tight-dual-agn",
+    "2026-11-01_cosmology_jwst-glimpse-dark-matter",
+    "2026-10-22_galaxies_euclid-intracluster-light-halo-shapes"
   ],
   "sources": [
     {
@@ -59,5 +61,11 @@
       "title": "Schwartz et al.: the lensed black-hole pair",
       "url": "https://doi.org/10.3847/1538-4357/aeaed4"
     }
-  ]
+  ],
+  "noteContexts": {
+    "2026-11-09_cosmology_venus-galaxy-cluster-lenses": "See how galaxy clusters become natural magnifiers for JWST.",
+    "2026-12-10_black-holes_tight-dual-agn": "See how a foreground lens and independent X-ray spectra distinguish a close pair of black holes.",
+    "2026-11-01_cosmology_jwst-glimpse-dark-matter": "See how the GLIMPSE survey uses a foreground galaxy cluster to count faint distant galaxies.",
+    "2026-10-22_galaxies_euclid-intracluster-light-halo-shapes": "See how weak lensing provides a comparison for the shape traced by diffuse cluster light."
+  }
 }

@@ -48,7 +48,8 @@
     "Which mix of rock, water and gas lies beneath the visible atmosphere."
   ],
   "notes": [
-    "2026-11-28_exoplanets_sub-neptune-mass-recheck"
+    "2026-11-28_exoplanets_sub-neptune-mass-recheck",
+    "2026-12-09_exoplanets_coorbital-sub-neptunes"
   ],
   "sources": [
     {
@@ -59,5 +60,9 @@
       "title": "NASA Exoplanet Archive: K2-182 b system data",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/K2-182%20b"
     }
-  ]
+  ],
+  "noteContexts": {
+    "2026-11-28_exoplanets_sub-neptune-mass-recheck": "See how revised masses and radii change the case for different planetary interiors.",
+    "2026-12-09_exoplanets_coorbital-sub-neptunes": "See why estimated radii without robust masses leave the composition of candidate planets uncertain."
+  }
 }

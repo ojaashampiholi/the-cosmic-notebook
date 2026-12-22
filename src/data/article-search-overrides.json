@@ -1,0 +1,62 @@
+{
+  "2026-12-22_solar-system_hera-orbiting-boulders": {
+    "title": "ESA’s Hera finds orbiting boulders near Didymos",
+    "description": "ESA’s Hera spacecraft found hundreds of moving boulders around Didymos and Dimorphos. Whether they came from the DART impact remains uncertain."
+  },
+  "2026-12-21_stars_white-dwarf-neutron-star-candidates": {
+    "title": "Gaia finds 17 possible neutron-star companions to white dwarfs",
+    "description": "Gaia measured orbital wobbles in nearby white dwarfs, revealing 17 strong neutron-star candidates that still need follow-up observations."
+  },
+  "2026-12-20_solar-system_bennu-polyphosphates": {
+    "title": "Bennu samples contain triphosphate, a clue to prebiotic chemistry",
+    "description": "Samples from asteroid Bennu contain soluble phosphate chains, including triphosphate, a component of ATP. The study does not establish life."
+  },
+  "2026-12-17_astrobiology_earth-ocean-glint": {
+    "title": "OSIRIS-APEX sees Earth’s ocean glint like an exoplanet",
+    "description": "NASA’s OSIRIS-APEX observed Earth’s infrared ocean glint from afar, testing how future telescopes might detect oceans on unresolved exoplanets."
+  },
+  "2026-12-10_black-holes_tight-dual-agn": {
+    "title": "Gravitational lens reveals close supermassive black hole pair",
+    "description": "Gravitational lensing and X-ray spectra revealed two active supermassive black holes about 570 light-years apart in the young universe."
+  },
+  "2026-12-03_exoplanets_toi-1685b-bare-core": {
+    "title": "JWST finds no clear atmosphere on super-Earth TOI-1685b",
+    "description": "JWST transit spectra rule out a substantial clear hydrogen envelope on TOI-1685b. Its proposed light-element-rich core remains an inference."
+  },
+  "2026-12-18_cosmology_ump-dla-1-pristine-galaxy": {
+    "title": "A carbon-poor galaxy preserves clues to the first stars",
+    "description": "Neutral gas in a distant galaxy contains about one eleven-thousandth of the Sun’s carbon abundance, offering clues to early star formation."
+  },
+  "2026-12-16_planet-formation_tess-transiting-exocomets": {
+    "title": "TESS detects 76 possible exocomet transit signals",
+    "description": "TESS observations revealed two dusty exocomet systems. One produced 76 distinct transit signals in 106 days."
+  },
+  "2026-12-12_sun-space-weather_braided-coronal-loop": {
+    "title": "Solar coronal loop offers evidence for magnetic braiding",
+    "description": "Three coronal brightenings followed swirling footpoint motions. The single-loop study supports magnetic braiding as one possible heating process."
+  },
+  "2026-12-08_galaxies_abell-3408-hydrogen-tail": {
+    "title": "MeerKAT sees a 620,000-light-year hydrogen tail in Abell 3408",
+    "description": "A MeerKAT survey found a vast hydrogen tail. X-ray observations support ram pressure as the process stripping gas from the galaxy."
+  },
+  "2026-12-06_stars_psr-j0653-extreme-orbit": {
+    "title": "Two neutron stars share an exceptionally elongated orbit",
+    "description": "Two neutron stars travel in a 79-day orbit with a farthest separation about 260 times their nearest, preserving clues to their formation."
+  },
+  "2026-12-02_black-holes_gaia-dormant-black-hole-census": {
+    "title": "Gaia identifies 26 dormant black holes through stellar wobbles",
+    "description": "Gaia used the tiny orbital wobbles of visible companion stars to identify 26 dormant black holes, including 23 newly reported systems."
+  },
+  "2026-11-28_exoplanets_sub-neptune-mass-recheck": {
+    "title": "Revised sub-Neptune masses reveal different planet interiors",
+    "description": "Reanalysed measurements of four sub-Neptunes suggest different interiors, from Earth-like rock to water-rich worlds or thin hydrogen envelopes."
+  },
+  "2026-10-05_solar-system_enceladus-salt-sorting": {
+    "title": "Cassini’s Enceladus ice grains reveal clues to ocean chemistry",
+    "description": "Laboratory experiments suggest slow freezing may separate salts in Enceladus’s vent droplets, helping explain Cassini’s ice-grain measurements."
+  },
+  "2026-08-31_space-observatory_roman-launches-to-map-the-dark-universe": {
+    "title": "NASA’s Roman Space Telescope launches toward L2",
+    "description": "Nancy Grace Roman pairs wide-field infrared imaging with surveys of dark energy, dark matter and exoplanets. Read about the launch and mission."
+  }
+}

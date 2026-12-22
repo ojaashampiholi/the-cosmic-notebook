@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import NotebookListRow from "./NotebookListRow.astro";
 import { parseTopics } from "../lib/posts.ts";
 import { ARCHIVE_PAGE_SIZE, archiveSlice, newestFirst, pageCount, paginationItems } from "../lib/archive.ts";
-import { SITE_AUTHOR, SITE_NAME, withBase } from "../lib/site.ts";
+import { SITE_NAME, withBase } from "../lib/site.ts";
 const { page } = Astro.props as { page: number };
 const posts = newestFirst(await getCollection("posts"));
 const archivePosts = archiveSlice(posts, page);
@@ -17,8 +17,8 @@ const topicCounts = new Map(topics.map(topic => [topic,posts.filter(post => pars
 const first = (page-1)*ARCHIVE_PAGE_SIZE+1;
 const last = Math.min(page*ARCHIVE_PAGE_SIZE,posts.length);
 ---
-<BaseLayout title={page === 1 ? `Archive | ${SITE_NAME}` : `Archive – Page ${page} | ${SITE_NAME}`}
- description={`Browse astronomy and physics notes ${first}–${last} of ${posts.length} from ${SITE_NAME}, written by ${SITE_AUTHOR}.`}>
+<BaseLayout title={page === 1 ? `Astronomy Discovery Archive | ${SITE_NAME}` : `Astronomy Archive · Page ${page} | ${SITE_NAME}`}
+ description={`Browse source-backed astronomy and space discoveries ${first}–${last} of ${posts.length} by date, object, telescope or scientific question.`}>
   <p class="eyebrow">The archive</p>
   <h1>All discoveries{page > 1 ? ` · Page ${page}` : ""}</h1>
   <p>All {posts.length} notes, organised by month. Find a question, object or telescope.</p>
