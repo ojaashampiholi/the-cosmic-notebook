@@ -134,3 +134,9 @@ npm run preview
 There is no separate license file in this repository. The notebook’s prose is written and curated by Ojaas Hampiholi. The scientific claims belong to the cited papers, observatories, universities, and space agencies — follow those links for the authoritative account.
 
 If you quote or share a note, a suitable short attribution is: **The Cosmic Notebook by Ojaas Hampiholi**.
+
+### Publishing and recovery
+
+The Pages workflow ignores main-branch pushes that contain only files under `automation/state/**`. A push with any article, asset, ledger or code change still builds and deploys. Pull request builds remain unfiltered. If a content-bearing deployment fails, re-run that content-bearing workflow in GitHub Actions and verify the actual note URL; a checkpoint write is not a deployment trigger.
+
+The evidence panel promotes separate labelled paragraphs when the note provides two or more distinct evidence labels (Measured, Observed, Inferred, Modelled/Modeled or Not established). A lone label remains in the note; model predictions are not renamed measurements.

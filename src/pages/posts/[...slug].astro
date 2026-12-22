@@ -12,6 +12,7 @@ import {
   markdownToPlain,
   renderMarkdown,
   stripMarkdownSections,
+  splitEvidenceSummary,
 } from "../../lib/markdown.ts";
 import { resolveNoteImage } from "../../lib/note-image.ts";
 import { dailyCuriosityFact } from "../../lib/curiosity-facts.ts";
@@ -53,9 +54,8 @@ const articleMarkdown = stripMarkdownSections(post.data.body, [
   "What to explore next",
   "Sources",
 ]);
-const evidenceBlocks = articleMarkdown.split(/\n\n+/).filter(block => /^\*\*(?:Measured|Inferred):?\*\*:?[ 	]+/i.test(block.trim()));
-const evidenceAvailable = evidenceBlocks.length >= 2;
-const displayMarkdown = evidenceAvailable ? articleMarkdown.split(/\n\n+/).filter(block=>!evidenceBlocks.includes(block)).join("\n\n") : articleMarkdown;
+const { evidenceBlocks, displayMarkdown } = splitEvidenceSummary(articleMarkdown);
+const evidenceAvailable = evidenceBlocks.length > 0;
 const bodyHtml = hasBody ? renderMarkdown(displayMarkdown) : "";
 const notes = (await getCollection("posts")).sort(
   (first, second) => second.data.date.getTime() - first.data.date.getTime()

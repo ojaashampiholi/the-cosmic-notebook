@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+    # A recovery checkpoint is not a website change. Mixed pushes still build.
+    paths-ignore:
+      - 'automation/state/**'
   pull_request:
   workflow_dispatch:
 
@@ -39,6 +42,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
 
       - name: Build Astro site
         run: npm run build
