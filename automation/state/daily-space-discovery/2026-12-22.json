@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-22",
+  "status": "active",
+  "stage": "frozen",
+  "outcome": "FROZEN_NOT_COMMITTED",
+  "selection": {
+    "title": "Hera found hundreds of boulders moving around two asteroids",
+    "filename": "2026-12-22_solar-system_hera-orbiting-boulders.json",
+    "topic": "Solar System & Planetary Science",
+    "resultDate": "2026-12-21",
+    "freshnessWindow": "15 days",
+    "primaryUrls": [
+      "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
+      "https://www.esa.int/media/hera-mapping-boulders"
+    ],
+    "coreFacts": [
+      "ESA's Hera mission observed hundreds of boulders moving around the binary asteroid system Didymos and Dimorphos.",
+      "The apparent boulders range from about football size to washing-machine size.",
+      "Their origin and precise nature remain under study, including whether some are debris from DART's 2022 impact."
+    ],
+    "novelty": "Distinct from the recent Bennu chemistry note: this is direct imaging of moving debris around a binary asteroid and its implications for small-body dynamics and spacecraft operations."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": []
+  },
+  "image": {
+    "status": "not_checked"
+  },
+  "publication": {
+    "noteCommit": null,
+    "deployRun": null,
+    "liveUrl": null
+  },
+  "recovery": {
+    "attempts": 0,
+    "lastError": null
+  }
+}
