@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "status": "active",
-  "stage": "draft_validated",
-  "outcome": "FROZEN_NOT_COMMITTED",
+  "stage": "committed",
+  "outcome": "COMMITTED_NOT_LIVE",
   "selection": {
     "title": "Hera found hundreds of boulders moving around two asteroids",
     "filename": "2026-12-22_solar-system_hera-orbiting-boulders.json",
@@ -49,9 +49,9 @@
     "discoveryCheck": true
   },
   "publication": {
-    "noteCommit": null,
+    "noteCommit": "c7b485a5dc8f0e2944bcc522312771e74be1ad7e",
     "deployRun": null,
-    "liveUrl": null
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-22_solar-system_hera-orbiting-boulders/"
   },
   "recovery": {
     "attempts": 0,
