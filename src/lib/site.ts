@@ -12,6 +12,7 @@ export const WEBSITE_ID = `${SITE_CANONICAL_ORIGIN}/#website`;
 export const SITE_LINKS = {
   github: "https://github.com/ojaashampiholi",
   live: `${SITE_CANONICAL_ORIGIN}/`,
+  portfolio: "https://ojaashampiholi.github.io/Portfolio_Ojaas_H/",
   linkedin: "https://www.linkedin.com/in/ojaashampiholi/",
   medium: "https://medium.com/@ojaashampiholi",
   substack: "https://ojaashampiholi.substack.com/",

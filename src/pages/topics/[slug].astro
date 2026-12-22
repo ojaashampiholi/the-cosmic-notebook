@@ -124,7 +124,7 @@ const breadcrumbJsonLd = {
     <span aria-current="page">{topic}</span>
   </nav>
 
-  <header class="topic-header">
+  <div class="topic-lead"><header class="topic-header">
     <p class="eyebrow">Topic notebook</p>
     <h1>{topic}</h1>
     <p class="topic-intro">{description}</p>
@@ -134,9 +134,7 @@ const breadcrumbJsonLd = {
     </p>
   </header>
 
-  <GuideLinks guides={guides.filter(guide => guide.topics.includes(topic))} />
-
-  {starter && (
+  <div class="topic-lead-start">{starter && (
     <section class="topic-starter" aria-labelledby="topic-starter-heading">
       <p class="eyebrow">Start here</p>
       <h2 id="topic-starter-heading">{readingQuestions[topic] ?? `A starting point for ${topic}`}</h2>
@@ -144,7 +142,9 @@ const breadcrumbJsonLd = {
     </section>
   )}
 
-  <section aria-labelledby="topic-notes-heading">
+  <GuideLinks guides={guides.filter(guide => guide.topics.includes(topic))} /></div>
+  </div>
+  <div class="topic-layout"><section aria-labelledby="topic-notes-heading">
     <div class="filter-heading">
       <div>
         <p class="eyebrow">Notes in this field</p>
@@ -164,6 +164,7 @@ const breadcrumbJsonLd = {
     </ul>
   </section>
 
+  <aside class="topic-side">
   <nav class="other-topics" aria-labelledby="other-topics-heading">
     <p class="eyebrow">Keep exploring</p>
     <h2 id="other-topics-heading">Other topic notebooks</h2>
@@ -174,7 +175,7 @@ const breadcrumbJsonLd = {
         ))
       }
     </div>
-  </nav>
+  </nav></aside></div>
 </BaseLayout>
 
 <style>
@@ -270,4 +271,12 @@ const breadcrumbJsonLd = {
   .other-topic-links a:hover {
     border-color: var(--border-strong);
   }
+</style>
+
+<style>
+.topic-lead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:24px;margin-bottom:24px;border-bottom:1px solid var(--border);padding-bottom:22px}
+.topic-lead .topic-header{max-width:none;margin:0}.topic-header h1{margin:8px 0 12px}.topic-header .topic-count{font-size:.85rem;color:var(--accent)}.topic-lead .topic-starter{max-width:none;margin:0;padding:20px;border-left:1px solid var(--border);border-radius:10px}.topic-starter h2{font-size:1.65rem}
+.topic-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,300px);gap:24px;align-items:start}.topic-layout .topic-notes{width:100%;margin:0;padding:0;list-style:none}.topic-side .other-topics{margin:0;padding:16px;background:var(--bg-card);border:1px solid var(--border);border-radius:10px}.topic-side .other-topic-links{display:grid;gap:5px}.topic-side .other-topic-links a{min-height:38px;display:flex;align-items:center;border-radius:6px}.topic-side .other-topics h2{font-size:1.3rem;margin:0 0 10px}
+@media(max-width:800px){.topic-lead,.topic-layout{grid-template-columns:1fr;gap:16px}.topic-side .other-topic-links{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-header h1{font-size:2.25rem}.topic-lead .topic-starter{padding:15px}}
+@media(max-width:360px){.topic-side .other-topic-links{grid-template-columns:1fr}}
 </style>

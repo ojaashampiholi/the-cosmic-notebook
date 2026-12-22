@@ -18,178 +18,29 @@ const buildTime = new Intl.DateTimeFormat("en-IN", {
 ---
 
 <footer class="site-footer">
-  <div class="footer-sky" aria-hidden="true">
-    <span class="footer-orb"></span>
-    <span class="footer-star footer-star-one">✦</span>
-    <span class="footer-star footer-star-two">✧</span>
-    <span class="footer-star footer-star-three">·</span>
+  <div class="footer-credit">
+    <p>Maintained by <a href={withBase("about/")}>{SITE_AUTHOR}</a><span class="footer-separator" aria-hidden="true"> · </span><span class="footer-description">Open access astronomy and physics notes</span></p>
+    <p class="last-updated">Updated {buildDate} · {buildTime}</p>
   </div>
-
-  <div class="footer-line">
-    <span>
-      Maintained by <a href={withBase("about/")}>{SITE_AUTHOR}</a>
-    </span>
-    <span class="footer-divider" aria-hidden="true">·</span>
-    <span>Open access astronomy and physics notes</span>
+  <div class="footer-nav">
+    <nav class="footer-profiles" aria-label="Find Ojaas elsewhere">
+      <a href={SITE_LINKS.portfolio} target="_blank" rel="noreferrer">Portfolio</a>
+      <a href={SITE_LINKS.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href={SITE_LINKS.medium} target="_blank" rel="noreferrer">Medium</a>
+      <a href={SITE_LINKS.substack} target="_blank" rel="noreferrer">Substack</a>
+    </nav>
+    <nav class="footer-quicklinks" aria-label="Notebook links">
+      <a href={withBase("about/")}>About</a><a href={withBase("rss.xml")}>RSS</a>
+    </nav>
   </div>
-
-  <a class="footer-rss" href={withBase("rss.xml")}>Follow new notes via RSS</a>
-
-  <nav class="footer-profiles" aria-label="Find Ojaas elsewhere">
-    <a href={SITE_LINKS.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-    <a href={SITE_LINKS.medium} target="_blank" rel="noreferrer">Medium</a>
-    <a href={SITE_LINKS.substack} target="_blank" rel="noreferrer">Substack</a>
-  </nav>
-
-  <p class="last-updated">
-    Updated {buildDate} · {buildTime}
-  </p>
 </footer>
-
 <style>
-  .site-footer {
-    position: relative;
-    margin-top: 56px;
-    padding: 34px 0 0;
-    overflow: hidden;
-    border-top: 1px solid var(--border);
-    text-align: center;
-  }
-
-  .footer-sky {
-    position: absolute;
-    z-index: 0;
-    inset: 0;
-    pointer-events: none;
-  }
-
-  .footer-line,
-  .footer-rss,
-  .footer-profiles,
-  .last-updated {
-    position: relative;
-    z-index: 1;
-  }
-
-  .footer-line {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.35rem;
-    color: var(--text-muted);
-    font: 0.84rem/1.6 Arial, sans-serif;
-  }
-
-  .footer-line a {
-    color: var(--heading);
-    font-weight: 700;
-  }
-
-  .footer-divider {
-    color: var(--text-faint);
-  }
-
-  .footer-rss {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font: 700 .84rem/1.4 Arial, sans-serif;
-  }
-
-  .footer-profiles {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: .15rem .8rem;
-    margin-top: .25rem;
-    font: 600 .82rem/1.4 Arial, sans-serif;
-  }
-
-  .footer-profiles a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-  }
-
-  .last-updated {
-    margin: 5px 0 0;
-    color: var(--text-faint);
-    font: 0.76rem/1.5 Arial, sans-serif;
-  }
-
-  .footer-orb {
-    position: absolute;
-    right: 10%;
-    bottom: -38px;
-    display: block;
-    width: 74px;
-    height: 74px;
-    border-radius: 50%;
-    background:
-      radial-gradient(
-        circle at 31% 28%,
-        #d9e2ff 0 4%,
-        #7684cf 25%,
-        #334078 62%,
-        #12172e 100%
-      );
-    box-shadow:
-      inset -9px -7px 13px rgba(2, 5, 12, 0.35),
-      0 0 28px var(--orb-glow);
-    opacity: 0.6;
-  }
-
-  .footer-star {
-    position: absolute;
-    color: var(--star);
-    text-shadow: 0 0 14px rgba(202, 214, 255, 0.82);
-    transform-origin: center;
-    animation: bright-star-twinkle 2.8s ease-in-out infinite alternate;
-  }
-
-  .footer-star-one {
-    bottom: 14px;
-    left: 17%;
-    font-size: 0.92rem;
-  }
-
-  .footer-star-two {
-    top: 5px;
-    right: 22%;
-    color: #f1d4ae;
-    font-size: 0.76rem;
-    animation-delay: 900ms;
-  }
-
-  .footer-star-three {
-    right: 35%;
-    bottom: 8px;
-    color: #b8c8ff;
-    font-size: 1.25rem;
-    animation-delay: 1.4s;
-  }
-
-  @keyframes bright-star-twinkle {
-    from {
-      opacity: 0.35;
-      transform: scale(0.82);
-    }
-
-    to {
-      opacity: 1;
-      transform: scale(1.13);
-    }
-  }
-
-  @media (max-width: 600px) {
-    .footer-star-three {
-      display: none;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .footer-star {
-      animation: none;
-    }
-  }
+.site-footer{display:flex;justify-content:space-between;gap:12px 24px;align-items:center;margin:28px 0 0;padding:13px 0 0;border-top:1px solid var(--border);font-family:Arial,sans-serif}
+.footer-credit{min-width:0}.footer-credit p{font: .82rem/1.45 Arial,sans-serif;color:var(--text-muted);margin:0 0 4px}.footer-credit p a{font-weight:700;color:var(--heading)}.footer-credit .last-updated{font-size:.73rem;color:var(--text-faint);margin:0}
+.footer-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 20px}
+.footer-profiles,.footer-quicklinks{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:0}
+.footer-profiles a,.footer-quicklinks a{display:inline-flex;align-items:center;min-height:36px;font:600 .82rem/1.35 Arial,sans-serif;color:var(--accent);text-decoration:none}.footer-profiles a:hover,.footer-quicklinks a:hover{text-decoration:underline}
+.footer-quicklinks{padding-left:16px;border-left:1px solid var(--border)}
+@media(max-width:1040px){.site-footer{align-items:start;gap:8px 18px}.footer-description{display:block}.footer-separator{display:none}}
+@media(max-width:700px){.site-footer{flex-direction:column;align-items:center;text-align:center;gap:3px;margin-top:23px;padding-top:12px}.footer-description{display:inline}.footer-separator{display:inline}.footer-credit p{font-size:.78rem}.footer-credit .last-updated{font-size:.72rem}.footer-nav{justify-content:center;gap:0 12px}.footer-profiles,.footer-quicklinks{justify-content:center;gap:0 12px}.footer-quicklinks{border:0;padding:0}.footer-profiles a,.footer-quicklinks a{min-height:34px;font-size:.8rem}}
 </style>

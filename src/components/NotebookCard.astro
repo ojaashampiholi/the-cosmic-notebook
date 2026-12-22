@@ -468,3 +468,15 @@ const thumbSrc = resolveNoteImage(noteImage, "thumb");
     }
   }
 </style>
+<style>
+/* Keep the signature paper surfaces, small corner/pin details, and a gentle floating feel. */
+.notebook-card-wrap{margin-top:0}
+.notebook-card{transform:rotate(calc(var(--paper-tilt,0deg)*.58));box-shadow:var(--shadow)}
+.notebook-card:hover{transform:translateY(-4px) rotate(calc(var(--paper-tilt,0deg)*-.22));box-shadow:var(--shadow-hover)}
+.notebook-card-wrap.is-home{grid-column:span 2}
+.notebook-card-wrap.is-home .notebook-card{padding:16px 17px 16px 20px}
+.notebook-card-wrap.is-related .notebook-card{transform:none}
+@media(max-width:960px){.notebook-card-wrap.is-home{grid-column:span 3}}
+@media(max-width:700px){.notebook-card,.notebook-card:hover{transform:none}.notebook-card-wrap.is-home{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.notebook-card:hover{transform:none}}
+</style>

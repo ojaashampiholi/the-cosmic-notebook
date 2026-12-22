@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "2026-12-20_solar-system_bennu-polyphosphates",
+    "text": "Asteroid Bennu samples contain triphosphate, part of ATP, a molecule cells use to store and transfer energy. The discovery does not establish that life existed on Bennu.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-12-14_solar-system_venus-spin-climate-habitability",
+    "text": "A model suggests that Venus’s rotation and climate interacted in a way that could have shortened its habitable era. This is a simulation result, not a direct observation of ancient Venus."
+  },
+  {
+    "slug": "2026-12-02_black-holes_gaia-dormant-black-hole-census",
+    "text": "Gaia detected 26 dormant black holes by observing tiny orbital wobbles of visible companion stars, rather than light from the black holes themselves.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-12-10_black-holes_tight-dual-agn",
+    "text": "A natural gravitational lens helped astronomers confirm two active galactic nuclei, powered by supermassive black holes, with a projected separation of about 570 light-years."
+  },
+  {
+    "slug": "2026-12-06_stars_psr-j0653-extreme-orbit",
+    "text": "Two neutron stars travel in an elongated 79-day orbit whose widest separation is around 260 times its closest separation.",
+    "sourceIndex": 2
+  },
+  {
+    "slug": "2026-11-01_cosmology_jwst-glimpse-dark-matter",
+    "text": "Researchers used the abundance of faint galaxies observed by JWST, alongside earlier telescope data, to test models of how dark matter behaved when the first galaxies formed."
+  },
+  {
+    "slug": "2026-12-18_cosmology_ump-dla-1-pristine-galaxy",
+    "text": "Astronomers found a galaxy whose neutral gas contains only about one eleven-thousandth of the Sun’s carbon abundance.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "milky-way-earliest-major-merger",
+    "text": "Measurements of 39 globular clusters point to a dwarf galaxy that merged with the early Milky Way about 11.8 billion years ago."
+  },
+  {
+    "slug": "2026-12-12_sun-space-weather_braided-coronal-loop",
+    "text": "In one observed solar loop, repeated brightenings followed increases in swirling motion and a proxy for magnetic-energy flow at its base by roughly two to four minutes."
+  },
+  {
+    "slug": "2026-11-23_sun-space-weather_ellerman-bombs-reconnection",
+    "text": "The Inouye Solar Telescope measured fields, temperatures and motion in 14 brief flashes, providing evidence of magnetic reconnection near the Sun’s visible surface.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-12-17_astrobiology_earth-ocean-glint",
+    "text": "NASA’s OSIRIS-APEX observed Earth from millions of kilometres away and detected an infrared brightening supported by ocean-glint images.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-12-21_stars_white-dwarf-neutron-star-candidates",
+    "text": "Gaia tracked orbital wobbles of nearby white dwarfs; seventeen systems emerged as possible white dwarf and neutron star pairs, pending follow-up."
+  },
+  {
+    "slug": "2026-12-19_stars_v3101-cyg-brown-dwarf-origin",
+    "text": "Measurements and evolutionary models of V3101 Cyg, a binary with a white dwarf and brown dwarf, suggest it may have formed with the brown dwarf already present.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-11-24_cosmology_euclid-farthest-quasar",
+    "text": "Euclid found a quasar seen when the universe was about 630 million years old; its central black hole was estimated to hold roughly 360 million solar masses.",
+    "sourceIndex": 1
+  },
+  {
+    "slug": "2026-11-09_cosmology_venus-galaxy-cluster-lenses",
+    "text": "Galaxy clusters can act like natural telescopes, bending and amplifying light from more distant objects. A JWST-assisted study mapped 60 such clusters."
+  },
+  {
+    "slug": "2026-12-11_exoplanets_storm-58-candidate-exomoons",
+    "text": "JWST observations suggest three possible young moons orbiting a planet-like object in the Orion Nebula. Dust clumps remain an alternative explanation.",
+    "sourceIndex": 2
+  },
+  {
+    "slug": "2026-12-09_exoplanets_coorbital-sub-neptunes",
+    "text": "Two candidate planets may share a 9.49-day orbit around the same star. Timing and radial-velocity measurements are needed to confirm the interpretation."
+  },
+  {
+    "slug": "2026-12-16_planet-formation_tess-transiting-exocomets",
+    "text": "Astronomers identified 76 distinct dips attributed to comet tails in three TESS observing sectors of one star."
+  },
+  {
+    "slug": "2026-12-07_planet-formation_methanol-survives-collapse",
+    "text": "Methanol appears to retain a similar abundance relative to water as icy material falls toward four of five young stars in one comparison."
+  },
+  {
+    "slug": "2026-11-08_telescopes_lofar-ultradeep-radio-map",
+    "text": "A combined deep radio map made with LOFAR contains 62,916 sources in one patch of sky."
+  },
+  {
+    "slug": "2026-11-06_exoplanets_flip-hidden-planet",
+    "text": "A physics-based digital model removed the glare of a star from an existing JWST observation, revealing the known exoplanet 51 Eridani b where the standard method missed it.",
+    "sourceIndex": 2
+  },
+  {
+    "slug": "2026-12-22_solar-system_hera-orbiting-boulders",
+    "text": "ESA’s Hera spacecraft recorded hundreds of moving objects around the Didymos asteroid pair, roughly football to washing-machine size. Their precise origins remain under study."
+  },
+  {
+    "slug": "s301-sagittarius-a-star-spin",
+    "text": "The star S301 is estimated to reach about 25,000 kilometres per second on its closest approach to Sagittarius A*, over 8 percent of light speed. The black hole’s spin has not yet been measured."
+  },
+  {
+    "slug": "earth-heliosphere",
+    "text": "Simulations indicate the solar wind’s protective bubble may have shrunk inside Earth’s orbit during past encounters with dense interstellar clouds. This is a proposed past history, not a direct observation."
+  },
+  {
+    "slug": "2026-08-31_space-observatory_roman-launches-to-map-the-dark-universe",
+    "text": "The Nancy Grace Roman Space Telescope combines a wide field of view with sharp infrared imaging to study dark energy, dark matter and exoplanets."
+  }
+]

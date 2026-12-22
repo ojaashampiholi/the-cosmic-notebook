@@ -56,14 +56,16 @@ const topics = parseTopics(post.data.topic);
   [data-show-month="true"] .list-month { display: block; }
   .notebook-list-row {
     display: grid;
+    width:100%;
     grid-template-columns: 7rem minmax(0, 1fr) auto;
     align-items: baseline;
     gap: .4rem 1.1rem;
     min-height: 44px;
     padding: .82rem .95rem;
-    background: var(--observatory-slate);
+    background: var(--bg-card);
     border: 1px solid var(--border);
-    border-radius: .6rem;
+    border-radius: 8px;
+    background-image: repeating-linear-gradient(0deg, transparent 0 23px, rgba(166,221,229,.035) 23px 24px);
     color: var(--heading);
     text-decoration: none;
   }
@@ -90,4 +92,8 @@ const topics = parseTopics(post.data.topic);
     .notebook-list-row > div { grid-column: 1; }
     .row-arrow { grid-column: 2; grid-row: 2; }
   }
+</style>
+<style>
+.notebook-list-item{width:100%;list-style:none}.notebook-list-row{width:100%;border-radius:8px;background-color:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--border-strong);padding:15px 12px;grid-template-columns:6.3rem minmax(0,1fr) auto;box-shadow:0 3px 8px rgba(0,0,0,.12)}.notebook-list-row:hover{border-color:var(--accent)}.notebook-list-row h3{font-size:clamp(1.12rem,2vw,1.4rem)}.notebook-list-row h3+p{font-size:.94rem;margin:4px 0}.list-topics{color:var(--accent)}
+@media(max-width:575px){.notebook-list-row{grid-template-columns:1fr auto;padding:12px 10px}.notebook-list-row>div{grid-column:1}.row-arrow{grid-row:2;grid-column:2}}
 </style>
