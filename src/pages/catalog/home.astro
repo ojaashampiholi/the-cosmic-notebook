@@ -1,0 +1,11 @@
+---
+import { getCollection } from "astro:content";
+import NotebookCard from "../../components/NotebookCard.astro";
+import { newestFirst } from "../../lib/archive.ts";
+export const partial = true;
+const posts = newestFirst(await getCollection("posts"));
+---
+<meta name="robots" content="noindex, follow"/>
+<template data-catalogue data-pagefind-ignore>
+  {posts.map((post, index) => <NotebookCard post={post} rank={index + 2} context="homepage" span={2}/>)}
+</template>

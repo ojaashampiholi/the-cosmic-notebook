@@ -1,0 +1,11 @@
+---
+import { getCollection } from "astro:content";
+import NotebookListRow from "../../components/NotebookListRow.astro";
+import { newestFirst } from "../../lib/archive.ts";
+export const partial = true;
+const posts = newestFirst(await getCollection("posts"));
+---
+<meta name="robots" content="noindex, follow"/>
+<template data-catalogue data-pagefind-ignore>
+  {posts.map(post => <NotebookListRow post={post}/>)}
+</template>

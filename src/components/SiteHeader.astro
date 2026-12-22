@@ -6,7 +6,8 @@ const items = [
  {label:"Explore",href:withBase("topics/"),trail:withBase("trails/")},
  {label:"Guides",href:withBase("guides/")},
  {label:"Archive",href:withBase("archives/")},
- {label:"Search",href:withBase("search/")}
+ {label:"Search",href:withBase("search/")},
+ {label:"About",href:withBase("about/")}
 ];
 const active = (item: typeof items[number]) => item.label === "Latest" ? current===item.href : current.startsWith(item.href) || Boolean(item.trail && current.startsWith(item.trail));
 ---
@@ -25,3 +26,5 @@ const active = (item: typeof items[number]) => item.label === "Latest" ? current
 .site-nav a:hover,.site-nav .is-active{color:var(--accent);text-decoration:underline;text-underline-offset:.46em;}
 @media(max-width:720px){.site-header{align-items:flex-start;flex-direction:column;gap:.35rem;margin-bottom:18px;padding-bottom:4px}.site-nav{width:100%;justify-content:space-between;gap:.3rem}.site-nav a{font-size:.85rem;padding:.2rem .15rem}.site-brand{min-height:42px}}
 </style>
+
+<style>@media(max-width:360px){.site-nav{gap:.12rem}.site-nav a{font-size:.75rem;padding:.2rem .08rem}}</style>
