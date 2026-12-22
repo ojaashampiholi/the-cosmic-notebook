@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "status": "active",
-  "stage": "frozen",
+  "stage": "draft_validated",
   "outcome": "FROZEN_NOT_COMMITTED",
   "selection": {
     "title": "Hera found hundreds of boulders moving around two asteroids",
@@ -21,11 +21,32 @@
     "novelty": "Distinct from the recent Bennu chemistry note: this is direct imaging of moving debris around a binary asteroid and its implications for small-body dynamics and spacecraft operations."
   },
   "evidence": {
-    "status": "pending",
-    "sources": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "ESA: Hera asteroid mission versus boulders",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
+      },
+      {
+        "label": "Instituto de Astrofísica de Canarias: More than a simple impact",
+        "url": "https://www.iac.es/en/outreach/news/esas-hera-mission-reveals-first-images-asteroid-dimorphos-after-dart-impact"
+      }
+    ],
+    "measuredVsInferredChecked": true
   },
   "image": {
-    "status": "not_checked"
+    "status": "skipped",
+    "reason": "The relevant ESA source is licensed for editorial use, but the full source GIF could not be transferred reliably through the available publishing tools. Image failure is nonblocking."
+  },
+  "validation": {
+    "bodyWords": 428,
+    "json": true,
+    "requiredFields": true,
+    "topic": true,
+    "humanizer": true,
+    "imagesCheck": true,
+    "build": true,
+    "discoveryCheck": true
   },
   "publication": {
     "noteCommit": null,
