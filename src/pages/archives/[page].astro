@@ -1,25 +1,12 @@
 ---
 import { getCollection } from "astro:content";
-import { withBase } from "../../lib/site.ts";
-
+import ArchivePage from "../../components/ArchivePage.astro";
+import { pageCount } from "../../lib/archive.ts";
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
-  const pages = Math.ceil(
-    Math.max(posts.length - 10, 0) / 30
-  );
-
-  return Array.from(
-    { length: Math.max(pages - 1, 0) },
-    (_, index) => ({
-      params: {
-        page: String(index + 2),
-      },
-    })
-  );
+  return Array.from({ length: pageCount(posts.length)-1 }, (_, index) => ({
+    params: { page: String(index+2) }
+  }));
 }
-
-return Astro.redirect(
-  `${withBase("archives/")}?page=${Astro.params.page}`,
-  301
-);
 ---
+<ArchivePage page={Number(Astro.params.page)} />

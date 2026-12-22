@@ -199,9 +199,15 @@ function addSitemaps(urls) {
   urls.add(absoluteUrl("/sitemap-0.xml"));
 }
 
-function addListingHubs(urls) {
-  urls.add(absoluteUrl("/"));
+function addArchivePages(urls, notes) {
   urls.add(absoluteUrl("/archives/"));
+  for (let page = 2; page <= Math.ceil(notes.length / 30); page++) {
+    urls.add(absoluteUrl(`/archives/${page}/`));
+  }
+}
+function addListingHubs(urls, notes) {
+  urls.add(absoluteUrl("/"));
+  addArchivePages(urls, notes);
   urls.add(absoluteUrl("/topics/"));
   urls.add(absoluteUrl("/rss.xml"));
   urls.add(absoluteUrl("/llms.txt"));
@@ -228,7 +234,7 @@ function topicsFromRaw(raw) {
 
 export function allPingUrls(notes) {
   const urls = new Set();
-  addListingHubs(urls);
+  addListingHubs(urls, notes);
   urls.add(absoluteUrl("/about/"));
   urls.add(absoluteUrl("/robots.txt"));
   const guideSlugs = loadGuideSlugs();
@@ -331,7 +337,7 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
         addTopics(urls, topicsFromRaw(previous));
       }
 
-      addListingHubs(urls);
+      addListingHubs(urls, notes);
       continue;
     }
 
@@ -349,7 +355,7 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
         addTopics(urls, note.topics);
       }
 
-      addListingHubs(urls);
+      addListingHubs(urls, notes);
       continue;
     }
 
@@ -367,7 +373,7 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
       filePath === "src/pages/archives.astro" ||
       filePath === "src/pages/archives/[page].astro"
     ) {
-      urls.add(absoluteUrl("/archives/"));
+      addArchivePages(urls, notes);
       continue;
     }
 

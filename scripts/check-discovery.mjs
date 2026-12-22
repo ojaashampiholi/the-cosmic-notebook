@@ -81,6 +81,12 @@ function testUrlSelection() {
   assertOmits(added, absoluteUrl("/about/"));
   assertOmits(added, absoluteUrl("/topics/exoplanets/"));
 
+  const many = Array.from({length: 61}, (_, i) => ({id: `note-${i}`, date:"2026-12-22", topics:[]}));
+  const archive = urlsForChanges([{status:"M",path:"src/pages/archives.astro"}],many);
+  assertIncludes(archive,absoluteUrl("/archives/2/"));
+  assertIncludes(archive,absoluteUrl("/archives/3/"));
+  assertOmits(archive,absoluteUrl("/archives/4/"));
+
   const about = urlsForChanges(
     [{ status: "M", path: "src/pages/about.astro" }],
     sample
@@ -232,8 +238,8 @@ function testDist() {
   for (const entry of entries) {
     assert.ok(entry.loc, "sitemap entry missing loc");
     assert.ok(
-      !/\/archives\/\d+\/?$/.test(entry.loc),
-      `redirect archive URL should not be in the sitemap: ${entry.loc}`
+      !/\/catalog\//.test(entry.loc),
+      `internal filter catalogue should not be in the sitemap: ${entry.loc}`
     );
 
     const expected = lastmodForUrl(entry.loc, notes);
@@ -265,6 +271,22 @@ function testDist() {
   assertIncludes(locs, absoluteUrl("/"));
   assertIncludes(locs, absoluteUrl("/about/"));
   assertIncludes(locs, absoluteUrl("/archives/"));
+  for (let page = 2; page <= Math.ceil(notes.length / 30); page++) assertIncludes(locs, absoluteUrl(`/archives/${page}/`));
+  const allArchiveLinks = [];
+  for (let page = 1; page <= Math.ceil(notes.length / 30); page++) {
+    const route = page === 1 ? "/archives/" : `/archives/${page}/`;
+    const file = path.join(dist, route.replace(/^\//, ""), "index.html");
+    const html = readFileSync(file, "utf8");
+    assert.match(html, /<html[^>]*lang="en"/, route);
+    assert.ok(html.includes(`rel="canonical" href="${absoluteUrl(route)}"`), route);
+    const links = [...html.matchAll(/class="notebook-list-row" href="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(links.length, Math.min(30, notes.length - (page-1)*30), route);
+    allArchiveLinks.push(...links);
+  }
+  assert.equal(new Set(allArchiveLinks).size, notes.length);
+  for (const note of notes) assertIncludes(allArchiveLinks, `/the-cosmic-notebook/posts/${note.id}/`);
+  const home = readFileSync(path.join(dist, "index.html"), "utf8");
+  assert.equal([...home.matchAll(/\bdata-post-card\b/g)].length, Math.min(9, notes.length-1));
   assertIncludes(locs, absoluteUrl("/topics/"));
   assertIncludes(locs, absoluteUrl("/rss.xml"));
 
@@ -348,8 +370,14 @@ function testDist() {
       continue;
     }
 
-    checkedPages += 1;
     const relative = path.relative(dist, file);
+    if (/^catalog\/(home|archive)\/index\.html$/.test(relative)) {
+      assert.match(html, /<meta name="robots" content="noindex, follow"/, relative);
+      assert.match(html, /<template data-catalogue data-pagefind-ignore/, relative);
+      assert.equal([...html.matchAll(/\bdata-post-card\b/g)].length, notes.length, relative);
+      continue;
+    }
+    checkedPages += 1;
     assert.match(html, /<html[^>]*lang="en"/, relative);
 
     const description = html.match(

@@ -5,17 +5,15 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import NewSinceLastVisit from "../components/NewSinceLastVisit.astro";
 import NotebookCard from "../components/NotebookCard.astro";
 import ReadingTrailFeature from "../components/ReadingTrailFeature.astro";
-import { scatterSpans } from "../lib/paper.ts";
+import { HOME_NOTE_LIMIT, newestFirst } from "../lib/archive.ts";
 import { topicHref } from "../lib/topics.ts";
 import { resolveNoteImage } from "../lib/note-image.ts";
 import { SITE_LINKS, postHref, withBase } from "../lib/site.ts";
 
-const posts = (await getCollection("posts")).sort(
-  (first, second) => second.data.date.getTime() - first.data.date.getTime()
-);
+const posts = newestFirst(await getCollection("posts"));
 
 const latestPost = posts[0];
-const latestPostLimit = 10;
+const latestPostLimit = HOME_NOTE_LIMIT;
 const leadImage=latestPost && resolveNoteImage(latestPost.data.image,"full");
 const leadDate=latestPost?.data.date.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
 const quickTopics=[
@@ -24,7 +22,7 @@ const quickTopics=[
  {name:"Solar System & Planetary Science",desc:"Our cosmic neighbourhood"},
  {name:"Cosmology & Early Universe",desc:"The universe on its largest scales"}
 ];
-const spans = scatterSpans(posts.length, true);
+const visitTitles = posts.map(post => [postHref(post.id), post.data.title]);
 
 const topics = [
   ...new Set(
@@ -81,13 +79,13 @@ const topicCounts = new Map(
     </div>}
     <ReadingTrailFeature posts={posts} />
   </section>
-  <NewSinceLastVisit />
+  <NewSinceLastVisit titles={visitTitles} />
   <section class="quick-topics" aria-labelledby="topic-intro">
     <div class="section-heading"><div><p class="eyebrow">Choose your curiosity</p><h2 id="topic-intro">Explore the universe</h2></div><a href={withBase("topics/")}>All {topics.length} topics →</a></div>
     <div class="topic-shortcuts">{quickTopics.map(t=><a href={topicHref(t.name)}><h3>{t.name}</h3><p>{t.desc}</p><span>{topicCounts.get(t.name) ?? 0} notes →</span></a>)}</div>
     <p class="guide-prompt"><a href={guideIndexHref}>Astronomy guides →</a> Learn the methods behind the notes.</p>
   </section>
-  <section class="topic-filter-section" data-post-browser>
+  <section class="topic-filter-section" data-post-browser data-catalogue-url={withBase("catalog/home/")} data-note-total={posts.length}>
     <div class="filter-heading">
       <div>
         <p class="eyebrow">Latest notes · filter by topic</p>
@@ -95,7 +93,7 @@ const topicCounts = new Map(
       </div>
     </div>
 
-    <div class="topic-filters" role="group" aria-label="Filter posts by topic">
+    <div class="topic-filters" role="group" aria-label="Filter posts by topic" data-home-filter hidden>
       <button
         class="topic-filter is-active"
         type="button"
@@ -120,30 +118,18 @@ const topicCounts = new Map(
     </div>
 
     <p class="filter-status" data-filter-status aria-live="polite">
-      Showing the 10 newest notes.
+      Today’s featured note plus {Math.min(9, Math.max(0, posts.length-1))} recent discoveries. {posts.length} published notes in total.
     </p>
 
     <ul class="notebook-scatter home-notes" data-post-list>
       {
-        posts.map((post, index) => (
-          <>
-            {index === 1 && (
-              <li class="mobile-stack-label" data-stack-label>
-                Earlier notes
-              </li>
-            )}
-            <NotebookCard
-              post={post}
-              rank={index + 2}
-              context="homepage"
-              span={spans[index]}
-              hidden={index === 0 || index >= latestPostLimit}
-            />
-          </>
+        posts.slice(1, latestPostLimit).map((post, index) => (
+          <NotebookCard post={post} rank={index + 3} context="homepage" span={2} />
         ))
       }
     </ul>
 
+    <noscript><p><a href={withBase("topics/")}>Browse notes by topic</a>.</p></noscript>
     <p class="empty-state" data-empty-state hidden>
       No notes match those topics yet.
     </p>
@@ -151,15 +137,15 @@ const topicCounts = new Map(
     <div
       class="archive-prompt"
       data-archive-prompt
-      data-archive-base={`${import.meta.env.BASE_URL}/archives/`}
-      hidden
+      data-archive-base={withBase("archives/")}
+      hidden={posts.length <= latestPostLimit}
     >
-      <p data-archive-message></p>
+      <p data-archive-message>There are {Math.max(0, posts.length - latestPostLimit)} more notes in the archive.</p>
 
       <a
         class="archive-link"
         data-archive-link
-        href={`${import.meta.env.BASE_URL}/archives/`}
+        href={withBase("archives/")}
       >
         Explore the archive →
       </a>
@@ -223,162 +209,71 @@ const topicCounts = new Map(
 </BaseLayout>
 
 <script>
+  import { lazyCatalogue, matchTopics } from "../lib/filter-catalog.ts";
+  import { HOME_NOTE_LIMIT } from "../lib/archive.ts";
   const browser = document.querySelector<HTMLElement>("[data-post-browser]");
-
   if (browser) {
-    const postCards = Array.from(
-      browser.querySelectorAll<HTMLElement>("[data-post-card]")
-    );
-    const topicButtons = Array.from(
-      browser.querySelectorAll<HTMLButtonElement>("[data-topic-filter]")
-    );
-    const allPostsButton = browser.querySelector<HTMLButtonElement>(
-      "[data-filter-all]"
-    );
-    const filterStatus = browser.querySelector<HTMLElement>(
-      "[data-filter-status]"
-    );
-    const emptyState = browser.querySelector<HTMLElement>("[data-empty-state]");
-    const stackLabel = browser.querySelector<HTMLElement>("[data-stack-label]");
-    const archivePrompt = browser.querySelector<HTMLElement>(
-      "[data-archive-prompt]"
-    );
-    const archiveMessage = browser.querySelector<HTMLElement>(
-      "[data-archive-message]"
-    );
-    const archiveLink = browser.querySelector<HTMLAnchorElement>(
-      "[data-archive-link]"
-    );
-    const selectedTopics = new Set<string>();
-    const maximumVisiblePosts = 10;
-
-    function cardMatchesSelectedTopics(card: HTMLElement) {
-      if (selectedTopics.size === 0) {
-        return true;
+    const list = browser.querySelector<HTMLElement>("[data-post-list]")!;
+    const initial = Array.from(list.children);
+    const topicButtons = Array.from(browser.querySelectorAll<HTMLButtonElement>("[data-topic-filter]"));
+    const filters = browser.querySelector<HTMLElement>("[data-home-filter]")!;
+    const all = browser.querySelector<HTMLButtonElement>("[data-filter-all]")!;
+    const status = browser.querySelector<HTMLElement>("[data-filter-status]")!;
+    const empty = browser.querySelector<HTMLElement>("[data-empty-state]")!;
+    const prompt = browser.querySelector<HTMLElement>("[data-archive-prompt]")!;
+    const message = browser.querySelector<HTMLElement>("[data-archive-message]")!;
+    const archive = browser.querySelector<HTMLAnchorElement>("[data-archive-link]")!;
+    const basePath = prompt.dataset.archiveBase!;
+    const total = Number(browser.dataset.noteTotal);
+    const load = lazyCatalogue(browser.dataset.catalogueUrl!);
+    const selected = new Set<string>();
+    let revision = 0;
+    filters.hidden = false;
+    async function update() {
+      const ticket = ++revision;
+      for (const button of topicButtons) {
+        const active = selected.has(button.dataset.topicFilter!);
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
       }
-
-      const cardTopics = JSON.parse(card.dataset.topics ?? "[]") as string[];
-      return cardTopics.some((topic) => selectedTopics.has(topic));
-    }
-
-    function setCardVisibility(card: HTMLElement, isVisible: boolean) {
-      card.hidden = !isVisible;
-      card.style.setProperty(
-        "display",
-        isVisible ? "flex" : "none",
-        "important"
-      );
-    }
-
-    function updateArchiveLink() {
-      if (!archivePrompt || !archiveLink || !archiveMessage) {
-        return;
-      }
-
-      const matchingCards = postCards.filter(cardMatchesSelectedTopics);
-      const remainingCount = Math.max(
-        matchingCards.length - maximumVisiblePosts,
-        0
-      );
-
-      archivePrompt.hidden = remainingCount === 0;
-
-      if (remainingCount === 0) {
-        return;
-      }
-
-      archiveMessage.textContent =
-        remainingCount === 1
-          ? "There is 1 more matching note in the archive."
-          : `There are ${remainingCount} more matching notes in the archive.`;
-
-      const basePath = archivePrompt.dataset.archiveBase ?? "/archive/";
-      const parameters = new URLSearchParams();
-
-      if (selectedTopics.size > 0) {
-        parameters.set("topics", [...selectedTopics].join(","));
-      }
-
-      archiveLink.href = parameters.size
-        ? `${basePath}?${parameters.toString()}`
-        : basePath;
-    }
-
-    function applyFilters() {
-      const matchingCards = postCards.filter(cardMatchesSelectedTopics);
-
-      postCards.forEach((card) => {
-        setCardVisibility(card, false);
-      });
-
-      matchingCards.slice(selectedTopics.size === 0 ? 1 : 0, maximumVisiblePosts).forEach((card) => {
-        setCardVisibility(card, true);
-      });
-
-      topicButtons.forEach((button) => {
-        const topic = button.dataset.topicFilter ?? "";
-        const isSelected = selectedTopics.has(topic);
-        button.classList.toggle("is-active", isSelected);
-        button.setAttribute("aria-pressed", String(isSelected));
-      });
-
-      const showingAllPosts = selectedTopics.size === 0;
-
-      if (allPostsButton) {
-        allPostsButton.classList.toggle("is-active", showingAllPosts);
-        allPostsButton.setAttribute("aria-pressed", String(showingAllPosts));
-      }
-
-      if (emptyState) {
-        emptyState.hidden = matchingCards.length !== 0;
-      }
-
-      if (stackLabel) {
-        const heroVisible = postCards[0] && !postCards[0].hidden;
-        stackLabel.hidden = !showingAllPosts || !heroVisible;
-      }
-
-      if (filterStatus) {
-        if (showingAllPosts && matchingCards.length > 0) {
-          filterStatus.textContent = `Today’s featured note plus ${Math.min(maximumVisiblePosts-1,matchingCards.length-1)} recent discoveries. ${matchingCards.length} published notes in total.`;
-        } else if (matchingCards.length === 0) {
-          filterStatus.textContent = "No matching notes found.";
-        } else if (matchingCards.length <= maximumVisiblePosts) {
-          filterStatus.textContent =
-            `Showing all ${matchingCards.length} matching notes.`;
+      all.classList.toggle("is-active", !selected.size);
+      all.setAttribute("aria-pressed", String(!selected.size));
+      const params = new URLSearchParams();
+      if (selected.size) params.set("topics", [...selected].join(","));
+      archive.href = params.size ? basePath + "?" + params.toString() : basePath;
+      let matched = total;
+      try {
+        if (!selected.size) {
+          list.replaceChildren(...initial);
+          status.textContent = `Today’s featured note plus ${Math.min(9, Math.max(0,total-1))} recent discoveries. ${total} published notes in total.`;
         } else {
-          filterStatus.textContent =
-            `Showing the newest ${maximumVisiblePosts} of ${matchingCards.length} matching notes.`;
+          status.textContent = "Loading matching notes…";
+          const cards = await load();
+          if (ticket !== revision) return;
+          const matches = matchTopics(cards, selected);
+          matched = matches.length;
+          list.replaceChildren(...matches.slice(0, HOME_NOTE_LIMIT).map(card => card.cloneNode(true)));
+          status.textContent = matched ? `Showing ${Math.min(matched,HOME_NOTE_LIMIT)} of ${matched} matching notes.` : "No matching notes found.";
         }
+        empty.hidden = matched !== 0;
+        const remaining = Math.max(0, matched - HOME_NOTE_LIMIT);
+        prompt.hidden = remaining === 0;
+        message.textContent = `There ${remaining === 1 ? "is 1 more matching note" : "are " + remaining + " more matching notes"} in the archive.`;
+      } catch {
+        if (ticket !== revision) return;
+        status.textContent = "Topic filters couldn’t load. Recent notes are still available; try the archive.";
+        list.replaceChildren(...initial);
+        empty.hidden = true;
+        prompt.hidden = false;
+        message.textContent = "Continue in the archive.";
       }
-
-      updateArchiveLink();
     }
-
-    allPostsButton?.addEventListener("click", () => {
-      selectedTopics.clear();
-      applyFilters();
-    });
-
-    topicButtons.forEach((button) => {
-      button.addEventListener("click", () => {
-        const topic = button.dataset.topicFilter;
-
-        if (!topic) {
-          return;
-        }
-
-        if (selectedTopics.has(topic)) {
-          selectedTopics.delete(topic);
-        } else {
-          selectedTopics.add(topic);
-        }
-
-        applyFilters();
-      });
-    });
-
-    applyFilters();
+    all.addEventListener("click", () => { selected.clear(); void update(); });
+    topicButtons.forEach(button => button.addEventListener("click", () => {
+      const topic = button.dataset.topicFilter!;
+      if (selected.has(topic)) selected.delete(topic); else selected.add(topic);
+      void update();
+    }));
   }
 </script>
 
@@ -540,3 +435,6 @@ const topicCounts = new Map(
 </style>
 <style>section.reflection{max-width:none;width:100%;margin:36px 0 0}section.reflection .creator-links{grid-template-columns:1fr}@media(max-width:760px){section.reflection{display:block}}</style>
 <style>.reflection-copy{min-width:0}.reflection-copy .eyebrow{margin:0 0 10px}.reflection-copy h2{margin:0 0 14px}.reflection-copy p:not(.eyebrow){margin:0;font-size:1rem;line-height:1.6}.reflection .elsewhere{align-self:start;grid-row:1}.reflection-copy{align-self:start}</style>
+<style>
+[data-home-filter][hidden]{display:none!important}
+</style>

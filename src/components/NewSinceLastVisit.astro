@@ -1,4 +1,7 @@
-<details class="new-notes" data-new-notes hidden>
+---
+const { titles } = Astro.props as { titles: [string, string][] };
+---
+<details class="new-notes" data-new-notes data-visit-titles={JSON.stringify(titles)} hidden>
   <summary><span data-new-count></span></summary>
   <div class="new-notes-body">
     <p>Published since your previous visit to Latest in this browser.</p>
@@ -15,12 +18,7 @@
     const list = panel?.querySelector("[data-new-list]");
     if (!panel || !count || !list) return;
 
-    const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>("[data-post-list] [data-post-card] a.notebook-card"));
-    const titles = new Map(cards.flatMap((card) => {
-      const href = card.getAttribute("href");
-      const title = card.querySelector("h2")?.textContent?.trim();
-      return href && title ? [[href, title] as const] : [];
-    }));
+    const titles = new Map<string,string>(JSON.parse(panel.dataset.visitTitles || "[]"));
     if (!titles.size) return;
 
     const key = "cosmic-notebook:latest-visit:v1";

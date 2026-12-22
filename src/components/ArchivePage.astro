@@ -1,0 +1,271 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NotebookListRow from "./NotebookListRow.astro";
+import { parseTopics } from "../lib/posts.ts";
+import { ARCHIVE_PAGE_SIZE, archiveSlice, newestFirst, pageCount, paginationItems } from "../lib/archive.ts";
+import { SITE_AUTHOR, SITE_NAME, withBase } from "../lib/site.ts";
+const { page } = Astro.props as { page: number };
+const posts = newestFirst(await getCollection("posts"));
+const archivePosts = archiveSlice(posts, page);
+const pages = pageCount(posts.length);
+const pageHref = (number: number) => withBase(number === 1 ? "archives/" : `archives/${number}/`);
+const monthKey = (date: Date) => date.toISOString().slice(0, 7);
+const monthFormat = new Intl.DateTimeFormat("en-GB", { month:"long",year:"numeric",timeZone:"UTC" });
+const topics = [...new Set(posts.flatMap(post => parseTopics(post.data.topic)))].sort((a,b)=>a.localeCompare(b));
+const topicCounts = new Map(topics.map(topic => [topic,posts.filter(post => parseTopics(post.data.topic).includes(topic)).length]));
+const first = (page-1)*ARCHIVE_PAGE_SIZE+1;
+const last = Math.min(page*ARCHIVE_PAGE_SIZE,posts.length);
+---
+<BaseLayout title={page === 1 ? `Archive | ${SITE_NAME}` : `Archive – Page ${page} | ${SITE_NAME}`}
+ description={`Browse astronomy and physics notes ${first}–${last} of ${posts.length} from ${SITE_NAME}, written by ${SITE_AUTHOR}.`}>
+  <p class="eyebrow">The archive</p>
+  <h1>All discoveries{page > 1 ? ` · Page ${page}` : ""}</h1>
+  <p>All {posts.length} notes, organised by month. Find a question, object or telescope.</p>
+  <form class="archive-search-form" action={withBase("search/")} method="get" role="search"><label for="archive-search">Search the notebook</label><div><input id="archive-search" type="search" name="q" placeholder="Search titles, topics and full text…"/><button type="submit">Search</button></div></form>
+  <section class="topic-filter-section" data-archive-browser data-page={page} data-pages={pages} data-total={posts.length} data-base={pageHref(1)} data-catalogue-url={withBase("catalog/archive/")}>
+    <div class="filter-heading" data-archive-js hidden><p class="eyebrow">Browse the archive</p><h2>Filter discoveries</h2></div>
+    <div class="archive-filter-disclosure" data-archive-disclosure hidden>
+      <button class="archive-filter-toggle" type="button" aria-controls="archive-topic-options" aria-expanded="false" data-archive-filter-toggle>Filter by topic <span aria-hidden="true"></span></button>
+      <p class="archive-active-topics" data-archive-active-topics hidden></p>
+    </div>
+    <div class="topic-filters" id="archive-topic-options" role="group" aria-label="Filter archive by topic" data-archive-js hidden>
+      <button class="topic-filter is-active" type="button" data-filter-all aria-pressed="true">All archive notes <span>{posts.length}</span></button>
+      {topics.map(topic=><button class="topic-filter" type="button" data-topic-filter={topic} aria-pressed="false">{topic} <span>{topicCounts.get(topic)}</span></button>)}
+    </div>
+    <noscript><p><a href={withBase("topics/")}>Browse notes by topic</a>.</p></noscript>
+    <p class="filter-status" data-filter-status aria-live="polite">Showing notes {first}–{last} of {posts.length}.</p>
+    <ul class="notebook-scatter" data-archive-list>
+      {archivePosts.map((post,index)=><Fragment>
+        {(index === 0 || monthKey(post.data.date) !== monthKey(archivePosts[index-1].data.date)) && <li class="archive-month" data-archive-month={monthKey(post.data.date)}>{monthFormat.format(post.data.date)}</li>}
+        <NotebookListRow post={post}/>
+      </Fragment>)}
+    </ul>
+    <p class="empty-state" data-empty-state hidden>No archive notes match those topics yet.</p>
+    {pages > 1 && <nav class="pagination" data-pagination aria-label="Archive pages">
+      {page > 1 && <a href={pageHref(page-1)} class="pagination-button pagination-direction" aria-label="Previous archive page">Previous</a>}
+      {paginationItems(pages,page).map(item => item === "ellipsis" ? <span class="pagination-ellipsis" aria-hidden="true">…</span> : <a href={pageHref(item)} aria-label={`${item} archive page`} aria-current={item===page?"page":undefined} class:list={["pagination-button",{ "is-active":item===page }]}>{item}</a>)}
+      {page < pages && <a href={pageHref(page+1)} class="pagination-button pagination-direction" aria-label="Next archive page">Next</a>}
+    </nav>}
+    {pages <= 1 && <nav class="pagination" data-pagination aria-label="Archive pages" hidden></nav>}
+  </section>
+</BaseLayout>
+<script>
+  import { ARCHIVE_PAGE_SIZE, paginationItems, pageCount, archiveSlice } from "../lib/archive.ts";
+  import { lazyCatalogue, matchTopics } from "../lib/filter-catalog.ts";
+  const browser = document.querySelector<HTMLElement>("[data-archive-browser]");
+  if (browser) {
+    const root = browser;
+    const base = root.dataset.base!;
+    const staticPage = Number(root.dataset.page);
+    const pages = Number(root.dataset.pages);
+    const list = root.querySelector<HTMLElement>("[data-archive-list]")!;
+    const initial = Array.from(list.children);
+    const status = root.querySelector<HTMLElement>("[data-filter-status]")!;
+    const initialStatus = status.textContent;
+    const empty = root.querySelector<HTMLElement>("[data-empty-state]")!;
+    const nav = root.querySelector<HTMLElement>("[data-pagination]")!;
+    const initialNav = Array.from(nav.children);
+    const monthExample = list.querySelector<HTMLElement>("[data-archive-month]");
+    const dateFormat = new Intl.DateTimeFormat("en-GB",{month:"long",year:"numeric",timeZone:"UTC"});
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-topic-filter]"));
+    const all = root.querySelector<HTMLButtonElement>("[data-filter-all]")!;
+    const summary = root.querySelector<HTMLElement>("[data-archive-active-topics]")!;
+    const disclosure = root.querySelector<HTMLElement>("[data-archive-disclosure]")!;
+    const toggle = root.querySelector<HTMLButtonElement>("[data-archive-filter-toggle]")!;
+    const selected = new Set<string>();
+    const load = lazyCatalogue(root.dataset.catalogueUrl!);
+    const params = new URLSearchParams(location.search);
+    let currentPage = Number(params.get("page") || staticPage);
+    if (!Number.isInteger(currentPage) || currentPage < 1) currentPage = 1;
+    for (const topic of params.get("topics")?.split(",") ?? []) if (buttons.some(b=>b.dataset.topicFilter===topic)) selected.add(topic);
+    let revision = 0;
+    const href = (number:number) => number === 1 ? base : base + number + "/";
+    if (!selected.size && params.has("page")) location.replace(href(Math.min(pages,currentPage)));
+    root.querySelectorAll<HTMLElement>("[data-archive-js]").forEach(el=>el.hidden=false);
+    root.dataset.archiveFilterEnhanced = "";
+    root.dataset.archiveFilterCollapsed = "";
+    disclosure.hidden = false;
+    toggle.addEventListener("click",()=>{
+      const expanded = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded",String(expanded));
+      root.toggleAttribute("data-archive-filter-collapsed",!expanded);
+    });
+    function syncButtons() {
+      buttons.forEach(button=>{
+        const active=selected.has(button.dataset.topicFilter!);
+        button.classList.toggle("is-active",active);
+        button.setAttribute("aria-pressed",String(active));
+      });
+      all.classList.toggle("is-active",!selected.size);
+      all.setAttribute("aria-pressed",String(!selected.size));
+      summary.hidden=!selected.size;
+      summary.textContent=selected.size ? "Active topics: "+[...selected].join(" · ") : "";
+    }
+    function filteredHref(number:number) {
+      const query=new URLSearchParams({topics:[...selected].join(",")});
+      if(number>1) query.set("page",String(number));
+      return base+"?"+query;
+    }
+    function renderNav(total:number) {
+      nav.replaceChildren();
+      nav.hidden=total<=1;
+      const append=(label:string,number:number,direction=false)=>{
+        const link=document.createElement("a");
+        link.href=filteredHref(number);link.textContent=label;
+        link.className="pagination-button"+(direction?" pagination-direction":"")+(number===currentPage?" is-active":"");
+        link.setAttribute("aria-label",label+" archive page");
+        if(number===currentPage) link.setAttribute("aria-current","page");
+        link.addEventListener("click",event=>{
+          if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0)return;
+          event.preventDefault();currentPage=number;void apply(true);
+        });
+        nav.append(link);
+      };
+      if(currentPage>1)append("Previous",currentPage-1,true);
+      for(const item of paginationItems(total,currentPage)){
+        if(item==="ellipsis"){const span=document.createElement("span");span.className="pagination-ellipsis";span.textContent="…";span.setAttribute("aria-hidden","true");nav.append(span)}
+        else append(String(item),item);
+      }
+      if(currentPage<total)append("Next",currentPage+1,true);
+    }
+    async function apply(scroll=false) {
+      const ticket=++revision;syncButtons();
+      if(!selected.size){
+        if(staticPage!==1 || new URLSearchParams(location.search).has("topics")) {location.assign(base);return}
+        list.replaceChildren(...initial);nav.replaceChildren(...initialNav);nav.hidden=pages<=1;
+        status.textContent=initialStatus;empty.hidden=true;return;
+      }
+      status.textContent="Loading matching notes…";
+      try {
+        const allCards=await load();
+        if(ticket!==revision)return;
+        const matching=matchTopics(allCards,selected);
+        const total=pageCount(matching.length);
+        currentPage=Math.min(Math.max(1,currentPage),total);
+        const visible=archiveSlice(matching,currentPage);
+        const items:HTMLElement[]=[];let prev="";
+        for(const card of visible){
+          const month=card.dataset.month||"";
+          if(month!==prev){
+            const label=monthExample ? monthExample.cloneNode(true) as HTMLElement : document.createElement("li");
+            label.className="archive-month";label.dataset.archiveMonth=month;
+            label.textContent=dateFormat.format(new Date(month+"-01T00:00:00Z"));items.push(label);prev=month;
+          }
+          items.push(card.cloneNode(true) as HTMLElement);
+        }
+        list.replaceChildren(...items);
+        empty.hidden=matching.length!==0;
+        status.textContent=matching.length ? `Showing notes ${(currentPage-1)*ARCHIVE_PAGE_SIZE+1}–${Math.min(currentPage*ARCHIVE_PAGE_SIZE,matching.length)} of ${matching.length}.` : "No archive notes found.";
+        renderNav(total);
+        history.replaceState({}, "",filteredHref(currentPage));
+        const robots=document.querySelector<HTMLMetaElement>('meta[name="robots"]');
+        if(robots)robots.content="noindex, follow";
+        if(scroll)root.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+      }catch{
+        if(ticket!==revision)return;
+        status.textContent="Topic filters couldn’t load. You can still browse the archive pages or choose a topic.";
+        list.replaceChildren(...initial);nav.replaceChildren(...initialNav);nav.hidden=pages<=1;empty.hidden=true;
+      }
+    }
+    all.addEventListener("click",()=>{selected.clear();currentPage=1;void apply()});
+    buttons.forEach(button=>button.addEventListener("click",()=>{
+      const topic=button.dataset.topicFilter!;if(selected.has(topic))selected.delete(topic);else selected.add(topic);
+      currentPage=1;void apply();
+    }));
+    if(selected.size)void apply();else syncButtons();
+  }
+</script>
+<style>
+  .archive-search-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: .15rem;
+    font: 700 .88rem/1.4 Arial, sans-serif;
+  }
+  .archive-search-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .archive-month {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: .75rem;
+    margin-top: .45rem;
+    color: var(--observatory-gold);
+    font: 700 .76rem/1.35 Arial, sans-serif;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .archive-month::after {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    content: "";
+  }
+
+  .archive-month[hidden] { display: none; }
+
+  .archive-filter-disclosure { display: none; }
+
+  @media (max-width: 600px) {
+    [data-archive-filter-enhanced] .filter-heading,
+    [data-archive-filter-collapsed] #archive-topic-options { display: none; }
+
+    .archive-filter-disclosure:not([hidden]) { display: block; }
+
+    .archive-filter-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: .7rem;
+      min-height: 44px;
+      padding: .55rem .85rem;
+      border: 1px solid var(--border-strong);
+      border-radius: .6rem;
+      background: var(--bg-chip);
+      color: var(--heading);
+      cursor: pointer;
+      font: 700 .84rem/1.3 Arial, sans-serif;
+    }
+
+    .archive-filter-toggle:focus-visible {
+      outline: 2px solid var(--observatory-gold);
+      outline-offset: 3px;
+    }
+
+    .archive-filter-toggle span {
+      width: .5rem;
+      height: .5rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+      margin-bottom: .22rem;
+    }
+
+    .archive-filter-toggle[aria-expanded="true"] span {
+      transform: rotate(225deg);
+      margin-bottom: -.22rem;
+    }
+
+    .archive-active-topics {
+      margin: .6rem 0 .2rem;
+      color: var(--text-muted);
+      font: 600 .78rem/1.5 Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    [data-archive-filter-enhanced] #archive-topic-options { margin-top: .6rem; }
+  }
+</style>
+
+<style>
+.archive-search-form{display:grid;gap:7px;margin:20px 0 24px}.archive-search-form label{font:600 .84rem Arial,sans-serif;color:var(--text-muted)}.archive-search-form>div{display:flex;gap:8px}.archive-search-form input::placeholder{color:var(--text-faint)}.archive-search-form input{min-width:0;flex:1;min-height:48px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;color:var(--heading);padding:12px;font:1rem Arial,sans-serif}.archive-search-form button{background:var(--accent);color:var(--sky-deep);border:0;border-radius:8px;font-weight:700;padding:0 17px;cursor:pointer}
+.topic-filter-section{display:grid;grid-template-columns:minmax(200px,245px) minmax(0,1fr);gap:12px 24px;align-items:start;margin:18px 0}.filter-heading{grid-column:1;grid-row:1}.filter-heading h2{font-size:1.4rem}.topic-filters{grid-column:1;grid-row:2 / span 3;display:flex;flex-direction:column;align-items:stretch;gap:6px;background:var(--bg-card);padding:10px;border:1px solid var(--border);border-radius:9px}.topic-filter{text-align:left;min-height:42px;line-height:1.35;white-space:normal;border-radius:7px}.filter-status{grid-column:2;grid-row:1;margin:0;align-self:end}.topic-filter-section .notebook-scatter{display:flex;flex-direction:column;gap:8px;grid-column:2;grid-row:2;margin:0}.topic-filter-section .pagination{grid-column:2;grid-row:3}.topic-filter-section .empty-state{grid-column:2}.archive-month{padding:8px 0;margin-top:5px;font-size:.85rem}
+@media(max-width:760px){.topic-filter-section{display:block}.topic-filters{display:flex;flex-direction:column;gap:3px}.topic-filter-section .notebook-scatter{margin-top:12px}.archive-search-form>div{gap:5px}.archive-search-form input{font-size:.9rem}.archive-search-form button{padding:0 11px}}
+</style>
+<style>
+[data-archive-js][hidden]{display:none!important}
+.pagination-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box;min-height:44px}
+.pagination-direction{text-align:center}
+</style>

@@ -27,7 +27,7 @@ The site is a static Astro build, published with GitHub Pages from this reposito
 | About | https://ojaashampiholi.github.io/the-cosmic-notebook/about/ |
 | LLM-readable catalogue | https://ojaashampiholi.github.io/the-cosmic-notebook/llms.txt |
 
-Homepage and archive cards open the in-site post (`/the-cosmic-notebook/posts/{slug}/`). Primary sources stay on the expanded note, with a quieter “Primary source” link on the card so the main click path never jumps out to Nature, NASA, or similar.
+Homepage note previews and archive rows open the in-site post (`/the-cosmic-notebook/posts/{slug}/`). Original source links appear on the expanded note. The homepage serves the day's feature and nine recent preview cards; the archive serves 30 chronological notes per page at `/archives/`, `/archives/2/` and onward. Ordinary links work without JavaScript. Multi-topic filters load an inert, same-origin catalogue only on demand and preserve paper styling; full-text search still uses Pagefind. Existing `?page=` archive links resolve to the numbered pages when JavaScript is available. The catalogue routes and search page are excluded from the sitemap; numbered archive pages have their own canonical URLs.
 
 Each full note ends with one **Sources** block for the original papers and institutions, then a separate **Related notes** section: four existing posts, ranked by shared topic and then recency. If fewer than four notes share a topic, the remaining cards are other recent notes. Related-note links are always internal slug pages, never a second copy of Sources. Article pages use a plain paper sheet; homepage and archive cards keep the mixed paper styles.
 
