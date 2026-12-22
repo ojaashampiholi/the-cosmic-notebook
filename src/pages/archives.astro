@@ -1,8 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import NotebookCard from "../components/NotebookCard.astro";
-import { scatterSpans } from "../lib/paper.ts";
+import NotebookListRow from "../components/NotebookListRow.astro";
+
 import { parseTopics } from "../lib/posts.ts";
 import { SITE_AUTHOR, SITE_NAME, withBase } from "../lib/site.ts";
 
@@ -10,9 +10,9 @@ const allPosts = (await getCollection("posts")).sort(
   (first, second) => second.data.date.getTime() - first.data.date.getTime()
 );
 
-const archivePosts = allPosts.slice(10);
+const archivePosts = allPosts;
 const pageSize = 30;
-const spans = scatterSpans(archivePosts.length, false);
+
 const monthKey = (date: Date) => date.toISOString().slice(0, 7);
 const monthFormat = new Intl.DateTimeFormat("en-GB", {
   month: "long",
@@ -40,22 +40,21 @@ const topicCounts = new Map(
 
 <BaseLayout
   title={`Archive | ${SITE_NAME}`}
-  description={`Earlier source-linked astronomy, physics, and space-science notes from ${SITE_NAME}, written by ${SITE_AUTHOR}.`}
+  description={`All source-linked astronomy, physics, and space-science notes from ${SITE_NAME}, written by ${SITE_AUTHOR}.`}
 >
   <p class="eyebrow">The archive</p>
-  <h1>Earlier discoveries</h1>
+  <h1>All discoveries</h1>
 
   <p>
-    Notes that have moved beyond the latest ten discoveries, kept here for
-    readers who want to keep exploring.
+    All {archivePosts.length} notes, organised by month. Find a question, object or telescope.
   </p>
-  <a class="archive-search-link" href={withBase("search/")}>Search all notes</a>
+  <form class="archive-search-form" action={withBase("search/")} method="get" role="search"><label for="archive-search">Search the notebook</label><div><input id="archive-search" type="search" name="q" placeholder="Search titles, topics and full text…"/><button type="submit">Search</button></div></form>
 
   <section class="topic-filter-section" data-archive-browser>
     <div class="filter-heading">
       <div>
         <p class="eyebrow">Browse the archive</p>
-        <h2>Follow a field of curiosity further back</h2>
+        <h2>Filter discoveries</h2>
       </div>
     </div>
 
@@ -113,13 +112,7 @@ const topicCounts = new Map(
                   {monthFormat.format(post.data.date)}
                 </li>
               )}
-              <NotebookCard
-                post={post}
-                rank={index + 1}
-                context="archive"
-                span={spans[index]}
-                hidden={index >= pageSize}
-              />
+              <NotebookListRow post={post} hidden={index >= pageSize} />
             </Fragment>
           );
         })
@@ -523,4 +516,10 @@ const topicCounts = new Map(
 
     [data-archive-filter-enhanced] #archive-topic-options { margin-top: .6rem; }
   }
+</style>
+
+<style>
+.archive-search-form{display:grid;gap:7px;margin:20px 0 24px}.archive-search-form label{font:600 .84rem Arial,sans-serif;color:var(--text-muted)}.archive-search-form>div{display:flex;gap:8px}.archive-search-form input::placeholder{color:var(--text-faint)}.archive-search-form input{min-width:0;flex:1;min-height:48px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;color:var(--heading);padding:12px;font:1rem Arial,sans-serif}.archive-search-form button{background:var(--accent);color:var(--sky-deep);border:0;border-radius:8px;font-weight:700;padding:0 17px;cursor:pointer}
+.topic-filter-section{display:grid;grid-template-columns:minmax(200px,245px) minmax(0,1fr);gap:12px 24px;align-items:start;margin:18px 0}.filter-heading{grid-column:1;grid-row:1}.filter-heading h2{font-size:1.4rem}.topic-filters{grid-column:1;grid-row:2 / span 3;display:flex;flex-direction:column;align-items:stretch;gap:6px;background:var(--bg-card);padding:10px;border:1px solid var(--border);border-radius:9px}.topic-filter{text-align:left;min-height:42px;line-height:1.35;white-space:normal;border-radius:7px}.filter-status{grid-column:2;grid-row:1;margin:0;align-self:end}.topic-filter-section .notebook-scatter{display:flex;flex-direction:column;gap:8px;grid-column:2;grid-row:2;margin:0}.topic-filter-section .pagination{grid-column:2;grid-row:3}.topic-filter-section .empty-state{grid-column:2}.archive-month{padding:8px 0;margin-top:5px;font-size:.85rem}
+@media(max-width:760px){.topic-filter-section{display:block}.topic-filters{display:flex;flex-direction:column;gap:3px}.topic-filter-section .notebook-scatter{margin-top:12px}.archive-search-form>div{gap:5px}.archive-search-form input{font-size:.9rem}.archive-search-form button{padding:0 11px}}
 </style>

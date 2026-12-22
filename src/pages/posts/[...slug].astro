@@ -2,7 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import GuideLinks from "../../components/GuideLinks.astro";
-import { guides } from "../../lib/guides.ts";
+import { guideIndexHref, guides } from "../../lib/guides.ts";
 import RelatedNotes from "../../components/RelatedNotes.astro";
 import NoteUpdates from "../../components/NoteUpdates.astro";
 import TrailEvidence from "../../components/TrailEvidence.astro";
@@ -14,6 +14,7 @@ import {
   stripMarkdownSections,
 } from "../../lib/markdown.ts";
 import { resolveNoteImage } from "../../lib/note-image.ts";
+import { dailyCuriosityFact } from "../../lib/curiosity-facts.ts";
 import { parseTopics, relatedPosts } from "../../lib/posts.ts";
 import { topicVisual } from "../../lib/topic-visuals.ts";
 import {
@@ -23,6 +24,8 @@ import {
   SITE_AUTHOR,
   SITE_CANONICAL_ORIGIN,
   SITE_NAME,
+  postHref,
+  withBase,
   authorJsonLd,
   organizationJsonLd,
 } from "../../lib/site.ts";
@@ -49,13 +52,17 @@ const articleMarkdown = stripMarkdownSections(post.data.body, [
   "What to explore next",
   "Sources",
 ]);
-const bodyHtml = hasBody ? renderMarkdown(articleMarkdown) : "";
+const evidenceBlocks = articleMarkdown.split(/\n\n+/).filter(block => /^\*\*(?:Measured|Inferred):?\*\*:?[ 	]+/i.test(block.trim()));
+const evidenceAvailable = evidenceBlocks.length >= 2;
+const displayMarkdown = evidenceAvailable ? articleMarkdown.split(/\n\n+/).filter(block=>!evidenceBlocks.includes(block)).join("\n\n") : articleMarkdown;
+const bodyHtml = hasBody ? renderMarkdown(displayMarkdown) : "";
 const notes = (await getCollection("posts")).sort(
   (first, second) => second.data.date.getTime() - first.data.date.getTime()
 );
 const related = relatedPosts(post, notes);
 const postTopics = parseTopics(post.data.topic);
 const primaryTopic = postTopics[0];
+const curiosity = dailyCuriosityFact(post,notes);
 
 const noteImage = post.data.image;
 const noteImageFull = resolveNoteImage(noteImage, "full");
@@ -179,6 +186,7 @@ const breadcrumbJsonLd = {
     </a>
   </nav>
 
+  <div class="note-layout">
   <article
     class="note-page paper-plain"
     data-pagefind-body
@@ -215,7 +223,8 @@ const breadcrumbJsonLd = {
       </p>
     </header>
 
-    <p class="note-lede">{post.data.excerpt}</p>
+    <p class="note-lede"><span class="eyebrow takeaway-label">At a glance</span>{post.data.excerpt}</p>
+    {evidenceAvailable && <section class="evidence-summary" aria-label="Evidence check"><p class="eyebrow">Evidence check</p><div class="evidence-grid">{evidenceBlocks.map(block=><div set:html={renderMarkdown(block)} />)}</div></section>}
 
     {updates.length > 0 && <NoteUpdates updates={updates} />}
 
@@ -274,6 +283,20 @@ const breadcrumbJsonLd = {
     {trailMatch && <TrailNavigation trail={trailMatch.trail} stopIndex={trailMatch.index} />}
 
   </article>
+  <aside class="reading-rail" aria-label="Continue exploring">
+    <div class="reading-rail-sticky">
+    {curiosity && <section class="curiosity-card">
+      <p class="eyebrow"><span aria-hidden="true">✦</span> Cosmic curiosity of the day</p>
+      <h2>Did you know?</h2>
+      <p class="fact-copy">{curiosity.text}</p>
+      <a class="fact-note" href={postHref(curiosity.note.id)}>Read the discovery →</a>
+      <p class="fact-source">Source: <a href={curiosity.source.url} target="_blank" rel="noreferrer">{curiosity.source.label}</a></p>
+    </section>}
+    {related.filter(note=>parseTopics(note.data.topic).includes(primaryTopic) && note.id !== curiosity?.note.id).slice(0,1).map(note=><section><p class="eyebrow">Continue exploring</p><h2><a href={postHref(note.id)}>{note.data.title}</a></h2><a href={postHref(note.id)}>Read related note →</a></section>)}
+    <section class="reading-rail-utilities"><a href="#sources">Original sources ↓</a><a href={guideIndexHref}>Astronomy guides →</a><a href={withBase("rss.xml")}>Follow via RSS →</a></section>
+    </div>
+  </aside>
+  </div>
 
   <GuideLinks guides={guides.filter(guide => guide.notes.includes(post.id))} />
   <RelatedNotes notes={related} />
@@ -285,8 +308,8 @@ const breadcrumbJsonLd = {
     flex-wrap: wrap;
     gap: 6px;
     align-items: center;
-    max-width: 48rem;
-    margin: 0 auto 18px;
+    max-width: none;
+    margin: 0 0 16px;
     color: var(--text-faint);
     font: 600 0.78rem/1.45 Arial, sans-serif;
   }
@@ -336,8 +359,9 @@ const breadcrumbJsonLd = {
   }
 
   .note-page {
-    max-width: 48rem;
-    margin-inline: auto;
+    max-width: none;
+    width: 100%;
+    margin-inline: 0;
     padding: 28px 32px 36px;
     background-color: var(--reading-bg);
     background-image: none;
@@ -538,4 +562,28 @@ const breadcrumbJsonLd = {
       font-size: 0.88rem;
     }
   }
+</style>
+
+<style>
+.breadcrumbs{max-width:none;margin:0 0 16px}.note-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,320px);gap:clamp(18px,3vw,42px);align-items:start}.note-layout .note-page{max-width:none;width:100%;margin:0;min-width:0;padding:clamp(19px,3vw,34px);background:var(--bg-card);box-shadow:none;border-radius:10px}
+.note-header h1{font-size:clamp(2rem,4vw,3.15rem);font-family:Georgia,serif}
+.note-lede{background:var(--sky-deep);padding:15px 18px;border:1px solid var(--border);border-radius:8px;margin:20px 0;font:1.13rem/1.55 Arial,sans-serif}
+.takeaway-label{display:block;margin-bottom:9px}.note-body,.note-aside,.note-figure{max-width:76ch;margin-inline:auto}.note-lede,.evidence-summary{max-width:none}
+.note-body :global(p),.note-aside p,.note-body :global(li){font-size:1.075rem;line-height:1.72}
+.evidence-summary{padding:14px 18px;background:var(--bg-muted);border:1px solid var(--border);border-radius:9px;margin-bottom:24px}.evidence-summary>.eyebrow{margin:0 0 7px}.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.evidence-grid :global(p){margin:0;font:1rem/1.55 Arial,sans-serif}.evidence-grid :global(strong){color:var(--accent)}
+.reading-rail{display:grid;gap:14px}.reading-rail section{padding:16px;background:var(--bg-card);border:1px solid var(--border);border-radius:9px;min-width:0}.reading-rail .eyebrow{margin:0 0 10px}.reading-rail h2{font-size:1.35rem;margin:0 0 10px}.reading-rail h2 a{color:var(--heading);text-decoration:none}.reading-rail p:not(.eyebrow){font-size:.93rem;line-height:1.45;margin:8px 0 12px}.reading-rail a{overflow-wrap:anywhere}
+@media(max-width:900px){.note-layout{grid-template-columns:1fr}.reading-rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.note-page{padding:16px}.evidence-grid,.reading-rail{grid-template-columns:1fr}.note-lede{padding:13px;font-size:1.05rem}.note-header h1{font-size:clamp(1.8rem,7vw,2.35rem)}.note-body :global(p),.note-body :global(li){font-size:1rem;line-height:1.65}}
+</style>
+<style>
+.reading-rail{height:100%;display:block}.reading-rail-sticky{display:grid;gap:14px;min-width:0}.reading-rail .curiosity-card{border-color:var(--border-strong);background:linear-gradient(150deg,#1a3043,var(--bg-card))}.curiosity-card .eyebrow span{color:var(--observatory-gold);font-size:1rem}.curiosity-card .fact-copy{font-size:1rem;line-height:1.55;color:var(--heading)}.curiosity-card .fact-note{display:inline-flex;align-items:center;min-height:36px;font-weight:700}.curiosity-card .fact-source{font-size:.77rem;color:var(--text-faint);margin:8px 0 0;padding-top:7px;border-top:1px solid var(--border)}.reading-rail-utilities{display:grid;gap:4px}.reading-rail-utilities a{min-height:34px;display:flex;align-items:center;font-size:.9rem}
+@media(min-width:901px) and (min-height:750px){.reading-rail-sticky{position:sticky;top:16px}}
+@media(max-width:900px){.reading-rail{height:auto}.reading-rail-sticky{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.reading-rail-sticky{grid-template-columns:1fr}.reading-rail .curiosity-card{padding:16px}}
+</style><style>
+.note-layout .reading-rail{display:block;align-self:stretch;height:auto}
+.note-layout .reading-rail-sticky{display:grid;align-content:start;align-items:start;height:max-content;gap:14px}
+@media(min-width:901px) and (min-height:750px){.note-layout .reading-rail-sticky{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:900px){.note-layout .reading-rail-sticky{grid-template-columns:repeat(2,minmax(0,1fr));position:static;max-height:none;overflow:visible}}
+@media(max-width:600px){.note-layout .reading-rail-sticky{grid-template-columns:1fr}}
 </style>

@@ -574,3 +574,25 @@ p {
   padding: 0;
   list-style: none;
 }
+
+/* Observatory editorial preview: common tokens and a restrained, continuous canvas. */
+:root{
+ --sky-deep:#0d1522;--sky-mid:#0d1522;--sky-horizon:#0d1522;
+ --bg-card:#142234;--bg-header:#142234;--bg-chip:#1a3043;--bg-muted:#17283b;
+ --text:#f1f4f8;--text-muted:#afc0d0;--text-faint:#a1b4c7;--heading:#f1f4f8;
+ --accent:#a6dde5;--accent-strong:#a6dde5;--border:#31465e;--border-strong:#55758b;
+ --observatory-ink:#f1f4f8;--observatory-slate:#142234;--observatory-gold:#f0cc91;
+ --reading-bg:#142234;--reading-ink:#f1f4f8;--reading-heading:#f1f4f8;
+ --paper-bg:#152538;--paper-line:rgba(166,221,229,.12);--paper-dot:rgba(166,221,229,.22);--paper-rule:rgba(166,221,229,.15);--paper-margin:rgba(240,204,145,.27);
+ --card-ink:#afc0d0;--shadow:0 6px 15px rgba(0,0,0,.18);--shadow-hover:0 10px 22px rgba(0,0,0,.28);
+}
+body,body.is-reading{background:var(--sky-deep);font-family:Arial,sans-serif;--text-muted:#afc0d0;--accent-strong:#a6dde5;--reading-heading:#f1f4f8}
+body::before,main::before,.page-sky,.footer-sky{display:none!important}
+main{width:min(1440px,calc(100% - clamp(32px,7.5vw,108px)));padding:18px 0 42px}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.08;letter-spacing:-.035em}
+h2{font-family:Georgia,serif;font-size:clamp(1.35rem,2.2vw,2rem);line-height:1.2;letter-spacing:-.02em;text-transform:none}
+p,li{font-size:1rem;line-height:1.6}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* Paper textures remain on notebook preview cards; reading surfaces are styled separately. */
+html{scroll-behavior:auto}
+@media(max-width:600px){main{width:calc(100% - 32px);padding:9px 0 30px}h1{font-size:clamp(2rem,8vw,2.6rem)}}
