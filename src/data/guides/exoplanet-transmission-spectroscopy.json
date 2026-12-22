@@ -49,7 +49,8 @@
   ],
   "notes": [
     "2026-10-19_exoplanets_wasp-94a-b-two-limbs",
-    "2026-10-26_exoplanets_v1298-tau-b-helium"
+    "2026-10-26_exoplanets_v1298-tau-b-helium",
+    "2026-12-03_exoplanets_toi-1685b-bare-core"
   ],
   "sources": [
     {
@@ -64,5 +65,10 @@
       "title": "Guilluy et al.: repeated helium transits of V1298 Tau b",
       "url": "https://arxiv.org/abs/2610.32815"
     }
-  ]
+  ],
+  "noteContexts": {
+    "2026-10-19_exoplanets_wasp-94a-b-two-limbs": "See how measurements across a transit can distinguish the two sides of a planetary atmosphere.",
+    "2026-10-26_exoplanets_v1298-tau-b-helium": "See how stellar activity complicates interpreting a helium signal from a planet.",
+    "2026-12-03_exoplanets_toi-1685b-bare-core": "See how a nearly featureless JWST spectrum limits one atmosphere model without proving the interior."
+  }
 }

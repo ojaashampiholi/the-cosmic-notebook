@@ -49,7 +49,9 @@
   ],
   "notes": [
     "2026-12-02_black-holes_gaia-dormant-black-hole-census",
-    "2026-11-12_stars_j0008-hidden-heavy-neutron-star"
+    "2026-11-12_stars_j0008-hidden-heavy-neutron-star",
+    "2026-12-21_stars_white-dwarf-neutron-star-candidates",
+    "2026-12-13_stars_red-giant-long-secondary-period"
   ],
   "sources": [
     {
@@ -60,5 +62,11 @@
       "title": "ESO: Gaia BH3 discovery and the ground-based checks",
       "url": "https://www.eso.org/public/news/eso2408/"
     }
-  ]
+  ],
+  "noteContexts": {
+    "2026-12-02_black-holes_gaia-dormant-black-hole-census": "See how measuring stellar motion builds a census of otherwise hidden black holes.",
+    "2026-11-12_stars_j0008-hidden-heavy-neutron-star": "See why a mass estimate can still require another explanation for an unseen companion.",
+    "2026-12-21_stars_white-dwarf-neutron-star-candidates": "See how orbital wobbles and inferred masses reveal candidates rather than confirmed neutron stars.",
+    "2026-12-13_stars_red-giant-long-secondary-period": "See how Gaia positions and radial velocities test whether an observed period is an orbit."
+  }
 }

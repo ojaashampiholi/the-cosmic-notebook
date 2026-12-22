@@ -13,6 +13,9 @@ const posts = defineCollection({
       summary: z.string().trim().min(1),
     })).optional(),
     excerpt: z.string(),
+    // Optional search-result copy is editorial metadata, not a replacement for the visible note.
+    searchTitle: z.string().trim().min(1).max(110).optional(),
+    searchDescription: z.string().trim().min(1).max(300).optional(),
     whyItMatters: z.string(),
     exploreFurther: z.object({
       label: z.string(),
@@ -56,7 +59,7 @@ const posts = defineCollection({
       .optional(),
     /**
      * Optional Markdown body for a longer note page.
-     * Homepage cards, archive cards, and SEO meta still use excerpt / whyItMatters.
+     * Homepage and archive cards use the excerpt. Search metadata can be authored separately.
      * Short JSON notes without this field remain valid.
      */
     body: z.string().optional(),

@@ -8,7 +8,7 @@ import ReadingTrailFeature from "../components/ReadingTrailFeature.astro";
 import { HOME_NOTE_LIMIT, newestFirst } from "../lib/archive.ts";
 import { topicHref } from "../lib/topics.ts";
 import { resolveNoteImage } from "../lib/note-image.ts";
-import { SITE_LINKS, postHref, withBase } from "../lib/site.ts";
+import { SITE_LINKS, SITE_NAME, postHref, withBase } from "../lib/site.ts";
 
 const posts = newestFirst(await getCollection("posts"));
 
@@ -48,11 +48,11 @@ const topicCounts = new Map(
 );
 ---
 
-<BaseLayout>
+<BaseLayout title={`Daily Astronomy & Space Discoveries | ${SITE_NAME}`} description="One source-backed astronomy or space science discovery each day. Explore black holes, exoplanets, galaxies and the evidence behind the latest research.">
   <header class="home-intro">
     <p class="eyebrow">Astronomy · Physics · Space science</p>
     <h1>A new way to look up.</h1>
-    <p class="home-deck">One discovery a day. Clear explanations, the evidence behind them, and what remains unknown.</p>
+    <p class="home-deck">One astronomy discovery a day. Clear explanations, the evidence behind them, and what remains unknown.</p>
   </header>
   <section class="editorial-lead" aria-label="Ways to start reading">
     {latestPost && <div class="lead-card">

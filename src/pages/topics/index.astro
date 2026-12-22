@@ -42,7 +42,7 @@ const ungrouped = topics.filter(topic=>!known.has(topic));
 if(ungrouped.length) groups.push({title:"More fields",desc:"Other topics added to the notebook.",items:ungrouped});
 const canonicalUrl = `${SITE_CANONICAL_ORIGIN}/topics/`;
 const description =
-  "Browse The Cosmic Notebook by astronomy, astrophysics, cosmology, planetary science, space-weather, and fundamental-physics topics.";
+  "Browse astronomy and space discoveries by topic, from black holes and exoplanets to stellar evolution, cosmology and the Solar System.";
 
 const collectionJsonLd = {
   "@type": "CollectionPage",
@@ -92,7 +92,7 @@ const breadcrumbJsonLd = {
 ---
 
 <BaseLayout
-  title={`Topics | ${SITE_NAME}`}
+  title={`Astronomy Topics & Discoveries | ${SITE_NAME}`}
   description={description}
   jsonLd={[collectionJsonLd, breadcrumbJsonLd]}
 >

@@ -4,6 +4,7 @@ import NotebookListRow from "../../components/NotebookListRow.astro";
 import GuideLinks from "../../components/GuideLinks.astro";
 import { guides } from "../../lib/guides.ts";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { topicSearchCopy } from "../../lib/search-copy.ts";
 import { readingQuestions } from "../../lib/reading-questions.ts";
 import { topicStarter } from "../../lib/topic-starts.ts";
 import { parseTopics } from "../../lib/posts.ts";
@@ -51,7 +52,9 @@ const otherTopics = [
 
 const starter = topicStarter(topic, topicPosts);
 const monthKey = (date: Date) => date.toISOString().slice(0, 7);
-const description = topicDescription(topic);
+const editorialDescription = topicDescription(topic);
+const search = topicSearchCopy[topic] ?? { title:topic,description:editorialDescription };
+const description = search.description;
 const canonicalUrl = topicUrl(topic);
 
 const collectionJsonLd = {
@@ -112,7 +115,7 @@ const breadcrumbJsonLd = {
 ---
 
 <BaseLayout
-  title={`${topic} | ${SITE_NAME}`}
+  title={`${search.title} | ${SITE_NAME}`}
   description={description}
   jsonLd={[collectionJsonLd, breadcrumbJsonLd]}
 >
@@ -127,7 +130,7 @@ const breadcrumbJsonLd = {
   <div class="topic-lead"><header class="topic-header">
     <p class="eyebrow">Topic notebook</p>
     <h1>{topic}</h1>
-    <p class="topic-intro">{description}</p>
+    <p class="topic-intro">{editorialDescription}</p>
     <p class="topic-count">
       {topicPosts.length} published {topicPosts.length === 1 ? "note" : "notes"}
       in this topic.

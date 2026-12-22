@@ -295,6 +295,7 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
       filePath === "astro.config.mjs" ||
       filePath === "scripts/discovery.mjs" ||
       filePath === "src/content.config.ts" ||
+      filePath === "src/data/article-search-overrides.json" ||
       filePath.startsWith("public/images/topic-previews/")
     ) {
       all = true;
@@ -309,6 +310,19 @@ export function urlsForChanges(entries, notes, readNote = () => null) {
       for (const matched of [guide, previousGuide]) {
         if (matched) urls.add(absoluteUrl(`/guides/${matched[1]}/`));
       }
+      // Guide changes can alter reciprocal links on both old and newly linked notes.
+      const guideNotes = new Set();
+      for (const source of [filePath, entry.oldPath].filter(Boolean)) {
+        try {
+          if (existsSync(source)) {
+            const current = JSON.parse(readFileSync(source, "utf8"));
+            for (const id of current.notes ?? []) guideNotes.add(id);
+          }
+        } catch { /* malformed data will fail the site build */ }
+        const previous = readNote(source);
+        for (const id of previous?.notes ?? []) guideNotes.add(id);
+      }
+      for (const id of guideNotes) if (notes.some(note => note.id === id)) urls.add(absoluteUrl(`/posts/${id}/`));
       continue;
     }
 

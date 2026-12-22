@@ -10,6 +10,7 @@ export type Guide = {
   diagram: { alt: string; caption: string; labels: [string, string, string] };
   evidence: [string, string, string];
   notes: string[];
+  noteContexts?: Record<string, string>;
   sources: { title: string; url: string }[];
 };
 

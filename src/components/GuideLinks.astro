@@ -1,12 +1,12 @@
 ---
 import { guideHref, type Guide } from "../lib/guides.ts";
-interface Props { guides: Guide[] }
-const { guides } = Astro.props;
+interface Props { guides: Guide[]; postId?: string }
+const { guides, postId } = Astro.props;
 ---
 {guides.length > 0 && (
   <aside class="guide-links" aria-label="Related astronomy guides" data-pagefind-ignore>
     <p>Learn the method</p>
-    <ul>{guides.map((guide) => <li><a href={guideHref(guide.slug)}>{guide.title}</a></li>)}</ul>
+    <ul>{guides.map((guide) => <li><a href={guideHref(guide.slug)}>{guide.title}</a>{postId && guide.noteContexts?.[postId] && <span class="method-context">{guide.noteContexts[postId]}</span>}</li>)}</ul>
   </aside>
 )}
 <style>
@@ -14,4 +14,5 @@ const { guides } = Astro.props;
   p { color: var(--observatory-gold); margin: 0 0 .2rem; font: 700 .77rem/1.4 Arial,sans-serif; text-transform: uppercase; letter-spacing: .04em; }
   ul { margin: 0; padding-left: 1.1rem; }
   a { display: inline-block; padding-block: .28rem; }
+  .method-context { display:block; color: var(--text-muted); font-size: .9rem; line-height:1.45; margin-bottom:.45rem; }
 </style>

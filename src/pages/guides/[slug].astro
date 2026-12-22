@@ -60,7 +60,7 @@ const jsonLd = {
     </section>
     <section aria-labelledby="related-notes">
       <h2 id="related-notes">Read the related notes</h2>
-      <ul>{related.map(note => <li><a href={postHref(note.slug)}>{note.title}</a></li>)}</ul>
+      <ul>{related.map(note => <li><a href={postHref(note.slug)}>{note.title}</a>{guide.noteContexts?.[note.slug] && <span class="guide-note-context">{guide.noteContexts[note.slug]}</span>}</li>)}</ul>
       <p>Browse more on {guide.topics.map((topic, i) => <>{i > 0 && " · "}<a href={topicHref(topic)}>{topic}</a></>)}.</p>
     </section>
     <section aria-labelledby="sources">
@@ -79,6 +79,7 @@ const jsonLd = {
   h2 { font: 650 clamp(1.3rem,3vw,1.65rem)/1.25 Georgia,serif; text-transform: none; letter-spacing: normal; }
   section { margin-block: 1.55rem; }
   section p, li { line-height: 1.6; }
+  .guide-note-context { display:block; color:var(--text-muted); font-size:.9rem; margin-bottom:.6rem; }
   .guide-evidence { padding: .85rem 1rem; border-inline-start: 3px solid var(--observatory-gold); background: var(--bg-muted); }
   .guide-evidence h2, dl { margin: 0 0 .35rem; }
   dt { color: var(--observatory-gold); font-weight: 700; margin-top: .5rem; }
