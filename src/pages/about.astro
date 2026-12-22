@@ -1,4 +1,5 @@
 ---
+import { statsEnabled } from "../lib/reader-stats";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {
   ORG_ID,
@@ -185,6 +186,12 @@ const jsonLd = {
       src={withBase("images/tcn_launch.png")}
       alt="The Cosmic Notebook launch illustration with a desk, lamp, and night sky"
     />
+    {statsEnabled && (
+      <section>
+        <h2>Reader statistics</h2>
+        <p>The Notebook uses <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to count visits without tracking cookies. GoatCounter uses connection information to estimate country. The public counters and map show grouped statistics, not individual visits or precise locations.</p>
+      </section>
+    )}
   </article>
 </BaseLayout>
 

@@ -1,4 +1,5 @@
 ---
+import ReaderCounter from "../../components/ReaderCounter.astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import GuideLinks from "../../components/GuideLinks.astro";
@@ -212,6 +213,7 @@ const breadcrumbJsonLd = {
         <span>{readingMinutes} min read</span>
         <span aria-hidden="true">·</span>
         <a href="#sources">Sources</a>
+        <ReaderCounter mode="article" />
       </p>
     </header>
 
