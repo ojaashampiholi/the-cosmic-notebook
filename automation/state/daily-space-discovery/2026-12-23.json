@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "An ancient star has almost no iron but too many heavy elements",
@@ -33,37 +33,80 @@
     "novelty": "Unlike the December 18 note about a pristine galaxy's gas reservoir, this note explains the measured atmosphere of one ancient Milky Way star and the unresolved origin of its unexpectedly abundant heavy elements."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Aguado et al., The Astrophysical Journal Letters",
+        "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec841",
+        "read": true
+      },
+      {
+        "label": "ESO: Ancient star with unique chemistry",
+        "url": "https://www.eso.org/public/news/eso2616/",
+        "read": true
+      }
+    ],
     "caveats": [
       "The star's age is inferred from its chemistry, not measured directly.",
-      "The mechanism that supplied its heavy elements is unresolved."
+      "The mechanism that supplied its heavy elements is unresolved.",
+      "The orbit is consistent with an early in-situ Milky Way population, but an accreted origin is not excluded."
     ],
-    "claimChecks": []
+    "claimChecks": [
+      "[Fe/H] < -5.6 and no detected iron lines verified against the paper.",
+      "Extreme carbon, nitrogen, oxygen, strontium and barium ratios verified against the paper.",
+      "Faint Population III supernova models reproduce the light-element pattern but not the neutron-capture pattern.",
+      "The i-process is plausible; s-process and r-process origins remain possible."
+    ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How can an ancient star contain almost no iron but unexpectedly large amounts of heavier elements?",
+    "primaryQuery": "DESI 1917 ancient star heavy elements",
+    "supportingConcepts": [
+      "iron-poor stars",
+      "neutron capture",
+      "Population III supernovae",
+      "stellar archaeology"
+    ],
+    "searchEvidence": [
+      {
+        "query": "DESI 1917 ancient star heavy elements",
+        "result": "The primary paper, ESO release and IAC release directly answer the intent."
+      },
+      {
+        "query": "DESI 1917 spectrum figure CC BY 4.0",
+        "result": "ESO image page and Wikimedia licensing record verify a directly relevant CC BY 4.0 observation."
+      }
+    ],
+    "searchStatus": "verified",
+    "expertReview": "Passed after separating measured abundance limits from inferred age, progenitor and birthplace; all numerical claims match the primary paper.",
+    "layReview": "Passed after explaining abundance ratios, neutron capture and why heavy elements relative to scarce iron are not contradictory.",
+    "revision": "Clarified that DESI 1917 is a descendant of the first stars, not a first-generation star, and placed all unresolved mechanisms next to the related evidence.",
+    "metadataStatus": "verified",
+    "contextLink": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/"
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "verified",
+    "reason": "Directly relevant DESI observation; rolling illustrated-note density was below target.",
+    "sourceUrl": "https://www.eso.org/public/images/eso2616a/",
+    "license": "CC BY 4.0",
+    "credit": "DESI",
+    "id": "eso-eso2616a-desi-1917"
   },
   "validation": {
-    "checks": {},
-    "limitations": []
+    "checks": {
+      "json": true,
+      "requiredFields": true,
+      "approvedTopic": true,
+      "bodyWordCount": 559,
+      "humanizerGate": true,
+      "imageFiles": true,
+      "imageLedger": true,
+      "npmBuild": true,
+      "discoveryCheck": true
+    },
+    "limitations": [
+      "The executable checkout lagged the latest main branch, so the current optional search fields were added to its local schema solely for validation. The authoritative Pages build will run against current main."
+    ]
   },
   "publication": {
     "contentCommitSha": null,
@@ -83,7 +126,7 @@
   "recovery": {
     "runId": null,
     "attempts": {
-      "checkpointWrite": 1
+      "checkpointWrite": 2
     },
     "lastError": null,
     "checkpointStatus": "persisted"
