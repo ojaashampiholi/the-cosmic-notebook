@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "An ancient star has almost no iron but too many heavy elements",
@@ -109,11 +109,11 @@
     ]
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "d542c034a1a338677b8e5251942418ee5576c876",
+    "noteBlobSha": "4506591fa2e82e5a68f286ad2a6da0efbce325d1",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-23_stars_desi-1917-heavy-elements/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
@@ -126,7 +126,7 @@
   "recovery": {
     "runId": null,
     "attempts": {
-      "checkpointWrite": 2
+      "checkpointWrite": 3
     },
     "lastError": null,
     "checkpointStatus": "persisted"
