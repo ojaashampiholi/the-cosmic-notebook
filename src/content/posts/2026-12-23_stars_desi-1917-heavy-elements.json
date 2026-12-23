@@ -1,0 +1,34 @@
+{
+  "title": "An ancient star has almost no iron but too many heavy elements",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-23",
+  "freshness": "Peer-reviewed open-access Astrophysical Journal Letters article published on 2026-12-18; selected within the preferred 15-day search window.",
+  "excerpt": "DESI 1917 contains less than one-millionth of the Sun's iron, yet its spectrum shows unusually large amounts of strontium and barium relative to iron. No single tested model explains the whole chemical pattern, leaving the star's heavy-element source unresolved.",
+  "searchTitle": "DESI 1917: an iron-poor star rich in heavy elements",
+  "searchDescription": "DESI 1917 has less than one-millionth of the Sun's iron but unusually high strontium and barium relative to iron. Its heavy-element source remains uncertain.",
+  "whyItMatters": "The oldest surviving stars preserve material made by the first generations of stars. DESI 1917 combines a recognizable early-supernova signature with heavy elements those models cannot reproduce, exposing a missing step in our account of how the young Milky Way acquired its elements.",
+  "exploreFurther": {
+    "label": "Aguado et al., The Astrophysical Journal Letters",
+    "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec841"
+  },
+  "whatToExploreNext": "Which new measurements of lead, yttrium, lanthanum, zirconium and cerium could distinguish among the proposed neutron-capture processes?",
+  "sources": [
+    {
+      "label": "Aguado et al., The Astrophysical Journal Letters",
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec841"
+    },
+    {
+      "label": "ESO: Ancient star with unique chemistry",
+      "url": "https://www.eso.org/public/news/eso2616/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-23-desi-1917.jpg",
+    "thumbSrc": "images/notes/2026-12-23-desi-1917-thumb.jpg",
+    "alt": "A crowded telescopic star field with DESI 1917 marked near the centre",
+    "credit": "DESI",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.eso.org/public/images/eso2616a/"
+  },
+  "body": "## A chemical fossil with a contradiction\n\nDESI 1917 contains less than one-millionth of the Sun's iron, but it is unexpectedly rich in the heavy elements strontium and barium relative to that tiny iron supply. Astronomers have not seen this combination before. It makes the star a chemical fossil from the young Milky Way and a problem for existing models of the first stellar generations.\n\nThe star lies about 14,000 light-years from Earth. The Dark Energy Spectroscopic Instrument first identified it as unusual, then astronomers used the Gran Telescopio Canarias and the UVES spectrograph on ESO's Very Large Telescope for a closer look. A spectrograph splits starlight into wavelengths. Atoms absorb particular wavelengths, leaving patterns that work like chemical fingerprints.\n\nThe high-resolution spectrum contained no detected iron lines. From how faint those lines would have to be, the team calculated an upper limit of [Fe/H] below -5.6. In ordinary language, DESI 1917 has less than one iron atom for every million that would occur at the Sun's iron abundance.\n\n## Heavy compared with almost nothing\n\nThe apparent contradiction comes from how stellar abundances are compared. Iron is measured against hydrogen. Strontium and barium are then measured against iron, and DESI 1917 has very little iron as the reference. Its spectrum still shows real signatures of those heavier elements, with barium more enhanced relative to iron than strontium.\n\nCarbon, nitrogen and oxygen are also extremely abundant relative to iron. Models of faint, low-energy explosions from the first generation of stars can reproduce much of that lighter-element pattern. The best matches use progenitors with roughly 22 to 50 times the Sun's mass. Such explosions eject carbon and oxygen while much of their newly made iron falls back into the collapsed remnant.\n\nThose same models do not produce enough strontium and barium. Both belong to a group built largely through neutron capture, in which atomic nuclei collect neutrons and later transform some into protons. The data therefore point to another source alongside the faint supernova.\n\nOne possibility is an intermediate neutron-capture process, called the i-process, triggered when protons enter a hot helium-burning region in a massive early star. Another is material transferred from an evolved companion star. Slow and rapid neutron-capture routes cannot yet be excluded either. The team did not detect enough additional heavy elements to choose among them, and radial-velocity monitoring has not yet established whether DESI 1917 has a companion.\n\n## What the star can and cannot tell us\n\nIts chemistry suggests DESI 1917 may be more than 13 billion years old, but that age was not measured directly. Its orbit is consistent with an ancient population that formed inside the early Milky Way, although an origin in a smaller galaxy later absorbed by ours remains possible. The star itself is not claimed to be one of the first stars. It is more likely a survivor formed from gas those stars enriched.\n\nThat distinction also separates this result from a recent [chemically primitive galaxy](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/). One preserves early material in distant gas; DESI 1917 preserves it in the atmosphere of a nearby stellar survivor.\n\n**Measured:** no detectable iron lines, strong carbon, nitrogen and oxygen, and unusually high strontium and barium relative to iron.\n\n**Inferred:** an age above 13 billion years, enrichment by at least one early supernova plus another neutron-capture source, and a probable birthplace in the early Milky Way."
+}

@@ -552,6 +552,17 @@
       "credit": "Hiroshi Naraoka et al.; Figure 1 from the Nature Astronomy article",
       "license": "CC BY 4.0",
       "sourceUrl": "https://doi.org/10.1038/s41550-026-03037-8"
+    },
+    {
+      "id": "eso-eso2616a-desi-1917",
+      "note": "2026-12-23_stars_desi-1917-heavy-elements",
+      "files": [
+        "images/notes/2026-12-23-desi-1917.jpg",
+        "images/notes/2026-12-23-desi-1917-thumb.jpg"
+      ],
+      "credit": "DESI",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.eso.org/public/images/eso2616a/"
     }
   ]
 }
