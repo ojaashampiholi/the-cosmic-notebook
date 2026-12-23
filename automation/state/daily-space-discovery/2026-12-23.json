@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "An ancient star has almost no iron but too many heavy elements",
     "filename": "2026-12-23_stars_desi-1917-heavy-elements.json",
@@ -111,14 +111,26 @@
   "publication": {
     "contentCommitSha": "d542c034a1a338677b8e5251942418ee5576c876",
     "noteBlobSha": "4506591fa2e82e5a68f286ad2a6da0efbce325d1",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "d542c034a1a338677b8e5251942418ee5576c876",
+    "deployRunId": 51336682274,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-23_stars_desi-1917-heavy-elements/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http200": true,
+        "title": "DESI 1917: an iron-poor star rich in heavy elements | The Cosmic Notebook",
+        "uniqueDescription": true,
+        "canonicalTrailingSlash": true,
+        "robotsIndexFollow": true,
+        "sourceLinks": true,
+        "uncertaintyWording": true,
+        "sitemap": true,
+        "rss": true,
+        "image200": true,
+        "thumbnail200": true
+      },
+      "indexNow": "accepted 14 URLs with HTTP 200",
       "reason": null,
       "nextAction": null
     }
@@ -126,9 +138,9 @@
   "recovery": {
     "runId": null,
     "attempts": {
-      "checkpointWrite": 3
+      "checkpointWrite": 4
     },
     "lastError": null,
-    "checkpointStatus": "persisted"
+    "checkpointStatus": "published"
   }
 }
