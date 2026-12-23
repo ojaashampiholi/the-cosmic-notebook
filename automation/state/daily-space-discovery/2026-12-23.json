@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "An ancient star has almost no iron but too many heavy elements",
+    "filename": "2026-12-23_stars_desi-1917-heavy-elements.json",
+    "topic": "Stars & Stellar Evolution",
+    "resultDate": "2026-12-18",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Peer-reviewed in The Astrophysical Journal Letters",
+    "primaryUrls": [
+      "https://iopscience.iop.org/article/10.3847/2041-8213/aec841",
+      "https://www.eso.org/public/news/eso2616/"
+    ],
+    "coreFacts": [
+      "No iron lines were detected in DESI 1917, giving an upper limit of less than one-millionth of the Sun's iron abundance.",
+      "The star is strongly enriched in carbon, nitrogen, oxygen, strontium and barium relative to iron.",
+      "Faint first-generation supernova models can explain the light elements but not the full neutron-capture pattern; the heavy-element source remains uncertain."
+    ],
+    "sources": [
+      {
+        "label": "Aguado et al., The Astrophysical Journal Letters",
+        "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec841"
+      },
+      {
+        "label": "ESO: Ancient star with unique chemistry",
+        "url": "https://www.eso.org/public/news/eso2616/"
+      }
+    ],
+    "novelty": "Unlike the December 18 note about a pristine galaxy's gas reservoir, this note explains the measured atmosphere of one ancient Milky Way star and the unresolved origin of its unexpectedly abundant heavy elements."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [
+      "The star's age is inferred from its chemistry, not measured directly.",
+      "The mechanism that supplied its heavy elements is unresolved."
+    ],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": null,
+    "attempts": {
+      "checkpointWrite": 1
+    },
+    "lastError": null,
+    "checkpointStatus": "persisted"
+  }
+}
