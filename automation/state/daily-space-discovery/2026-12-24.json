@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "An Einstein spiral points to a 23-billion-solar-mass black hole",
@@ -50,27 +50,54 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How can stretched copies of a distant galaxy help weigh a black hole that is not visibly feeding?",
+    "primaryQuery": "Einstein spiral gravitational lens black hole",
+    "supportingConcepts": [
+      "gravitational lensing",
+      "radial images",
+      "stellar motions",
+      "inactive black holes"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-24",
+        "query": "Einstein spiral gravitational lens how weigh black hole DCLS 0854-0424 Shajib",
+        "urls": [
+          "https://arxiv.org/abs/2612.37694",
+          "https://betterastroph.org/2026-12-23/sky-digest-2026-12-23"
+        ],
+        "angle": "Explain why inner images add information and why the mass needs stellar motions as a second constraint. Keyword demand not measured."
+      }
+    ],
+    "searchStatus": "verified",
+    "expertReview": "Model and data checked against Figure 1, Figure 8 and Table 2. Keep lookback time distinct from distance and identify the 68% interval as conditional on the baseline model; no population claim.",
+    "layReview": "Explain an apparent spiral versus a real spiral using arcs and spokes, and name the two observations before describing the fit. The lede answers how a quiet black hole can be weighed.",
+    "revision": "Changed the inner-image wording from passes close to appears close, and replaced velocity-dispersion terminology with an explanation of how the stars' line-of-sight motions vary. Rechecked against the primary methods.",
+    "metadataStatus": "verified",
+    "contextLink": "https://ojaashampiholi.github.io/the-cosmic-notebook/guides/gravitational-lensing/"
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
+    "status": "skipped",
+    "reason": "The prior rolling ten contained three illustrated notes. No verified figure-specific reuse terms for the author-created Hubble composite or a directly matching alternate image in the project materials. The verified alternate ESA/Hubble visual depicts a different system and was not used.",
     "sourceUrl": null,
     "license": null,
     "credit": null,
     "id": null
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "requiredFields": true,
+      "approvedTopics": true,
+      "bodyWordCount": 513,
+      "sourceLinks": true,
+      "contextLink": true,
+      "humanizer": true,
+      "searchSchema": true,
+      "scientificReview": true,
+      "layReview": true,
+      "contentImageAndDiscoveryChecks": true,
+      "npmBuild": true
+    },
     "limitations": []
   },
   "publication": {
@@ -91,7 +118,7 @@
   "recovery": {
     "runId": "b214239a-49d8-8329-9051-b9b68deea8a6",
     "attempts": {
-      "checkpointWrite": 2
+      "checkpointWrite": 3
     },
     "lastError": null,
     "checkpointStatus": "persisted"
