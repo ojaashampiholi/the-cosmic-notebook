@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "An Einstein spiral points to a 23-billion-solar-mass black hole",
@@ -27,10 +27,27 @@
     "novelty": "Unlike the December 10 lens-assisted X-ray discovery of an active pair, this result uses distortions and stellar motions to infer the mass of one inactive black hole in the foreground lens itself."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.37694v1",
+        "read": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37694",
+        "read": true
+      }
+    ],
+    "caveats": [
+      "Preprint in peer review.",
+      "Imaging alone supplies only an upper bound; joint model requires stellar dispersion and assumptions about the mass profile.",
+      "One system does not establish a typical mass or growth sequence; independent measurement of this mass not available."
+    ],
+    "claimChecks": [
+      "Figure 1 and main text: HST two-band image and Keck spectroscopy; foreground lens redshift 0.856 and background 2.394.",
+      "Methods, Figures 7 and 8: inner image projects to 1.8 kpc; Keck dispersion 334 ± 28 km/s; their combination bounds central mass.",
+      "Table 2 baseline: log mass 10.36 with 68% interval 10.21 to 10.48, or approximately 23 (16 to 30) billion solar masses."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
@@ -74,7 +91,7 @@
   "recovery": {
     "runId": "b214239a-49d8-8329-9051-b9b68deea8a6",
     "attempts": {
-      "checkpointWrite": 1
+      "checkpointWrite": 2
     },
     "lastError": null,
     "checkpointStatus": "persisted"
