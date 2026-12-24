@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "An Einstein spiral points to a 23-billion-solar-mass black hole",
@@ -101,11 +101,11 @@
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "b294744a24d3108d5199862eeb2b1d32888cbe0b",
+    "noteBlobSha": "09970da490ea6dafd3abf6577774ae15c6401f64",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-24_black-holes_einstein-spiral/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
@@ -118,7 +118,7 @@
   "recovery": {
     "runId": "b214239a-49d8-8329-9051-b9b68deea8a6",
     "attempts": {
-      "checkpointWrite": 3
+      "checkpointWrite": 4
     },
     "lastError": null,
     "checkpointStatus": "persisted"
