@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "An Einstein spiral points to a 23-billion-solar-mass black hole",
     "filename": "2026-12-24_black-holes_einstein-spiral.json",
@@ -103,24 +103,48 @@
   "publication": {
     "contentCommitSha": "b294744a24d3108d5199862eeb2b1d32888cbe0b",
     "noteBlobSha": "09970da490ea6dafd3abf6577774ae15c6401f64",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "b294744a24d3108d5199862eeb2b1d32888cbe0b",
+    "deployRunId": 51593245704,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-24_black-holes_einstein-spiral/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http200": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robotsIndexFollow": true,
+        "rootRobotsNotBlocking": true,
+        "source": true,
+        "guide": true,
+        "qualifiers": true,
+        "sitemap": true,
+        "rss": true,
+        "htmlTitle": "An Einstein spiral points to a 23-billion-solar-mass black hole | The Cosmic Notebook",
+        "metaDescription": "The DCLS 0854-0424 Einstein spiral and stellar motions point to a black hole with the mass of about 23 billion suns. The estimate is preliminary.",
+        "canonicalUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-24_black-holes_einstein-spiral/",
+        "robotsMeta": "index, follow, max-image-preview:large",
+        "servedUrls": [
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-24_black-holes_einstein-spiral/",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+          "404 https://ojaashampiholi.github.io/robots.txt"
+        ]
+      },
+      "indexNow": "Accepted 15 URLs with HTTP 200, including the canonical article URL.",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/51593245704"
   },
   "recovery": {
     "runId": "b214239a-49d8-8329-9051-b9b68deea8a6",
     "attempts": {
-      "checkpointWrite": 4
+      "checkpointWrite": 5
     },
     "lastError": null,
-    "checkpointStatus": "persisted"
+    "checkpointStatus": "published"
   }
 }
