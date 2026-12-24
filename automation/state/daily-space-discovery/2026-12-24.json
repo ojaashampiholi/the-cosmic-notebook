@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "An Einstein spiral points to a 23-billion-solar-mass black hole",
+    "filename": "2026-12-24_black-holes_einstein-spiral.json",
+    "topic": "Black Holes / Gravity & Fundamental Physics",
+    "resultDate": "2026-12-23",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Preliminary arXiv preprint; v1 submitted December 22 UTC (December 23 IST)",
+    "primaryUrls": [
+      "https://arxiv.org/html/2612.37694v1"
+    ],
+    "coreFacts": [
+      "Hubble images of DCLS 0854-0424 show a spiral-like lens configuration; Keck spectroscopy distinguishes the foreground lens from the background source.",
+      "Joint modelling of the Hubble images and Keck stellar velocity dispersion estimates a central black hole of about 23 billion solar masses at a lookback time of 7.1 billion years."
+    ],
+    "sources": [
+      {
+        "label": "Shajib et al.: full preprint",
+        "url": "https://arxiv.org/html/2612.37694v1"
+      }
+    ],
+    "novelty": "Unlike the December 10 lens-assisted X-ray discovery of an active pair, this result uses distortions and stellar motions to infer the mass of one inactive black hole in the foreground lens itself."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "b214239a-49d8-8329-9051-b9b68deea8a6",
+    "attempts": {
+      "checkpointWrite": 1
+    },
+    "lastError": null,
+    "checkpointStatus": "persisted"
+  }
+}
