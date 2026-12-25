@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "A young planet's escaping hydrogen may be falling toward its star",
     "filename": "2026-12-25_exoplanets_ds-tuc-hydrogen.json",
@@ -121,17 +121,46 @@
   "publication": {
     "contentCommitSha": "0f6b397a825a4046b1c323870bb1133763d41906",
     "noteBlobSha": "44c84ceed5feb8e45ce794de7863b891c1bdd9b4",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "0f6b397a825a4046b1c323870bb1133763d41906",
+    "deployRunId": 51792287851,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-25_exoplanets_ds-tuc-hydrogen/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http200": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robotsIndexFollow": true,
+        "rootRobotsNotBlocking": true,
+        "sources": true,
+        "guide": true,
+        "evidenceCaveats": true,
+        "sitemap": true,
+        "rss": true,
+        "image": true,
+        "thumbnail": true,
+        "credit": true,
+        "htmlTitle": "Hubble sees signs of hydrogen falling toward DS Tucanae A | The Cosmic Notebook",
+        "metaDescription": "Hubble saw hydrogen absorption near DS Tucanae A b, consistent with gas falling toward its star. A magnetic flow is the team's proposed explanation.",
+        "canonicalUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-25_exoplanets_ds-tuc-hydrogen/",
+        "robotsMeta": "index, follow, max-image-preview:large",
+        "servedUrls": [
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-25_exoplanets_ds-tuc-hydrogen/",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+          "404 https://ojaashampiholi.github.io/robots.txt",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/images/notes/2026-12-25-ds-tucanae.jpg",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/images/notes/2026-12-25-ds-tucanae-thumb.jpg"
+        ]
+      },
+      "indexNow": "Accepted 14 URLs with HTTP 200, including the article. Not proof of indexing.",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/51792287851"
   },
   "recovery": {
     "runId": "9c9484ed-5134-832f-9ce0-15d7350154ca",
@@ -139,9 +168,10 @@
       "freezeWrite": 1,
       "verifiedWrite": 1,
       "draftWrite": 1,
-      "committedWrite": 1
+      "committedWrite": 1,
+      "publishStateWrite": 1
     },
     "lastError": null,
-    "checkpointStatus": "persisted"
+    "checkpointStatus": "published"
   }
 }
