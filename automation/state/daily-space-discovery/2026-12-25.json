@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "A young planet's escaping hydrogen may be falling toward its star",
@@ -37,10 +37,31 @@
     "novelty": "Unlike the October V1298 Tau b note about distinguishing helium signals from stellar activity, this note explains why the timing and direction of hydrogen absorption suggest an inward flow and what magnetic routing does and does not establish."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.37208v1",
+        "status": "Full author manuscript read; journal DOI confirmed in arXiv record."
+      },
+      {
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+        "status": "Official release verifies journal publication date and context."
+      },
+      {
+        "url": "https://esahubble.org/news/heic2615/",
+        "status": "Official partner release; not independent corroboration."
+      }
+    ],
+    "caveats": [
+      "Absorption is directly measured; planetary origin and inflow geometry are inferred. A magnetic flow is proposed, not directly mapped.",
+      "The red-wing signal was not detected in the 2020 visit. Other causes including stellar ejecta and circumstellar material merit follow-up.",
+      "No long-term loss rate or stripped-core outcome was measured."
+    ],
+    "claimChecks": [
+      "Results 2.1: 16% and 17% egress dimming in 2022 and 2023; 18% before midpoint in 2023, all in selected +100 to +400 km/s band.",
+      "Figure 2 and Methods: three transits observed with Hubble STIS; time-dependent data corrections and stellar activity tracer checks.",
+      "Results 2.2 and Discussion: magnetic channeling is plausible under certain wind and field conditions, with three-dimensional modeling still needed."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
@@ -84,7 +105,8 @@
   "recovery": {
     "runId": "9c9484ed-5134-832f-9ce0-15d7350154ca",
     "attempts": {
-      "freezeWrite": 1
+      "freezeWrite": 1,
+      "verifiedWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
