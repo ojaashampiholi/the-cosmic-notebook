@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "A young planet's escaping hydrogen may be falling toward its star",
@@ -64,28 +64,59 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How does a dip in starlight show that a planet's lost gas may be moving toward its star?",
+    "primaryQuery": "DS Tucanae A b Hubble hydrogen falling toward star",
+    "supportingConcepts": [
+      "ultraviolet hydrogen absorption",
+      "Doppler shift",
+      "atmospheric escape",
+      "stellar magnetic fields"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-25",
+        "query": "DS Tucanae A b Hubble why hydrogen falling toward star Lyman alpha December 2026",
+        "urls": [
+          "https://arxiv.org/html/2612.37208v1",
+          "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "https://esahubble.org/news/heic2615/"
+        ],
+        "angle": "Agency releases lead with magnetic siphoning. Explain why foreground absorption on the red side points inward and separate spectrum, interpretation and illustration. Keyword demand not measured."
+      }
+    ],
+    "searchStatus": "verified",
+    "expertReview": "Checked sample, depth, sign and reference frame against Results 2.1 and Figure 2. Treat redshifted absorption as measured and the inward planetary flow and magnetic cause as inferred. Keep the 2020 non-detection and plausible alternatives.",
+    "layReview": "Put the unexpected inward direction first, then explain why a gas cloud that blocks starlight must be on our side of the star. Explain the illustration and omit a long-term mass-loss number that would suggest a measured countdown.",
+    "revision": "Defined the hydrogen line and the direction from the viewing geometry, kept the numerical change restricted to part of the ultraviolet line, and stated that Hubble did not image the flow.",
+    "metadataStatus": "verified",
+    "contextLink": "https://ojaashampiholi.github.io/the-cosmic-notebook/guides/exoplanet-transmission-spectroscopy/"
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "included",
+    "reason": "ESA/Hubble artwork depicts the study's proposed flow, labeled as artist's concept in published copy and alt. Verified 1200×675 and 480×270 JPEGs and legibility; only resized. Prior rolling window 3 of 10.",
+    "sourceUrl": "https://esahubble.org/images/heic2615a/",
+    "license": "CC BY 4.0",
+    "credit": "NASA, ESA, R. Crawford (STScI)",
+    "id": "esa-hubble-heic2615a-ds-tucanae"
   },
   "validation": {
-    "checks": {},
-    "limitations": []
+    "checks": {
+      "requiredFields": true,
+      "approvedTopics": true,
+      "bodyWordCount": 531,
+      "sourceLinks": true,
+      "contextLink": true,
+      "humanizer": true,
+      "searchSchema": true,
+      "scientificReview": true,
+      "layReview": true,
+      "imageLedger": true,
+      "npmBuild": true,
+      "discoveryBuild": true
+    },
+    "limitations": [
+      "Journal landing page inaccessible to web retrieval; verified DOI and publication via arXiv and agency releases and used the full author manuscript. No independent corroboration required."
+    ]
   },
   "publication": {
     "contentCommitSha": null,
@@ -106,7 +137,8 @@
     "runId": "9c9484ed-5134-832f-9ce0-15d7350154ca",
     "attempts": {
       "freezeWrite": 1,
-      "verifiedWrite": 1
+      "verifiedWrite": 1,
+      "draftWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
