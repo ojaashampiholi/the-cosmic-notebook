@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "A young planet's escaping hydrogen may be falling toward its star",
+    "filename": "2026-12-25_exoplanets_ds-tuc-hydrogen.json",
+    "topic": "Exoplanets",
+    "resultDate": "2026-12-22",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "arXiv v1 submitted December 22 UTC; peer-reviewed Nature Astronomy article announced December 24",
+    "primaryUrls": [
+      "https://www.nature.com/articles/s41550-026-03038-7",
+      "https://arxiv.org/abs/2612.37208",
+      "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    ],
+    "coreFacts": [
+      "Hubble measured extra ultraviolet hydrogen absorption before and just after a transit of DS Tucanae A b, at redshifted line-of-sight velocities of roughly 100 to 400 km/s relative to the star.",
+      "The team interprets the signal as escaping atmospheric hydrogen falling toward the star, with the stellar magnetic field a model-supported explanation."
+    ],
+    "sources": [
+      {
+        "label": "Dos Santos et al., Nature Astronomy",
+        "url": "https://www.nature.com/articles/s41550-026-03038-7"
+      },
+      {
+        "label": "Dos Santos et al., open manuscript",
+        "url": "https://arxiv.org/abs/2612.37208"
+      },
+      {
+        "label": "NASA Hubble research release",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      }
+    ],
+    "novelty": "Unlike the October V1298 Tau b note about distinguishing helium signals from stellar activity, this note explains why the timing and direction of hydrogen absorption suggest an inward flow and what magnetic routing does and does not establish."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "9c9484ed-5134-832f-9ce0-15d7350154ca",
+    "attempts": {
+      "freezeWrite": 1
+    },
+    "lastError": null,
+    "checkpointStatus": "persisted"
+  }
+}
