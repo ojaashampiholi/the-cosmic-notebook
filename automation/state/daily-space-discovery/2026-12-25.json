@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "A young planet's escaping hydrogen may be falling toward its star",
@@ -119,11 +119,11 @@
     ]
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "0f6b397a825a4046b1c323870bb1133763d41906",
+    "noteBlobSha": "44c84ceed5feb8e45ce794de7863b891c1bdd9b4",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-25_exoplanets_ds-tuc-hydrogen/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
@@ -138,7 +138,8 @@
     "attempts": {
       "freezeWrite": 1,
       "verifiedWrite": 1,
-      "draftWrite": 1
+      "draftWrite": 1,
+      "committedWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
