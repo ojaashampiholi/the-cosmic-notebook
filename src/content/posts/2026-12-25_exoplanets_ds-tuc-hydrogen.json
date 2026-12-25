@@ -1,0 +1,38 @@
+{
+  "title": "A young planet's escaping hydrogen may be falling toward its star",
+  "topic": "Exoplanets",
+  "date": "2026-12-25",
+  "freshness": "Author manuscript submitted to arXiv on 2026-12-22 and announced on 2026-12-23; peer-reviewed study published in Nature Astronomy on 2026-12-24. Within the preferred 15-day window.",
+  "excerpt": "Hubble found signs that hydrogen is moving toward the star of a young Neptune-sized planet, DS Tucanae A b. The gas likely escaped from the planet, and the researchers propose that the star's magnetic field helps guide it inward.",
+  "searchTitle": "Hubble sees signs of hydrogen falling toward DS Tucanae A",
+  "searchDescription": "Hubble saw hydrogen absorption near DS Tucanae A b, consistent with gas falling toward its star. A magnetic flow is the team's proposed explanation.",
+  "whyItMatters": "A planet can lose gas without that gas simply blowing away from its star. If the magnetic explanation holds up, it gives astronomers a new way to read the traces young planets leave as they lose their atmospheres.",
+  "exploreFurther": {
+    "label": "Dos Santos et al., full author manuscript",
+    "url": "https://arxiv.org/html/2612.37208v1"
+  },
+  "whatToExploreNext": "Would the same hydrogen signal recur if astronomers watched another transit while also tracking the star's activity?",
+  "sources": [
+    {
+      "label": "Dos Santos et al., full author manuscript",
+      "url": "https://arxiv.org/html/2612.37208v1"
+    },
+    {
+      "label": "NASA Hubble research release",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    },
+    {
+      "label": "ESA/Hubble research release",
+      "url": "https://esahubble.org/news/heic2615/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-25-ds-tucanae.jpg",
+    "thumbSrc": "images/notes/2026-12-25-ds-tucanae-thumb.jpg",
+    "alt": "Artist's concept of DS Tucanae A b with a gas stream bending toward a glowing star along curved magnetic field lines.",
+    "credit": "NASA, ESA, R. Crawford (STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/heic2615a/"
+  },
+  "body": "## Gas going the unexpected way\n\nHubble found signs of hydrogen falling toward the star of DS Tucanae A b, a young planet about the size of Neptune. The gas likely escaped from the planet's atmosphere. Instead of being swept straight away by the star's wind, some of it may be guided inward by the star's magnetic field. Hubble measured changes in ultraviolet light, not the shape of a gas stream. That shape is part of the proposed explanation.\n\nThe planet is about 45 million years old and circles its star roughly every eight days. That puts it close to a young, active star whose high-energy light can heat the outer atmosphere until gas escapes. But launching gas from the planet and deciding where it goes next are two different steps. The puzzle here was the direction of the gas once it was no longer close to the planet.\n\n## How a dip in light gives away motion\n\nHubble watched three transits, when the planet passed in front of its star from our point of view. The astronomers looked at Lyman-alpha, a narrow part of the ultraviolet spectrum where neutral hydrogen absorbs light. The [guide to reading exoplanet atmospheres](https://ojaashampiholi.github.io/the-cosmic-notebook/guides/exoplanet-transmission-spectroscopy/) explains why particular colours dim when starlight passes through gas. In this case, the team also looked at which side of the hydrogen line lost light.\n\nMotion changes the wavelength at which moving gas absorbs. In the events the researchers highlighted, the missing light was on the longer-wavelength side of the line. The shift corresponded to motion away from us at roughly 100 to 400 kilometres per second relative to the star, measured along our line of sight. To block the star's light, the absorbing gas had to be between the star and us. Motion away from us in that geometry therefore points back toward the star.\n\nThe timing gives a second clue. In the 2023 visit, part of the ultraviolet line dimmed by about 18% roughly four hours before the midpoint of the transit, while the planet was still off the face of the star. Hubble also recorded dimming around the end of the crossing in 2022 and 2023, but found no comparable signal on that side of the line in the 2020 transit. The early dip suggests that gas extended well beyond the planet. The changing signal argues against assuming the flow looks the same on every orbit.\n\n## What magnetism might be doing\n\nThe team's model proposes that a sufficiently strong outflow can reach a region where the star's magnetic field can guide part of the escaping material inward. The field acts on charged particles in the flow; the ultraviolet signal traces the neutral hydrogen mixed into it. The illustration shows what that proposed route might look like. It is not a picture of the gas or a measurement of where it lands.\n\nThe authors also call for testing other explanations, including gas ejected by the star or material already around it. Hubble's measurements don't tell us how much atmosphere the planet will ultimately lose. Watching another crossing while tracking the star's activity could help distinguish a flow tied to the planet from changes that originate on the star."
+}

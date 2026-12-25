@@ -563,6 +563,17 @@
       "credit": "DESI",
       "license": "CC BY 4.0",
       "sourceUrl": "https://www.eso.org/public/images/eso2616a/"
+    },
+    {
+      "id": "esa-hubble-heic2615a-ds-tucanae",
+      "note": "2026-12-25_exoplanets_ds-tuc-hydrogen",
+      "files": [
+        "images/notes/2026-12-25-ds-tucanae.jpg",
+        "images/notes/2026-12-25-ds-tucanae-thumb.jpg"
+      ],
+      "credit": "NASA, ESA, R. Crawford (STScI)",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://esahubble.org/images/heic2615a/"
     }
   ]
 }
