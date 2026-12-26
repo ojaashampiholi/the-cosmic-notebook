@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Crater halos reveal buried lava on the Moon's far side",
@@ -56,27 +56,54 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How do impact craters reveal old lava that orbital images cannot see directly?",
+    "primaryQuery": "how lunar dark halo craters reveal buried lava cryptomaria South Pole Aitken",
+    "supportingConcepts": [
+      "lunar basalt",
+      "impact ejecta",
+      "far-side volcanism",
+      "planetary geologic mapping"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-26",
+        "query": "how lunar dark halo craters reveal buried lava cryptomaria South Pole Aitken Whitten 2026",
+        "urls": [
+          "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2",
+          "https://science.nasa.gov/moon/lunar-craters/what-is-the-south-pole-aitken-basin/"
+        ],
+        "angle": "NASA explains the basin and its scarcity of exposed lava; the study explains classification. Show how a crater halo can change the interpretation of a smooth plain. Keyword demand not measured."
+      }
+    ],
+    "searchStatus": "verified",
+    "expertReview": "Checked Figure 6 and sections 4.4, 5.2 and 5.3. Corrected emphasis to inferred volcanic area, not volume or direct dating. The 3.5% to 3.9% estimate applies to the basin, not all far-side terrain.",
+    "layReview": "Start with an impact acting as an excavation. Introduce cryptomaria only after explaining lighter rubble, and use the two map panels as a visual example. Avoid classifier jargon and explain why smooth does not mean lava.",
+    "revision": "Kept the map colors and the Nishina-Hendrix example, distinguished direct orbital measurements from rock interpretation, and added the impact-melt and sample limitations.",
+    "metadataStatus": "verified",
+    "contextLink": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-09-14_solar-system_lunar-ai-model/"
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "included",
+    "reason": "The authors' original Figure 6 compares classification and revised map over an LROC basemap. Verified article's CC BY license, figure anchor, attribution, and resized map legibility. Prior rolling ten: 4 illustrated.",
+    "sourceUrl": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2#psjaeb6c2f6",
+    "license": "CC BY 4.0",
+    "credit": "J. L. Whitten et al., Figure 6 (resized), The Planetary Science Journal 7, 283 (2026), DOI: 10.3847/PSJ/aeb6c2",
+    "id": "iop-psj-aeb6c2-figure6-cryptomaria"
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "requiredFields": true,
+      "approvedTopic": true,
+      "words": 507,
+      "sourceLinks": true,
+      "contextLink": true,
+      "humanizer": true,
+      "searchSchema": true,
+      "expertAndLayReview": true,
+      "images": true,
+      "npmBuild": true,
+      "discoveryBuild": true
+    },
     "limitations": []
   },
   "publication": {
@@ -98,7 +125,8 @@
     "runId": "8659d45d-1aa8-8321-a304-a06b040e382f",
     "attempts": {
       "freezeWrite": 1,
-      "verifiedWrite": 1
+      "verifiedWrite": 1,
+      "draftWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
