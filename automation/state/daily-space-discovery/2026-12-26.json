@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Crater halos reveal buried lava on the Moon's far side",
@@ -107,11 +107,11 @@
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "5bef3496534550ae2d7247387a25bdc785cc7d8b",
+    "noteBlobSha": "d38fef336c1b42064b414418589d3140e94b50fe",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-26_solar-system_lunar-buried-lava/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
@@ -126,7 +126,8 @@
     "attempts": {
       "freezeWrite": 1,
       "verifiedWrite": 1,
-      "draftWrite": 1
+      "draftWrite": 1,
+      "committedWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
