@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Crater halos reveal buried lava on the Moon's far side",
     "filename": "2026-12-26_solar-system_lunar-buried-lava.json",
@@ -109,17 +109,46 @@
   "publication": {
     "contentCommitSha": "5bef3496534550ae2d7247387a25bdc785cc7d8b",
     "noteBlobSha": "d38fef336c1b42064b414418589d3140e94b50fe",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "5bef3496534550ae2d7247387a25bdc785cc7d8b",
+    "deployRunId": 51954081611,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-26_solar-system_lunar-buried-lava/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http200": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robotsIndexFollow": true,
+        "rootRobotsNotBlocking": true,
+        "sources": true,
+        "related": true,
+        "qualifiers": true,
+        "sitemap": true,
+        "rss": true,
+        "image": true,
+        "thumbnail": true,
+        "credit": true,
+        "htmlTitle": "Buried lunar lava mapped in the South Pole-Aitken basin | The Cosmic Notebook",
+        "metaDescription": "Dark crater halos helped researchers map buried lava on the Moon's far side and distinguish it from smooth plains made of impact debris.",
+        "canonicalUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-26_solar-system_lunar-buried-lava/",
+        "robotsMeta": "index, follow, max-image-preview:large",
+        "servedUrls": [
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-26_solar-system_lunar-buried-lava/",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+          "404 https://ojaashampiholi.github.io/robots.txt",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/images/notes/2026-12-26-lunar-cryptomaria.jpg",
+          "200 https://ojaashampiholi.github.io/the-cosmic-notebook/images/notes/2026-12-26-lunar-cryptomaria-thumb.jpg"
+        ]
+      },
+      "indexNow": "Accepted 15 URLs with HTTP 200, including the article. Not proof of indexing.",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/51954081611"
   },
   "recovery": {
     "runId": "8659d45d-1aa8-8321-a304-a06b040e382f",
@@ -127,9 +156,10 @@
       "freezeWrite": 1,
       "verifiedWrite": 1,
       "draftWrite": 1,
-      "committedWrite": 1
+      "committedWrite": 1,
+      "publishStateWrite": 1
     },
     "lastError": null,
-    "checkpointStatus": "persisted"
+    "checkpointStatus": "published"
   }
 }
