@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "Crater halos reveal buried lava on the Moon's far side",
+    "filename": "2026-12-26_solar-system_lunar-buried-lava.json",
+    "topic": "Solar System & Planetary Science",
+    "resultDate": "2026-12-14",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Peer-reviewed, The Planetary Science Journal",
+    "primaryUrls": [
+      "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2"
+    ],
+    "coreFacts": [
+      "The team mapped three plains types in the central South Pole-Aitken basin by combining spacecraft spectra and surface roughness with previous maps of dark-halo craters.",
+      "Some crater halos expose material consistent with underlying volcanic rock. The map supports, but does not directly date, extended volcanic activity in the central basin."
+    ],
+    "sources": [
+      {
+        "label": "Whitten et al., The Planetary Science Journal",
+        "url": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2"
+      },
+      {
+        "label": "NASA: What is the South Pole-Aitken Basin?",
+        "url": "https://science.nasa.gov/moon/lunar-craters/what-is-the-south-pole-aitken-basin/"
+      }
+    ],
+    "novelty": "Unlike the earlier lunar mapping note, this study distinguishes exposed lava, buried lava and impact debris to reconstruct past volcanism on the far side."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "8659d45d-1aa8-8321-a304-a06b040e382f",
+    "attempts": {
+      "freezeWrite": 1
+    },
+    "lastError": null,
+    "checkpointStatus": "persisted"
+  }
+}
