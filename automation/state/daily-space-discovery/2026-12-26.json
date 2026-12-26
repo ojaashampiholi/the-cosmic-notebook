@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-26",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Crater halos reveal buried lava on the Moon's far side",
@@ -31,10 +31,29 @@
     "novelty": "Unlike the earlier lunar mapping note, this study distinguishes exposed lava, buried lava and impact debris to reconstruct past volcanism on the far side."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Whitten et al., The Planetary Science Journal",
+        "url": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2",
+        "read": true
+      },
+      {
+        "label": "NASA: What is the South Pole-Aitken Basin?",
+        "url": "https://science.nasa.gov/moon/lunar-craters/what-is-the-south-pole-aitken-basin/",
+        "read": true
+      }
+    ],
+    "caveats": [
+      "The map infers rock types; it is not direct subsurface imaging or sampling.",
+      "Some impact melt can resemble lava in spectra. Dark-halo craters provide spatially limited evidence and local boundaries can change with higher-resolution mapping.",
+      "Estimated eruption ages are relative or inherited from earlier models, not measured from new samples."
+    ],
+    "claimChecks": [
+      "Figure 6: scientist-refined map combines spacecraft classifications with previously mapped crater halos.",
+      "Section 5.2: estimated basin-wide volcanic coverage changes from 3.5% to 3.9%; not an estimate of thickness or volume.",
+      "Section 5.3: Nishina-Hendrix region includes a unit reinterpreted from light plains to buried lava based on dark-halo craters."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
@@ -78,7 +97,8 @@
   "recovery": {
     "runId": "8659d45d-1aa8-8321-a304-a06b040e382f",
     "attempts": {
-      "freezeWrite": 1
+      "freezeWrite": 1,
+      "verifiedWrite": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
