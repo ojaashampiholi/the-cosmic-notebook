@@ -574,6 +574,17 @@
       "credit": "NASA, ESA, R. Crawford (STScI)",
       "license": "CC BY 4.0",
       "sourceUrl": "https://esahubble.org/images/heic2615a/"
+    },
+    {
+      "id": "iop-psj-aeb6c2-figure6-cryptomaria",
+      "note": "2026-12-26_solar-system_lunar-buried-lava",
+      "files": [
+        "images/notes/2026-12-26-lunar-cryptomaria.jpg",
+        "images/notes/2026-12-26-lunar-cryptomaria-thumb.jpg"
+      ],
+      "credit": "J. L. Whitten et al., Figure 6 (resized), The Planetary Science Journal 7, 283 (2026), DOI: 10.3847/PSJ/aeb6c2",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2#psjaeb6c2f6"
     }
   ]
 }

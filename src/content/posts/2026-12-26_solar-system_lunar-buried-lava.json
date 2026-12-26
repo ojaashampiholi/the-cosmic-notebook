@@ -1,0 +1,34 @@
+{
+  "title": "Crater halos reveal buried lava on the Moon's far side",
+  "topic": "Solar System & Planetary Science",
+  "date": "2026-12-26",
+  "freshness": "Peer-reviewed study published December 14, 2026 in The Planetary Science Journal, within the preferred 15-day window.",
+  "excerpt": "Some craters on the Moon's far side are ringed by dark rock thrown out by impacts. A new map of the South Pole-Aitken basin uses those rings to help distinguish buried lava from plains made of impact debris.",
+  "searchTitle": "Buried lunar lava mapped in the South Pole-Aitken basin",
+  "searchDescription": "Dark crater halos helped researchers map buried lava on the Moon's far side and distinguish it from smooth plains made of impact debris.",
+  "whyItMatters": "The Moon's oldest volcanic rocks can be hidden under rubble from later collisions. Finding likely exposures gives future missions places to collect rocks that could help pin down when the far side erupted.",
+  "exploreFurther": {
+    "label": "Whitten et al., The Planetary Science Journal",
+    "url": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2"
+  },
+  "whatToExploreNext": "Could samples from a dark-halo crater tell when the original lava cooled, separately from when the crater formed?",
+  "sources": [
+    {
+      "label": "Whitten et al., The Planetary Science Journal",
+      "url": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2"
+    },
+    {
+      "label": "NASA: What is the South Pole-Aitken Basin?",
+      "url": "https://science.nasa.gov/moon/lunar-craters/what-is-the-south-pole-aitken-basin/"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-26-lunar-cryptomaria.jpg",
+    "thumbSrc": "images/notes/2026-12-26-lunar-cryptomaria-thumb.jpg",
+    "alt": "Two maps of the Moon's cratered far side. Yellow marks inferred buried lava, pink marks exposed lava and blue marks light plains.",
+    "credit": "J. L. Whitten et al., Figure 6 (resized), The Planetary Science Journal 7, 283 (2026), DOI: 10.3847/PSJ/aeb6c2",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://iopscience.iop.org/article/10.3847/PSJ/aeb6c2#psjaeb6c2f6"
+  },
+  "body": "## When a crater digs up an older Moon\n\nSome of the smooth plains on the Moon's far side may be paved with ancient lava that is no longer visible at the surface. A new map of the central South Pole-Aitken basin points to places where later impacts punched through lighter debris and threw dark volcanic rock back into view. Those dark rings around craters help distinguish buried lava from plains made by impacts alone.\n\nThe basin is a huge scar from an ancient collision. What's puzzling is how little exposed volcanic rock it contains. On the side of the Moon we see from Earth, vast dark plains formed when lava spread across low areas and cooled into basalt. The far side has much less of this exposed basalt. But a bright surface doesn't necessarily mean that lava never flowed there. Later collisions can bury dark rock beneath paler rubble. Geologists call buried lava plains *cryptomaria*.\n\n## Three plains that can look alike\n\nThe team had to separate exposed lava, buried lava and light plains. All three can look relatively smooth from orbit. A large impact can spread enough debris to fill a low area and flatten it, making a plain without any eruption. And a layer of that same kind of debris can hide a much older lava flow.\n\nThe researchers used spacecraft measurements of roughness and reflected light, including infrared wavelengths sensitive to minerals found in basalt. They grouped areas with similar measurements, then interpreted the groups using the layout of the terrain and the locations of previously mapped dark-halo craters. The grouping narrowed down where to look. It did not decide on its own what each patch was made of. That distinction also matters in [other attempts to automate lunar mapping](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-09-14_solar-system_lunar-ai-model/).\n\nBetween the Nishina and Hendrix craters, for example, the team reclassified part of a light plain as likely buried lava after accounting for dark-halo craters there. In the study's map, green dots on the left mark those excavation clues, while yellow on the right shows the revised areas interpreted as buried lava. It is Figure 6 of *Lunar Cryptomaria: Distinguishing Plains Types in the Central South Pole–Aitken Basin*, resized from the published study.\n\n## More lava, but not a basin full of it\n\nCombining the new map with earlier work raised the estimated fraction of the basin covered by exposed or buried volcanic deposits from 3.5% to 3.9%. That is a modest change in mapped area, not a measurement of the volume of lava. The authors infer that eruptions laid down rock in the central basin over a long stretch of lunar history, but the plain boundaries are approximate and the new map does not directly date the eruptions.\n\nA crater samples only the place it struck, and rock melted by a large impact can sometimes resemble erupted basalt in orbital data. Samples from a site where the three plains meet could test which deposits really are volcanic and which are debris. The map tells future explorers where those comparisons might be possible."
+}
