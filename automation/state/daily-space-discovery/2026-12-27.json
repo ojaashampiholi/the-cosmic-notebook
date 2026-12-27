@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "A supernova kept glowing in radio for more than two years",
@@ -27,10 +27,27 @@
     "novelty": "Unlike the earlier notes about supernova light at breakout or gamma-ray emission from remnants, this result traces a particular stellar explosion at low radio frequencies from a pre-explosion baseline through more than two years after discovery."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.40266v1",
+        "read": true
+      },
+      {
+        "url": "https://arxiv.org/abs/2505.02908",
+        "read": true
+      }
+    ],
+    "caveats": [
+      "New result is the combined ASKAP time series, not first optical discovery or first report of a radio counterpart.",
+      "Pre-existing radio emission contributes to the measured signal; peak date is unresolved and the late measurement is at a different frequency.",
+      "Shock interaction is consistent with the data; the absorption mechanism, gas structure, and mass-loss rate are not uniquely determined."
+    ],
+    "claimChecks": [
+      "Table 1 and Figure 2: 0.70 mJy pre-explosion baseline; 2.6 mJy observed maximum across samples roughly 240 to 320 days after explosion; approximately 1.9 mJy above baseline.",
+      "Sections 2 and 3: November 2026 detection at 943 MHz, more than two years after the original event; adopted distance about 120 million light-years.",
+      "Earlier optical work establishes the Type IIb classification; it does not independently verify the new combined radio time series."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
@@ -74,7 +91,8 @@
   "recovery": {
     "runId": "b36e17c3-0d40-8327-a580-9421398dde75",
     "attempts": {
-      "freeze": 1
+      "freeze": 1,
+      "verified": 1
     },
     "lastError": null,
     "checkpointStatus": "persisted"
