@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "A supernova kept glowing in radio for more than two years",
+    "filename": "2026-12-27_stars_sn-2024uwq-radio.json",
+    "topic": "Stars & Stellar Evolution",
+    "resultDate": "2026-12-25",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Accepted manuscript submitted December 24 UTC and announced December 25; authors report journal acceptance",
+    "primaryUrls": [
+      "https://arxiv.org/html/2612.40266v1"
+    ],
+    "coreFacts": [
+      "ASKAP found variable radio emission at the position of SN 2024uwq, brightest among sampled dates roughly eight to eleven months after the explosion.",
+      "Radio emission was still detectable more than two years later. Shock interaction with surrounding gas is consistent with the observations, but its density and geometry are not pinned down."
+    ],
+    "sources": [
+      {
+        "label": "Filipović et al.: full accepted manuscript",
+        "url": "https://arxiv.org/html/2612.40266v1"
+      }
+    ],
+    "novelty": "Unlike the earlier notes about supernova light at breakout or gamma-ray emission from remnants, this result traces a particular stellar explosion at low radio frequencies from a pre-explosion baseline through more than two years after discovery."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "b36e17c3-0d40-8327-a580-9421398dde75",
+    "attempts": {
+      "freeze": 1
+    },
+    "lastError": null,
+    "checkpointStatus": "persisted"
+  }
+}
