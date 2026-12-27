@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "A supernova kept glowing in radio for more than two years",
@@ -95,18 +95,19 @@
       "novelty": "pass",
       "humanizer": "pass",
       "imageLedger": "pass (54 unique)",
-      "build": "pass: npm run build, Astro check (0 errors and warnings), Pagefind and discovery checks"
+      "build": "pass: npm run build, Astro check (0 errors and warnings), Pagefind and discovery checks",
+      "gitReadback": "Exact note, ledger and both image blobs verified"
     },
     "limitations": [
       "No independent low-frequency time series; the accepted manuscript directly supports the measurements."
     ]
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "3335c3bed0329639806925bec5963c4944caf651",
+    "noteBlobSha": "32d93fe107427b3332beed496fb7b4f4f4f270e2",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-27_stars_sn-2024uwq-radio/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
