@@ -1,0 +1,30 @@
+{
+  "title": "A supernova kept glowing in radio for more than two years",
+  "topic": "Stars & Stellar Evolution",
+  "date": "2026-12-27",
+  "freshness": "Publicly announced on arXiv on December 25, 2026, within the 15-day search window. The authors report acceptance by Serbian Astronomical Journal Letters; this is the accepted manuscript.",
+  "excerpt": "A radio telescope in Australia picked up emission from SN 2024uwq more than two years after the explosion. The signal rose for months before fading, offering a way to study gas the star left behind.",
+  "searchTitle": "SN 2024uwq: Why a supernova glowed in radio for two years",
+  "searchDescription": "ASKAP tracked radio emission from supernova SN 2024uwq for more than two years. Its rise and fade offer clues to gas the star left behind.",
+  "whyItMatters": "Radio observations can probe gas lost by a star before it exploded, long after the initial flash. This case also shows why the brightness alone cannot tell us how that gas was arranged.",
+  "exploreFurther": {
+    "label": "Filipović et al.: full accepted manuscript",
+    "url": "https://arxiv.org/html/2612.40266v1"
+  },
+  "whatToExploreNext": "How could simultaneous measurements at several radio frequencies tell whether a supernova is brightening or whether the gas around it is becoming more transparent?",
+  "sources": [
+    {
+      "label": "Filipović et al.: full accepted manuscript",
+      "url": "https://arxiv.org/html/2612.40266v1"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-27-sn-2024uwq.jpg",
+    "thumbSrc": "images/notes/2026-12-27-sn-2024uwq-thumb.jpg",
+    "alt": "Radio light curve of SN 2024uwq: flux rises to two high measurements in 2025, then declines. The November 2026 measurement is marked with a green star.",
+    "credit": "M. D. Filipović et al., Figure 2 (resized), arXiv:2612.40266",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/html/2612.40266v1"
+  },
+  "body": "## The signal rose after the explosion\n\nMore than two years after a star exploded about 120 million light-years away, a radio telescope in Australia could still pick up a signal from its position. Astronomers discovered the supernova, SN 2024uwq, in visible light in September 2024. The new study put together measurements from the Australian Square Kilometre Array Pathfinder (ASKAP) to show how the low-frequency radio signal rose and faded. The likely source was the blast wave colliding with gas around the star.\n\nASKAP had surveyed that patch of sky before the explosion, so the team could compare later observations with the radio signal already present at that position. At roughly eight and eleven months after the explosion, the total signal was nearly four times the pre-explosion baseline. That is the ratio for everything the telescope picked up there, including the earlier emission. The observations were spaced far enough apart that the true peak could have fallen between visits.\n\nThe later readings were generally fainter. In November 2026 the telescope still detected emission at a slightly different radio frequency, so that point confirms the extended detection without giving a perfectly like-for-like comparison with the earlier readings.\n\n## Why the radio light can arrive late\n\nA supernova sends a shock wave racing outward. Where it hits gas shed by the star before the explosion, some electrons gain energy and spiral in magnetic fields. As they turn, they emit radio waves. The process, called synchrotron emission, can go on long after the first flash because the shock keeps encountering fresh material.\n\nRadio waves can also be absorbed close to the explosion. As the blast expands and the absorbing material becomes more transparent, more of the signal can escape. A brighter reading can therefore mean that more radio waves are being produced, that more are getting out, or some combination of the two. The slow rise cannot tell us on its own whether the blast ever hit a dense shell.\n\n## What the radio signal says about the star\n\nSN 2024uwq was classified as Type IIb: its early optical spectrum showed hydrogen, while helium became more prominent later. That pattern points to a star that had already lost much of its hydrogen envelope before it exploded. The radio data give astronomers another way to study the material outside the star, but do not say how that material was lost or whether a companion helped strip it away.\n\nFor contrast, [a different 2024 supernova stayed visible as heat escaped from its debris](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-30_stars_sn-2024vjm-faint-supernova/). In SN 2024uwq, the long-lived radio signal instead traces what happened as the blast met its surroundings. To tell whether absorption or changing gas density did more to shape the slow rise, the next useful observation would be a series of measurements at several radio frequencies taken close together in time."
+}
