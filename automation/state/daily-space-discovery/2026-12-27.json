@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "A supernova kept glowing in radio for more than two years",
     "filename": "2026-12-27_stars_sn-2024uwq-radio.json",
@@ -105,25 +105,47 @@
   "publication": {
     "contentCommitSha": "3335c3bed0329639806925bec5963c4944caf651",
     "noteBlobSha": "32d93fe107427b3332beed496fb7b4f4f4f270e2",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "3335c3bed0329639806925bec5963c4944caf651",
+    "deployRunId": 52111204076,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-27_stars_sn-2024uwq-radio/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-11-30_stars_sn-2024vjm-faint-supernova/",
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "images": true,
+        "liveStatus": 200,
+        "robotsDirectives": "index, follow, max-image-preview:large; no restrictive X-Robots-Tag",
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/52111204076"
   },
   "recovery": {
     "runId": "b36e17c3-0d40-8327-a580-9421398dde75",
     "attempts": {
       "freeze": 1,
-      "verified": 1
+      "verified": 1,
+      "workflowLookup": 4,
+      "livePage": 2
     },
     "lastError": null,
-    "checkpointStatus": "persisted"
+    "checkpointStatus": "verified",
+    "notes": "The first served page check returned 404; the second returned 200. The exact-commit workflow was verified from the commit check runs and the associated Actions run after the filtered workflow lookup did not surface it."
   }
 }
