@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Ultraviolet light may help build bigger molecules in Titan’s clouds",
@@ -48,27 +48,53 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "Can sunlight change what Titan’s ice clouds make and deliver to the ground?",
+    "primaryQuery": "Titan benzene ice UV light levitated ice naphthalene sunlight",
+    "supportingConcepts": [
+      "benzene ice",
+      "Titan polar clouds",
+      "ultraviolet light",
+      "solid and gas products"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://spj.science.org/doi/10.1126/sciadv.aec6421",
+          "https://www.nasa.gov/missions/nasa-team-finds-noxious-ice-cloud-on-saturns-moon-titan/"
+        ],
+        "angle": "The paper identifies products and the NASA release explains the clouds. Explain what stayed in the ice and what entered the gas, with the two kinds of evidence kept separate."
+      }
+    ],
+    "searchStatus": "Live results checked; no authorized demand metrics",
+    "expertReview": "High confidence in peer-reviewed laboratory identification of the products. Pure benzene, high pressure and temperature, and a narrow UV beam prevent a quantified claim about Titan. The NASA release establishes cloud context, not the reaction on Titan.",
+    "layReview": "A chemistry-free opening and contrast with water ice work. Replace the vague claim that the experiment was more cloudlike with the specific absence of contact with a wall or tray. Explain why gas versus ice matters.",
+    "revision": "Specified the no-contact comparison and that both smaller and larger products came from the same experiment. Rechecked headline qualifiers, Cassini versus lab evidence, and surface-deposition caveat. No blocker.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-20_solar-system_bennu-polyphosphates/",
+      "status": "verified (HTTP 200)",
+      "reason": "Contrasts a proposed atmospheric pathway with direct sample measurements."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
+    "status": "skipped",
+    "reason": "Six of the newest ten notes are illustrated after publication; no image needed to explain the lab result.",
     "sourceUrl": null,
     "license": null,
     "credit": null,
     "id": null
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 467,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm run build passed; Astro 0 errors and 0 warnings; image ledger and discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
