@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Ultraviolet light may help build bigger molecules in Titan’s clouds",
     "filename": "2026-12-28_solar-system_titan-benzene-ice.json",
@@ -101,21 +101,42 @@
   "publication": {
     "contentCommitSha": "aa0ab7aa90c74ca8cf2cb80806c37bedff481fa2",
     "noteBlobSha": "42cb14aa2f4211f8b48da3bf5d0c0f235055b105",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "aa0ab7aa90c74ca8cf2cb80806c37bedff481fa2",
+    "deployRunId": 52302908044,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-28_solar-system_titan-benzene-ice/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "desc": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "httpStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "relatedUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-20_solar-system_bennu-polyphosphates/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/52302908044"
   },
   "recovery": {
     "runId": "da6a7744-512c-832d-b767-3b88bef450a0",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "live": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
