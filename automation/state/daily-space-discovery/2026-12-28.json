@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "Ultraviolet light may help build bigger molecules in Titan’s clouds",
+    "filename": "2026-12-28_solar-system_titan-benzene-ice.json",
+    "topic": "Solar System & Planetary Science",
+    "resultDate": "2026-12-18",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Peer reviewed, Science Advances",
+    "primaryUrls": [
+      "https://spj.science.org/doi/10.1126/sciadv.aec6421"
+    ],
+    "coreFacts": [
+      "UV irradiation of a floating pure benzene ice crystal in a laboratory produced larger carbon-ring molecules in the solid and smaller hydrocarbons in the gas.",
+      "Titan's clouds probably contain mixed ice; the reaction's contribution on Titan is not measured."
+    ],
+    "sources": [
+      {
+        "label": "Biswas et al., Science Advances",
+        "url": "https://spj.science.org/doi/10.1126/sciadv.aec6421"
+      }
+    ],
+    "novelty": "No Titan note in the repository and no prior benzene ice result; separate from recent asteroid chemistry, lunar geology and exoplanet atmosphere work."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "da6a7744-512c-832d-b767-3b88bef450a0",
+    "attempts": {},
+    "lastError": null,
+    "checkpointStatus": "verified"
+  }
+}
