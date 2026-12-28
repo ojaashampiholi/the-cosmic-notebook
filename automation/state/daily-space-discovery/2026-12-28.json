@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Ultraviolet light may help build bigger molecules in Titan’s clouds",
@@ -93,16 +93,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm run build passed; Astro 0 errors and 0 warnings; image ledger and discovery checks passed"
+      "build": "npm run build passed; Astro 0 errors and 0 warnings; image ledger and discovery checks passed",
+      "gitReadback": "Exact note and blob confirmed on main"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "aa0ab7aa90c74ca8cf2cb80806c37bedff481fa2",
+    "noteBlobSha": "42cb14aa2f4211f8b48da3bf5d0c0f235055b105",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-28_solar-system_titan-benzene-ice/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
