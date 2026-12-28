@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Ultraviolet light may help build bigger molecules in Titan’s clouds",
@@ -27,10 +27,25 @@
     "novelty": "No Titan note in the repository and no prior benzene ice result; separate from recent asteroid chemistry, lunar geology and exoplanet atmosphere work."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Biswas et al., Science Advances",
+        "url": "https://spj.science.org/doi/10.1126/sciadv.aec6421"
+      },
+      {
+        "label": "NASA: Cassini observations of Titan's mixed ice cloud",
+        "url": "https://www.nasa.gov/missions/nasa-team-finds-noxious-ice-cloud-on-saturns-moon-titan/"
+      }
+    ],
+    "caveats": [
+      "Laboratory proof of concept under warmer, higher-pressure conditions using pure benzene and a UV laser; Titan’s atmospheric yield, surface deposition and the behavior of mixed crystals were not measured."
+    ],
+    "claimChecks": [
+      "December 18 journal issue and PubMed publication date agree.",
+      "Raman and infrared spectra trace solid and gas products, respectively; no products detected in the benzene vapor-only control.",
+      "NASA provides independent observational context for benzene-containing mixed ice, not independent replication of new lab result."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
