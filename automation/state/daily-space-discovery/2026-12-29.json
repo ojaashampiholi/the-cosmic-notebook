@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "A slow wave in the Sun points to the pull of magnetism",
@@ -48,27 +48,53 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "What does an eastward wave tell us about the Sun’s magnetic field?",
+    "primaryQuery": "solar Rossby waves Sun magnetic two patterns east west Mandal Kosovichev NASA SDO Doppler",
+    "supportingConcepts": [
+      "solar rotation",
+      "magnetic Rossby waves",
+      "Doppler shifts",
+      "solar activity cycle"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef",
+          "https://www.nasa.gov/solar-system/waves-on-sun-give-nasa-new-insight-into-space-weather-forecasting/"
+        ],
+        "angle": "NASA provides the familiar terrestrial analogy and earlier westward evidence; this note explains the slower second branch and why its comparison scale matters."
+      }
+    ],
+    "searchStatus": "Live results reviewed; no authorized demand metrics",
+    "expertReview": "Peer-reviewed evidence is strong for both ridges; the magnetic interpretation is model-based. State directions in a rotating frame. Do not quote inferred field as direct, dates of flare predictions, or claim one set of parameters explains both.",
+    "layReview": "Lead with counter-moving patterns, distinguish a collective motion from a breaking wave, and explain Doppler and weak-signal visibility without equations.",
+    "revision": "Made reference frame explicit in opening and excerpt; explained the scaling issue and kept estimated strength out of card and body. Rechecked cited observations and final qualifiers. No material blocker.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-12_sun-space-weather_braided-coronal-loop/",
+      "status": "verified",
+      "reason": "Contrast with a separate way of inferring solar magnetism above the surface."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
+    "status": "failed_nonblocking",
+    "reason": "Figure reuse rights could not be verified. The original direction-only diagram did not render in the available renderer. The newest ten contain five images after this note.",
     "sourceUrl": null,
     "license": null,
     "credit": null,
     "id": null
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 480,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm run build passed, Astro 0 errors and warnings, image ledger unchanged and discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
