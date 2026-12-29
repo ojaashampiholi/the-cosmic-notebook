@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "A slow wave in the Sun points to the pull of magnetism",
     "filename": "2026-12-29_sun_magnetic-rossby-waves.json",
@@ -101,21 +101,42 @@
   "publication": {
     "contentCommitSha": "f98d404459dfb258f7a43ca8f9699a0d3a4a0107",
     "noteBlobSha": "d91f7ffe7d76033140b51013a79fd4380e1c8ca9",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "f98d404459dfb258f7a43ca8f9699a0d3a4a0107",
+    "deployRunId": 52525030158,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-29_sun_magnetic-rossby-waves/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "liveStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "contextLinkUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-12_sun-space-weather_braided-coronal-loop/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/52525030158"
   },
   "recovery": {
     "runId": "b5164cc2-8b6c-8333-9448-59960ab7bde1",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "livePage": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
