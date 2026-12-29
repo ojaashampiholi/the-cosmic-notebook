@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "A slow wave in the Sun points to the pull of magnetism",
@@ -93,16 +93,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm run build passed, Astro 0 errors and warnings, image ledger unchanged and discovery checks passed"
+      "build": "npm run build passed, Astro 0 errors and warnings, image ledger unchanged and discovery checks passed",
+      "gitReadback": "Exact JSON and note blob verified"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "f98d404459dfb258f7a43ca8f9699a0d3a4a0107",
+    "noteBlobSha": "d91f7ffe7d76033140b51013a79fd4380e1c8ca9",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-29_sun_magnetic-rossby-waves/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
