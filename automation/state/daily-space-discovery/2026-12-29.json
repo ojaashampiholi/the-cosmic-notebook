@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "A slow wave in the Sun points to the pull of magnetism",
+    "filename": "2026-12-29_sun_magnetic-rossby-waves.json",
+    "topic": "Sun & Space Weather",
+    "resultDate": "2026-12-15",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "First public via Dec 15 arXiv listing (submitted Dec 14 UTC); peer-reviewed version published Dec 23 in The Astrophysical Journal Letters",
+    "primaryUrls": [
+      "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef"
+    ],
+    "coreFacts": [
+      "Fifteen years of Doppler velocity observations show two families of large-scale wave patterns near the solar surface, moving opposite and with solar rotation, respectively, in a frame rotating with the Sun.",
+      "The slow branch has no moving counterpart in the model without a magnetic field; comparison is approximate and not a direct field measurement."
+    ],
+    "sources": [
+      {
+        "label": "Mandal and Kosovichev, The Astrophysical Journal Letters",
+        "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef"
+      }
+    ],
+    "novelty": "No Rossby-wave or Mandal–Kosovichev note in the archive; different from earlier rotating footpoint and loop heating observations."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "b5164cc2-8b6c-8333-9448-59960ab7bde1",
+    "attempts": {},
+    "lastError": null,
+    "checkpointStatus": "verified"
+  }
+}
