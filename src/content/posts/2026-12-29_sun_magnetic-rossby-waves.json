@@ -1,0 +1,26 @@
+{
+  "title": "A slow wave in the Sun points to the pull of magnetism",
+  "topic": "Sun & Space Weather",
+  "date": "2026-12-29",
+  "freshness": "First publicly listed on arXiv December 15, 2026 (submitted December 14 UTC), within the preferred 15-day window. Peer-reviewed version published December 23 in The Astrophysical Journal Letters.",
+  "excerpt": "Fifteen years of solar observations reveal two families of waves traveling in opposite directions relative to the Sun’s rotation. The slower family fits a prediction for waves that depend on magnetism.",
+  "searchTitle": "Magnetic Rossby waves: The Sun’s slow eastward wave",
+  "searchDescription": "Fifteen years of observations reveal two solar wave families. The slower one moves with the Sun’s rotation and fits a prediction that depends on magnetism.",
+  "whyItMatters": "The motions we can measure near the surface may help test models of solar magnetism in layers we cannot photograph directly.",
+  "exploreFurther": {
+    "label": "Mandal and Kosovichev, The Astrophysical Journal Letters",
+    "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef"
+  },
+  "whatToExploreNext": "Do the slow waves change as the Sun’s magnetic activity rises and falls, as a magnetic explanation would lead researchers to test?",
+  "sources": [
+    {
+      "label": "Mandal and Kosovichev, The Astrophysical Journal Letters",
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef"
+    },
+    {
+      "label": "NASA: Earlier observations of solar Rossby waves",
+      "url": "https://www.nasa.gov/solar-system/waves-on-sun-give-nasa-new-insight-into-space-weather-forecasting/"
+    }
+  ],
+  "body": "## The wave that goes with the spin\n\nTwo families of large-scale waves appear to travel in opposite directions near the Sun's surface. Astronomers found both signals by looking at 15 years of observations from NASA's Solar Dynamics Observatory. One family travels westward relative to the rotating Sun. The slower one travels eastward, in the same direction as the rotation. That second signal is the one that points to magnetism: it resembles a wave that would not travel at all in the researchers' model if they switched off the magnetic field.\n\nRossby waves are not ripples breaking on the surface. They are broad patterns of motion in a spinning fluid. On Earth, a familiar example is the way the jet stream can bend north and south in long meanders. On the Sun, the fluid is plasma, a hot gas containing electrically charged particles. Its motion can interact with magnetic fields, so the faster westward waves can look like the familiar rotation-driven kind while still being affected by magnetism.\n\n## How the weaker pattern showed up\n\nThe observatory measured tiny shifts in the wavelengths of light from the Sun. Those Doppler shifts reveal motion toward or away from the telescope. The team looked for recurring relationships between different solar oscillations, which are motions of the Sun that can be analyzed a little like the different notes of a ringing instrument. The result was two tracks in a plot linking how often the patterns repeat to how many times they wrap around the Sun. One track matched the previously known westward waves at large scales, but departed from the nonmagnetic prediction at smaller scales. The other was the slow eastward signal.\n\nFor some wave sizes, the eastward signal was much weaker than the westward one. Making both share a single scale on the plot could nearly hide the weaker track. The researchers showed what happened when they changed that scaling, rather than treating the absence of a bright track as evidence that the wave itself was absent. The two patterns approximately matched the predictions of a simple magnetic model, though a single set of model parameters did not fit both equally well.\n\n## What the waves might tell us\n\nThe measured evidence is the pattern of motion, not a direct reading of magnetic strength below the surface. That distinction is useful when comparing this result with [observations of a twisting loop above the solar surface](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-12_sun-space-weather_braided-coronal-loop/), where the clues to magnetism are in the changing shape of glowing material.\n\nSome wave periods overlap with timescales on which solar activity has been seen to rise and fall. An overlap does not show that the waves cause those changes, and this is not a way to predict the next flare. A useful test would be to track whether the two families of waves change in repeatable ways as the Sun moves through its activity cycle."
+}
