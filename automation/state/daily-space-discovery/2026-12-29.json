@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "A slow wave in the Sun points to the pull of magnetism",
@@ -27,10 +27,25 @@
     "novelty": "No Rossby-wave or Mandal–Kosovichev note in the archive; different from earlier rotating footpoint and loop heating observations."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Mandal and Kosovichev, The Astrophysical Journal Letters",
+        "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecdef"
+      },
+      {
+        "label": "NASA: Earlier observations of solar Rossby waves",
+        "url": "https://www.nasa.gov/solar-system/waves-on-sun-give-nasa-new-insight-into-space-weather-forecasting/"
+      }
+    ],
+    "caveats": [
+      "Doppler observations and analysis of relationships between oscillations show wave signatures, not a direct magnetic map. Simplified theoretical curves match only approximately; no causal connection to flares or activity cycles has been shown."
+    ],
+    "claimChecks": [
+      "Checked the December 15 arXiv listing coverage and December 23 journal date.",
+      "Published paper: 15 years of SDO/HMI data; faster retrograde and weaker slow prograde signals in the rotating frame. Slow branch fades to zero frequency in the nonmagnetic model.",
+      "NASA older observations independently establish precedent for westward Rossby waves, not the new eastward family. Avoid using field-strength numbers because model assumptions and preprint versus journal values differ."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
