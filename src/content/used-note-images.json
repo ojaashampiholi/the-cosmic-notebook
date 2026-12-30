@@ -596,6 +596,17 @@
       "credit": "M. D. Filipović et al., Figure 2 (resized), arXiv:2612.40266",
       "license": "CC BY 4.0",
       "sourceUrl": "https://arxiv.org/html/2612.40266v1"
+    },
+    {
+      "id": "esa-euclid-edfs-378266",
+      "note": "2026-12-30_cosmology_roman-edfs-z10",
+      "files": [
+        "images/notes/2026-12-30-euclid-deep-field-south.jpg",
+        "images/notes/2026-12-30-euclid-deep-field-south-thumb.jpg"
+      ],
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; image processing: J.-C. Cuillandre, E. Bertin, G. Anselmi (resized)",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
     }
   ]
 }

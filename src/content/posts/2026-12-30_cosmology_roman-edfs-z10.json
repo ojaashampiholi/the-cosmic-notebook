@@ -1,0 +1,34 @@
+{
+  "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
+  "topic": "Cosmology & Early Universe / Galaxies & Galactic Evolution",
+  "date": "2026-12-30",
+  "freshness": "Preliminary preprint publicly listed December 23, 2026, within the preferred 15-day window. Submitted to Astronomy & Astrophysics; not yet peer reviewed.",
+  "excerpt": "Roman and Euclid both detected the light from a candidate galaxy that may date to the first half-billion years of the universe. Its colors favor that early origin, but a spectrum is still needed to confirm it.",
+  "searchTitle": "Roman-EDFS-z10: An unusually bright early galaxy candidate",
+  "searchDescription": "Roman and Euclid detected a candidate galaxy from the young universe. Its colors suggest a redshift near 10, but spectroscopy is needed to confirm it.",
+  "whyItMatters": "Wider surveys give astronomers a better chance of finding rare, bright galaxies from the early universe. Confirming this one would help test how quickly galaxies could become so luminous.",
+  "exploreFurther": {
+    "label": "Harvey et al., arXiv preprint",
+    "url": "https://arxiv.org/abs/2612.37734"
+  },
+  "whatToExploreNext": "Which features in a spectrum would distinguish a very distant galaxy from a nearer one with similar colors?",
+  "sources": [
+    {
+      "label": "Harvey et al., arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.37734"
+    },
+    {
+      "label": "ESA: Euclid Deep Field South preview",
+      "url": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-30-euclid-deep-field-south.jpg",
+    "thumbSrc": "images/notes/2026-12-30-euclid-deep-field-south-thumb.jpg",
+    "alt": "A tilted, stepped mosaic of the Euclid Deep Field South dotted with stars and galaxies. This survey view does not mark the candidate.",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA; image processing: J.-C. Cuillandre, E. Bertin, G. Anselmi (resized)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
+  },
+  "body": "## A speck that may be unusually far away\n\nTwo space telescopes have picked up light from a speck that may be a remarkably bright galaxy from the first half-billion years of the universe. The Nancy Grace Roman Space Telescope found the candidate, called Roman-EDFS-z10, in images taken while the telescope was being tested. Euclid also picked it up in two infrared bands. That helps establish that the source is real. It does not settle how far away it is.\n\nThe Roman search covered 0.66 square degrees, roughly three times the area of the full Moon on the sky. The image accompanying this note is ESA's wider view of the Euclid Deep Field South, the region that contains the search area. It shows the survey field, not a close-up or identification of the candidate. Looking across more sky is useful because objects this bright, if they exist in the early universe, should be rare enough to miss in a narrower search.\n\n## How a missing color can suggest a distance\n\nAstronomers compared the speck's brightness through several filters, each of which lets in a different range of wavelengths. It was clear in some longer-wavelength infrared images but faded sharply toward shorter wavelengths. Hydrogen absorbs certain short wavelengths of light. As the universe expands, a telltale drop associated with hydrogen can shift from the ultraviolet into the infrared. The filters can show roughly where the drop falls.\n\nThe best fit puts the source at a redshift near 10. Redshift measures how much the light's wavelengths have stretched; here, they would have stretched to about eleven times their original length. The researchers tested alternatives, including a much nearer galaxy. The colors favored the distant interpretation, but broad filters blend light across wide ranges. A spectrum, which separates the light much more finely, could put distinctive features at a shared redshift. That's a different kind of evidence, like the [absorption features used to study an early galaxy in silhouette](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/).\n\n## What a confirmation would change\n\nThe distance matters to the brightness claim. If that much light reached us from such an early time, the galaxy would have had to emit an exceptional amount of ultraviolet light. If the source turns out to be nearer, it would not need to be nearly as luminous. Even with the greater distance confirmed, the images alone would not determine why it shines so brightly. For instance, less dust could let more ultraviolet light escape without requiring the galaxy to make more stars.\n\nThe result is a preliminary preprint, and it rests on one candidate. A spectrum could confirm the distance or expose an impostor. A much larger set of confirmed galaxies would then let astronomers ask how often the early universe made objects this bright, instead of trying to infer that from a single speck."
+}
