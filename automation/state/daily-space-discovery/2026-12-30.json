@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
@@ -48,27 +48,53 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "What makes Roman-EDFS-z10 look like a bright early galaxy, and what has not been confirmed?",
+    "primaryQuery": "Roman-EDFS-z10 Roman Euclid galaxy candidate distance spectroscopy",
+    "supportingConcepts": [
+      "redshift",
+      "broad-band colors",
+      "hydrogen absorption break",
+      "wide-area imaging"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-30",
+        "urls": [
+          "https://arxiv.org/abs/2612.37734",
+          "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
+        ],
+        "angle": "Where abstracts emphasize the potential brightness ranking, separate independent detection of the source from confirmation of distance, and explain how wide-field surveys help."
+      }
+    ],
+    "searchStatus": "Live results checked; no authorized demand metrics",
+    "expertReview": "Preliminary evidence of an object and color break is strong; fit favors z near 10, without spectroscopic confirmation. Keep intrinsic UV luminosity conditional. Do not claim the ESA survey view identifies the candidate.",
+    "layReview": "Clarify separate questions of existence, distance and emitted light. Translate survey area into Moon areas and clarify why a spectrum differs from filters.",
+    "revision": "Qualified the time and brightness consistently, simplified the area comparison, added the wider-field distinction in prose and alt text, and retained the plausible nearer interpretation.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/",
+      "status": "verified (served article)",
+      "reason": "Shows how separate absorption features can constrain redshift."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "included",
+    "reason": "ESA’s observational preview of the wider Euclid Deep Field South, explicitly not a candidate close-up; two checked resizes; CC BY 4.0.",
+    "sourceUrl": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266",
+    "license": "CC BY 4.0",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA; image processing: J.-C. Cuillandre, E. Bertin, G. Anselmi (resized)",
+    "id": "esa-euclid-edfs-378266"
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 468,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
