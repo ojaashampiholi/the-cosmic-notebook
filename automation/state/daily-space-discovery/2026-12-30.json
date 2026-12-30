@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
@@ -27,10 +27,25 @@
     "novelty": "No Roman-EDFS-z10 note. The nearby chemically pristine galaxy note asks a different question; today's focus is the scale of searches for rare luminous objects and how colors are distinguished from distances."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Harvey et al., arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.37734"
+      },
+      {
+        "label": "ESA: Euclid Deep Field South preview",
+        "url": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
+      }
+    ],
+    "caveats": [
+      "Preprint. Light in broad filters favors redshift about 10 but cannot rule out every nearer explanation. Euclid independently detects the light, not the distance. The inferred UV brightness and possible ranking depend on distance. No inference about population frequency is firm from one candidate."
+    ],
+    "claimChecks": [
+      "December 23 public listing, submitted December 22 UTC, checked against the manuscript and contemporaneous listings.",
+      "Primary methods, Figure 1, table and appendix: Roman 0.66 square degrees; Euclid detections in J and H, not Y; best combined fit 9.97 (+0.16/-0.15) under model assumptions; alternate tests still prefer a great distance but cannot replace spectroscopy.",
+      "ESA is independent contextual survey information; no independent spectroscopy found."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
