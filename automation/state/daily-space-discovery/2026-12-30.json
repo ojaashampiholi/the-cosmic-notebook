@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
+    "filename": "2026-12-30_cosmology_roman-edfs-z10.json",
+    "topic": "Cosmology & Early Universe / Galaxies & Galactic Evolution",
+    "resultDate": "2026-12-23",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Preliminary arXiv preprint, submitted to Astronomy & Astrophysics",
+    "primaryUrls": [
+      "https://arxiv.org/abs/2612.37734"
+    ],
+    "coreFacts": [
+      "A search of 0.66 square degrees of Roman commissioning images found one bright candidate. Euclid independently detects the source in two infrared bands.",
+      "Broad-band colors favor redshift near 10. The distance, intrinsic ultraviolet brightness and possible record depend on the redshift and await spectroscopy."
+    ],
+    "sources": [
+      {
+        "label": "Harvey et al., arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.37734"
+      }
+    ],
+    "novelty": "No Roman-EDFS-z10 note. The nearby chemically pristine galaxy note asks a different question; today's focus is the scale of searches for rare luminous objects and how colors are distinguished from distances."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "6767e9d3-c824-8326-a7c8-5112be67b9cb",
+    "attempts": {},
+    "lastError": null,
+    "checkpointStatus": "verified"
+  }
+}
