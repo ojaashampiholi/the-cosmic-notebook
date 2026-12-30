@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
     "filename": "2026-12-30_cosmology_roman-edfs-z10.json",
@@ -101,21 +101,43 @@
   "publication": {
     "contentCommitSha": "641502dc4729207fccda39e02931dcadbc4544a8",
     "noteBlobSha": "60212b96d32e13255d55582a43dfee3b1ce4ffd7",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "641502dc4729207fccda39e02931dcadbc4544a8",
+    "deployRunId": 52753747089,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-30_cosmology_roman-edfs-z10/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "images": true,
+        "liveStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "contextLinkUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-18_cosmology_ump-dla-1-pristine-galaxy/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/52753747089"
   },
   "recovery": {
     "runId": "6767e9d3-c824-8326-a7c8-5112be67b9cb",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "livePage": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
