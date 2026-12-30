@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Roman and Euclid find a candidate for a remarkably bright early galaxy",
@@ -93,16 +93,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed"
+      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed",
+      "gitReadback": "Exact JSON, ledger and image blobs verified"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "641502dc4729207fccda39e02931dcadbc4544a8",
+    "noteBlobSha": "60212b96d32e13255d55582a43dfee3b1ce4ffd7",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-30_cosmology_roman-edfs-z10/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
