@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Two planets near a five-to-four rhythm give away their masses",
@@ -27,10 +27,21 @@
     "novelty": "No TOI-4647 note; distinct from co-orbital candidates that may share one orbit, and from atmospheric escape at DS Tuc."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Tian et al., arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.46212"
+      }
+    ],
+    "caveats": [
+      "Unreviewed preprint. Period ratio alone is not exact resonance. The timing model estimates masses; the full paper cautions that orbital shape and an unobserved planet may affect them. Low density is not a detection of hydrogen."
+    ],
+    "claimChecks": [
+      "Primary full text sections III and IV confirm periods 8.834 and 11.070 days, roughly 30-minute timing variations, radii about 2.72 and 2.51 Earth radii and model masses about 2.53 and 3.97 Earth masses.",
+      "The paper finds bounded movement in one combined orbital angle, but regular angles circulate and the timing period favors a near-resonant reading. Do not say exactly locked.",
+      "December 29 submission and December 30 public digest confirmed. No independent replication found; NASA method background corroborates concept, not this system."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
