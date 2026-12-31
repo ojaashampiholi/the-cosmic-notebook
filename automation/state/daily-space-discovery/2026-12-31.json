@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Two planets near a five-to-four rhythm give away their masses",
     "filename": "2026-12-31_exoplanets_toi-4647-orbital-rhythm.json",
@@ -97,21 +97,43 @@
   "publication": {
     "contentCommitSha": "478a3d0f2db275b99751f513b2f133a17250ba51",
     "noteBlobSha": "f5050e8f52c55318a68e13913250b7559037faf6",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "478a3d0f2db275b99751f513b2f133a17250ba51",
+    "deployRunId": 52970648362,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-31_exoplanets_toi-4647-orbital-rhythm/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "images": true,
+        "liveStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "contextLinkUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-09_exoplanets_coorbital-sub-neptunes/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/52970648362"
   },
   "recovery": {
     "runId": "6ddebcaa-cc88-832c-bec1-c803552a5a91",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "livePage": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
