@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Two planets near a five-to-four rhythm give away their masses",
@@ -44,27 +44,53 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How can two planets being early and late reveal how much they weigh?",
+    "primaryQuery": "TOI-4647 two planets transit times five four orbits Tian TESS",
+    "supportingConcepts": [
+      "transit timing variations",
+      "near orbital resonance",
+      "planetary mass and density",
+      "gravitational interaction"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2026-12-31",
+        "urls": [
+          "https://arxiv.org/abs/2612.46212",
+          "https://astroskim.com/en/daily/2026-12-30"
+        ],
+        "angle": "The result summaries foreground a 5:4 resonance; explain opposite transit shifts and distinguish near ratio, dynamical mass and composition."
+      }
+    ],
+    "searchStatus": "Live results checked; no authorized demand metrics",
+    "expertReview": "Primary observations support periods and opposite timing residuals; estimated masses require a dynamical model and a stellar mass estimate. Exact lock and atmospheric composition are not established.",
+    "layReview": "Use the crossing as a shadow, say what each dot counts, distinguish the pair from two planets on one orbit, and explain why size plus mass matters.",
+    "revision": "Added the stellar mass input and graph caveat, simplified the explanatory close, and rechecked timings, units and source status.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-09_exoplanets_coorbital-sub-neptunes/",
+      "status": "verified (served article)",
+      "reason": "Contrasts a ratio close to five to four with two candidate planets sharing an orbit."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "included",
+    "reason": "Original direction-free count diagram rendered from text, shapes, and verified period values; no data points copied or simulated. CC BY 4.0. Six of the newest ten notes are illustrated.",
+    "sourceUrl": "https://arxiv.org/abs/2612.46212",
+    "license": "CC BY 4.0",
+    "credit": "The Cosmic Notebook, original explanatory diagram based on Tian et al.",
+    "id": "cosmic-notebook-toi-4647-orbit-count"
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 459,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
