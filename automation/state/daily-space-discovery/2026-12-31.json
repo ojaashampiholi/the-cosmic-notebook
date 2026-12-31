@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "Two planets near a five-to-four rhythm give away their masses",
+    "filename": "2026-12-31_exoplanets_toi-4647-orbital-rhythm.json",
+    "topic": "Exoplanets",
+    "resultDate": "2026-12-30",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Preliminary arXiv preprint (submitted December 29 UTC, publicly listed December 30)",
+    "primaryUrls": [
+      "https://arxiv.org/abs/2612.46212"
+    ],
+    "coreFacts": [
+      "TESS measured two sets of transits with mean periods about 8.83 and 11.07 days; timing shifts of roughly 30 minutes vary in opposite directions.",
+      "A two-planet dynamical model estimates masses of approximately 2.5 and 4.0 Earth masses. A near 5:4 period ratio does not itself establish exact resonance; composition and migration are not measured."
+    ],
+    "sources": [
+      {
+        "label": "Tian et al., arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.46212"
+      }
+    ],
+    "novelty": "No TOI-4647 note; distinct from co-orbital candidates that may share one orbit, and from atmospheric escape at DS Tuc."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "6ddebcaa-cc88-832c-bec1-c803552a5a91",
+    "attempts": {},
+    "lastError": null,
+    "checkpointStatus": "verified"
+  }
+}
