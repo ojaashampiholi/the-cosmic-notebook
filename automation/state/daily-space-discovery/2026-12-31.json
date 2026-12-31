@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Two planets near a five-to-four rhythm give away their masses",
@@ -89,16 +89,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed"
+      "build": "npm run build; 0 Astro errors and warnings; image ledger and discovery checks passed",
+      "gitReadback": "Exact JSON, ledger and image blobs verified"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "478a3d0f2db275b99751f513b2f133a17250ba51",
+    "noteBlobSha": "f5050e8f52c55318a68e13913250b7559037faf6",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-31_exoplanets_toi-4647-orbital-rhythm/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
