@@ -607,6 +607,17 @@
       "credit": "ESA/Euclid/Euclid Consortium/NASA; image processing: J.-C. Cuillandre, E. Bertin, G. Anselmi (resized)",
       "license": "CC BY 4.0",
       "sourceUrl": "https://www.esa.int/media/euclid-deep-field-south-preview-en-378266"
+    },
+    {
+      "id": "cosmic-notebook-toi-4647-orbit-count",
+      "note": "2026-12-31_exoplanets_toi-4647-orbital-rhythm",
+      "files": [
+        "images/notes/2026-12-31-toi-4647-orbit-count.jpg",
+        "images/notes/2026-12-31-toi-4647-orbit-count-thumb.jpg"
+      ],
+      "credit": "The Cosmic Notebook, original explanatory diagram based on Tian et al.",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://arxiv.org/abs/2612.46212"
     }
   ]
 }

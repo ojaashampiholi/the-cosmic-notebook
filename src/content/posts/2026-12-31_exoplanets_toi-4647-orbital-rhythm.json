@@ -1,0 +1,30 @@
+{
+  "title": "Two planets near a five-to-four rhythm give away their masses",
+  "topic": "Exoplanets",
+  "date": "2026-12-31",
+  "freshness": "Preliminary preprint publicly listed December 30, 2026 (submitted December 29 UTC), within the preferred 15-day window. Not yet peer reviewed.",
+  "excerpt": "Around TOI-4647, the inner planet makes nearly five trips for every four by the outer planet. When one tends to cross the star early, the other tends to cross late, a clue to how strongly they pull on each other.",
+  "searchTitle": "TOI-4647: How two planets’ transit times reveal their masses",
+  "searchDescription": "TESS spotted two planets near a five-to-four orbital rhythm. Their early and late transits reveal mutual gravity and let researchers estimate their masses.",
+  "whyItMatters": "A planet is too far away to weigh directly. When two planets pull on each other, the timing of their shadows can reveal how much matter they contain and whether their sizes make sense for solid rock alone.",
+  "exploreFurther": {
+    "label": "Tian et al., arXiv preprint",
+    "url": "https://arxiv.org/abs/2612.46212"
+  },
+  "whatToExploreNext": "Would measurements of the star’s own motion agree with the masses inferred from the two planets’ transit times?",
+  "sources": [
+    {
+      "label": "Tian et al., arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.46212"
+    }
+  ],
+  "image": {
+    "src": "images/notes/2026-12-31-toi-4647-orbit-count.jpg",
+    "thumbSrc": "images/notes/2026-12-31-toi-4647-orbit-count-thumb.jpg",
+    "alt": "Conceptual tally showing five laps for the inner planet and four for the outer planet, with fitted orbital periods of 8.83 and 11.07 days. The dots are counts, not transit times.",
+    "credit": "The Cosmic Notebook, original explanatory diagram based on Tian et al.",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://arxiv.org/abs/2612.46212"
+  },
+  "body": "## When two shadows refuse to keep time\n\nTwo planets around the Sun-like star TOI-4647 keep running early and late in opposite patterns. When one tends to pass in front of the star ahead of schedule, the other tends to show up behind schedule. Astronomers used those shifts, of roughly half an hour, to estimate the planets' masses from observations by NASA's Transiting Exoplanet Survey Satellite, or TESS. The work is a preliminary preprint.\n\nTESS measures starlight. A planet crossing the face of its star blocks a little of that light, making a dip called a transit. Over many transits, the average time between dips gives the length of a planet's year. At TOI-4647, the inner planet takes 8.83 days per orbit and the outer one takes 11.07 days. In about the time the inner planet makes five trips, the outer planet makes four. The illustration counts those trips; its dots aren't measured transit times.\n\n## A near match gives gravity time to show itself\n\nWhen two orbits are close to a simple ratio like five to four, the planets repeatedly pass one another in similar parts of their orbits. Small gravitational nudges can build up instead of averaging away immediately. Over time, those nudges change when each planet crosses the star from our point of view. The team compared the real crossings with timetables based on steady periods. The two sets of departures from schedule moved in opposite directions, as expected if the planets tug on one another.\n\nA near match in the periods does not, on its own, establish that the planets are locked into an exact resonance. The authors' analysis favors a configuration near the resonance rather than a simple exact lock. Both planets have distinct periods, unlike [the two candidates previously proposed to share one orbit](https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-09_exoplanets_coorbital-sub-neptunes/).\n\n## A mass estimate, not a sample of the atmosphere\n\nBy fitting the timing changes with a model of two interacting planets and an estimate of the star's mass, the researchers estimated masses of roughly two and a half and four Earth masses. The depths of the dips, combined with an estimate of the star's size, suggest each planet is more than twice as wide as Earth. Taken together, the sizes and masses make the planets look less dense than Earth. A light envelope of gas could help explain why they are so large for their masses, but the team did not measure the gases themselves.\n\nThe mass estimates depend on how well the model describes the orbits. An unseen third planet, for example, could contribute to the timing shifts. More transits and an independent measurement of the star's motion would help test the masses. For now, the unusual rhythm shows how much those brief shadows can tell us."
+}
