@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Hot methane may help power the ice giants’ strange magnetic fields",
@@ -27,10 +27,25 @@
     "novelty": "No shock-compressed methane or ice-giant dynamo note. The earlier Titan result used UV light on cold ice and measured different chemistry."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Tabak et al., arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.45667"
+      },
+      {
+        "label": "NASA: Uranus facts and magnetic field",
+        "url": "https://science.nasa.gov/uranus/facts/"
+      }
+    ],
+    "caveats": [
+      "Preprint. Laboratory optical measurements and model-derived conductivity for methane are distinct from the composition and flows inside either ice giant. No direct magnetic field was generated in the test."
+    ],
+    "claimChecks": [
+      "Verified December 28 UTC submission and December 30 public listing. Voyager 2 field geometry is independent context.",
+      "Experiments used laser-driven shocks and recorded reflectivity and temperature; conductivity derived through optical modeling. Simulations connect methane dissociation and mobile electrons; no atmospheric extrapolation.",
+      "The dynamo needs conducting fluid in motion; the lab evidence does not locate or identify the layer in either world."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
