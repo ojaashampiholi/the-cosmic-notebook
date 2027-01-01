@@ -618,6 +618,17 @@
       "credit": "The Cosmic Notebook, original explanatory diagram based on Tian et al.",
       "license": "CC BY 4.0",
       "sourceUrl": "https://arxiv.org/abs/2612.46212"
+    },
+    {
+      "id": "nasa-jpl-voyager-pia18182",
+      "note": "2027-01-01_solar-system_ice-giants-methane-conductivity",
+      "files": [
+        "images/notes/2027-01-01-uranus-voyager.jpg",
+        "images/notes/2027-01-01-uranus-voyager-thumb.jpg"
+      ],
+      "credit": "NASA/JPL-Caltech (resized)",
+      "license": "NASA/JPL image use policy",
+      "sourceUrl": "https://science.nasa.gov/photojournal/uranus-as-seen-by-nasas-voyager-2/"
     }
   ]
 }
