@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Hot methane may help power the ice giants’ strange magnetic fields",
@@ -93,16 +93,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm ci and npm run build passed; image ledger and built-site discovery checks passed"
+      "build": "npm ci and npm run build passed; image ledger and built-site discovery checks passed",
+      "gitReadback": "Exact JSON, ledger and image blobs verified"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "c34f01e57448642e85a6081d56f0215df2c65238",
+    "noteBlobSha": "a94a76537358ac45529d0e0290914448368fbb06",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2027-01-01_solar-system_ice-giants-methane-conductivity/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
