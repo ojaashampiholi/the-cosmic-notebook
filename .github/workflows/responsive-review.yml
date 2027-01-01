@@ -1,0 +1,49 @@
+name: Review responsive site
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: baseline
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: proposed
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+      - name: Build baseline snapshot
+        working-directory: baseline
+        run: |
+          npm ci
+          npm run build
+      - name: Build proposed snapshot
+        working-directory: proposed
+        run: |
+          npm ci
+          npm run build
+      - name: Install browser tooling
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install playwright==1.62.0
+          .venv/bin/python -m playwright install --with-deps --only-shell chromium
+      - name: Compare responsive reader journeys
+        run: .venv/bin/python proposed/scripts/verify-responsive.py --before baseline/dist --after proposed/dist --output responsive-evidence
+      - name: Upload screenshots and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cosmic-responsive-evidence
+          path: responsive-evidence
+          if-no-files-found: warn
+          retention-days: 7
