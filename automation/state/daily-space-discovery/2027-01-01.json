@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Hot methane may help power the ice giants’ strange magnetic fields",
@@ -48,27 +48,53 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "What can a lab sample of methane tell us about the odd magnetic fields of Uranus and Neptune?",
+    "primaryQuery": "methane electrical conductivity Uranus Neptune magnetic field laser shock Tabak",
+    "supportingConcepts": [
+      "Voyager 2 magnetic measurements",
+      "conductivity",
+      "high-pressure methane",
+      "planetary dynamo"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2027-01-01",
+        "urls": [
+          "https://arxiv.org/abs/2612.45667",
+          "https://science.nasa.gov/uranus/facts/"
+        ],
+        "angle": "Make the difference between a material that can carry current and an explanation of a magnetic field's shape clear."
+      }
+    ],
+    "searchStatus": "Live results checked; no authorized demand metrics",
+    "expertReview": "Shock reflectivity and temperature are measured; conductivity and dissociation interpretation are inferred. Voyager geometry is independent of the proposed dynamo. Separate conductor from field generation.",
+    "layReview": "Define dynamo through moving conductive fluid; make metal-like describe current, not a solid chunk, and separate the photo from interior evidence.",
+    "revision": "Clarified that the photo shows the exterior, explained measured versus inferred results, and stated the next test with mixtures. Rechecked magnetic-axis number.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-29_sun_magnetic-rossby-waves/",
+      "status": "verified (HTTP 200)",
+      "reason": "Contrasts a lab material test with studying a different magnetic system through waves."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
-    "sourceUrl": null,
-    "license": null,
-    "credit": null,
-    "id": null
+    "status": "included",
+    "reason": "NASA/JPL-Caltech Voyager 2 photograph PIA18182, licensed for editorial use under NASA/JPL use policy; not an interior view; seven of newest ten illustrated.",
+    "sourceUrl": "https://science.nasa.gov/photojournal/uranus-as-seen-by-nasas-voyager-2/",
+    "license": "NASA/JPL image use policy",
+    "credit": "NASA/JPL-Caltech (resized)",
+    "id": "nasa-jpl-voyager-pia18182"
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 500,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm ci and npm run build passed; image ledger and built-site discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
