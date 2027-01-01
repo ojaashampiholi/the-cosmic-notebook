@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Hot methane may help power the ice giants’ strange magnetic fields",
     "filename": "2027-01-01_solar-system_ice-giants-methane-conductivity.json",
@@ -101,21 +101,43 @@
   "publication": {
     "contentCommitSha": "c34f01e57448642e85a6081d56f0215df2c65238",
     "noteBlobSha": "a94a76537358ac45529d0e0290914448368fbb06",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "c34f01e57448642e85a6081d56f0215df2c65238",
+    "deployRunId": 53141632076,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2027-01-01_solar-system_ice-giants-methane-conductivity/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "images": true,
+        "liveStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "contextLinkUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-29_sun_magnetic-rossby-waves/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/53141632076"
   },
   "recovery": {
     "runId": "95160f1c-6074-8332-9e74-24d8afe1cccf",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "livePage": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
