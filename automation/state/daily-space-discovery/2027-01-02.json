@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-02",
-  "stage": "frozen",
-  "status": "frozen",
+  "stage": "verified",
+  "status": "verified",
   "outcome": null,
   "selection": {
     "title": "Half a billion stars help map the Milky Way’s hidden dust",
@@ -27,10 +27,25 @@
     "novelty": "No archive note on this map; prior dust stories treat one remnant or dust in other galaxies, not reconstruction of dust around the Sun."
   },
   "evidence": {
-    "status": "pending",
-    "sources": [],
-    "caveats": [],
-    "claimChecks": []
+    "status": "verified",
+    "sources": [
+      {
+        "label": "Chen, Yuan and Gao, arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.46992"
+      },
+      {
+        "label": "The authors’ interactive dust map",
+        "url": "https://bingqiuchen.github.io/GDR4_XP3D/"
+      }
+    ],
+    "caveats": [
+      "Preprint and statistical reconstruction, not a direct picture. Relatively dust-free regions may be inferred where coverage supports them, but limited samples and distance errors can stretch apparent clouds along the line of sight. 12 kpc is grid extent, not uniform coverage."
+    ],
+    "claimChecks": [
+      "First public listing Dec 30, submitted Dec 29 UTC. Full paper sections 3 to 6 distinguish grid extent, 5 kpc structural analysis, and decreasing background star support.",
+      "About 504 million stars, distances informed by parallax and color changes calibrated against LAMOST star pairs. Roughly 3 million held-out test stars, not an independent replication.",
+      "Earlier maps exist; no first or most accurate everywhere claim."
+    ]
   },
   "editorial": {
     "readerQuestion": null,
