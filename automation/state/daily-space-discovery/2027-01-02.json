@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-02",
-  "stage": "draft_validated",
-  "status": "draft_validated",
+  "stage": "committed",
+  "status": "committed",
   "outcome": null,
   "selection": {
     "title": "Half a billion stars help map the Milky Way’s hidden dust",
@@ -94,16 +94,17 @@
       "sources": "pass",
       "novelty": "pass",
       "humanizer": "pass",
-      "build": "npm ci and npm run build passed; ledger and discovery checks passed"
+      "build": "npm ci and npm run build passed; ledger and discovery checks passed",
+      "gitReadback": "Exact JSON and note blob verified"
     },
     "limitations": []
   },
   "publication": {
-    "contentCommitSha": null,
-    "noteBlobSha": null,
+    "contentCommitSha": "e848ac61461a154a5b2d6c9829fa31b3c939e18d",
+    "noteBlobSha": "4116947ad0d4cb75ce9bac927290ccac87837481",
     "deployCommitSha": null,
     "deployRunId": null,
-    "liveUrl": null,
+    "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2027-01-02_galaxies_gaia-dust-map/",
     "liveVerified": false,
     "discovery": {
       "status": "pending",
