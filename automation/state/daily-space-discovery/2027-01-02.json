@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-02",
-  "stage": "verified",
-  "status": "verified",
+  "stage": "draft_validated",
+  "status": "draft_validated",
   "outcome": null,
   "selection": {
     "title": "Half a billion stars help map the Milky Way’s hidden dust",
@@ -48,27 +48,54 @@
     ]
   },
   "editorial": {
-    "readerQuestion": null,
-    "primaryQuery": null,
-    "supportingConcepts": [],
-    "searchEvidence": [],
-    "searchStatus": "pending",
-    "expertReview": null,
-    "layReview": null,
-    "revision": null,
-    "metadataStatus": "pending",
-    "contextLink": null
+    "readerQuestion": "How can a star's color tell us where dust is hiding?",
+    "primaryQuery": "Gaia DR4 3D dust map how starlight reddening shows Milky Way dust 504 million stars",
+    "supportingConcepts": [
+      "reddening",
+      "parallax",
+      "dust lanes",
+      "depth limits"
+    ],
+    "searchEvidence": [
+      {
+        "date": "2027-01-02",
+        "urls": [
+          "https://arxiv.org/abs/2612.46992",
+          "https://astroskim.com/en/daily/2026-12-30",
+          "https://bingqiuchen.github.io/GDR4_XP3D/"
+        ],
+        "angle": "Describe what comparing two stars at different distances can reveal, and distinguish grid extent from dependable depth."
+      }
+    ],
+    "searchStatus": "Live results checked; no authorized demand metrics",
+    "expertReview": "Keep about 504 million input stars separate from coverage. Correctly distinguish Gaia parallax and calibrated reddening from inferred dust distribution, and reserve 12 kpc for the grid.",
+    "layReview": "Explain reddening with natural star color as a confounder and use near/far stars to explain how depth is inferred. Explain what a thick cloud does to confidence.",
+    "revision": "Included independent distance clues and highlighted limited background stars and radial smearing. Kept investigation distinct from previous maps and labeled the preprint.",
+    "metadataStatus": "Authored and passed build",
+    "contextLink": {
+      "url": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-02_black-holes_gaia-dormant-black-hole-census/",
+      "status": "verified",
+      "reason": "Related example of Gaia observations revealing material indirectly."
+    }
   },
   "image": {
-    "status": "not_checked",
-    "reason": null,
+    "status": "skipped",
+    "reason": "Could not verify rights for a study figure; six of the newest ten remain illustrated. Linked the authors’ interactive original instead.",
     "sourceUrl": null,
     "license": null,
     "credit": null,
     "id": null
   },
   "validation": {
-    "checks": {},
+    "checks": {
+      "json": "pass",
+      "topic": "pass",
+      "wordCount": 450,
+      "sources": "pass",
+      "novelty": "pass",
+      "humanizer": "pass",
+      "build": "npm ci and npm run build passed; ledger and discovery checks passed"
+    },
     "limitations": []
   },
   "publication": {
