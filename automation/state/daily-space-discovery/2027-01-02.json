@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-02",
-  "stage": "committed",
-  "status": "committed",
-  "outcome": null,
+  "stage": "published",
+  "status": "published",
+  "outcome": "PUBLISHED",
   "selection": {
     "title": "Half a billion stars help map the Milky Way’s hidden dust",
     "filename": "2027-01-02_galaxies_gaia-dust-map.json",
@@ -102,21 +102,42 @@
   "publication": {
     "contentCommitSha": "e848ac61461a154a5b2d6c9829fa31b3c939e18d",
     "noteBlobSha": "4116947ad0d4cb75ce9bac927290ccac87837481",
-    "deployCommitSha": null,
-    "deployRunId": null,
+    "deployCommitSha": "e848ac61461a154a5b2d6c9829fa31b3c939e18d",
+    "deployRunId": 53302168271,
     "liveUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2027-01-02_galaxies_gaia-dust-map/",
-    "liveVerified": false,
+    "liveVerified": true,
     "discovery": {
-      "status": "pending",
-      "checks": {},
-      "indexNow": "unverified",
+      "status": "VERIFIED",
+      "checks": {
+        "http": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "sources": true,
+        "qualifiers": true,
+        "contextLink": true,
+        "sitemapIndex": true,
+        "sitemap": true,
+        "rss": true,
+        "liveStatus": 200,
+        "sitemapIndexUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-index.xml",
+        "sitemapUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/sitemap-0.xml",
+        "rssUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/rss.xml",
+        "contextLinkUrl": "https://ojaashampiholi.github.io/the-cosmic-notebook/posts/2026-12-02_black-holes_gaia-dormant-black-hole-census/"
+      },
+      "indexNow": "accepted",
       "reason": null,
       "nextAction": null
-    }
+    },
+    "deployRunUrl": "https://github.com/ojaashampiholi/the-cosmic-notebook/actions/runs/53302168271"
   },
   "recovery": {
     "runId": "a03f6d68-dc30-8324-b8d6-e62e06bd32c3",
-    "attempts": {},
+    "attempts": {
+      "workflowLookup": 4,
+      "livePage": 1
+    },
     "lastError": null,
     "checkpointStatus": "verified"
   }
