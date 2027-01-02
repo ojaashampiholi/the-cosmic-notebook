@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "stage": "frozen",
+  "status": "frozen",
+  "outcome": null,
+  "selection": {
+    "title": "Half a billion stars help map the Milky Way’s hidden dust",
+    "filename": "2027-01-02_galaxies_gaia-dust-map.json",
+    "topic": "Galaxies & Galactic Evolution",
+    "resultDate": "2026-12-30",
+    "freshnessWindow": "15 days",
+    "publicationStatus": "Preliminary preprint; submitted December 29 UTC and publicly listed December 30",
+    "primaryUrls": [
+      "https://arxiv.org/abs/2612.46992"
+    ],
+    "coreFacts": [
+      "Gaia distances and dust-related color changes of about 504 million stars were combined to infer the 3D dust distribution.",
+      "The grid reaches 12 kiloparsecs but usable depth depends on background-star coverage; the study analyzes structures within 5 kiloparsecs."
+    ],
+    "sources": [
+      {
+        "label": "Chen, Yuan and Gao, arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.46992"
+      }
+    ],
+    "novelty": "No archive note on this map; prior dust stories treat one remnant or dust in other galaxies, not reconstruction of dust around the Sun."
+  },
+  "evidence": {
+    "status": "pending",
+    "sources": [],
+    "caveats": [],
+    "claimChecks": []
+  },
+  "editorial": {
+    "readerQuestion": null,
+    "primaryQuery": null,
+    "supportingConcepts": [],
+    "searchEvidence": [],
+    "searchStatus": "pending",
+    "expertReview": null,
+    "layReview": null,
+    "revision": null,
+    "metadataStatus": "pending",
+    "contextLink": null
+  },
+  "image": {
+    "status": "not_checked",
+    "reason": null,
+    "sourceUrl": null,
+    "license": null,
+    "credit": null,
+    "id": null
+  },
+  "validation": {
+    "checks": {},
+    "limitations": []
+  },
+  "publication": {
+    "contentCommitSha": null,
+    "noteBlobSha": null,
+    "deployCommitSha": null,
+    "deployRunId": null,
+    "liveUrl": null,
+    "liveVerified": false,
+    "discovery": {
+      "status": "pending",
+      "checks": {},
+      "indexNow": "unverified",
+      "reason": null,
+      "nextAction": null
+    }
+  },
+  "recovery": {
+    "runId": "a03f6d68-dc30-8324-b8d6-e62e06bd32c3",
+    "attempts": {},
+    "lastError": null,
+    "checkpointStatus": "verified"
+  }
+}
